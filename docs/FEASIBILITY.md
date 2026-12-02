@@ -36,7 +36,15 @@ Findings from reading the client code (from the research workspace; no code is c
   - 690 long interface strings (help pages, gacha descriptions; 466,000 characters).
 - **Layout lessons**: buttons are sized for 4 to 6 Japanese characters; long English labels wrap ("Elemental Attack Boost" takes three lines). Labels need short forms. In the sort dialog, "優先" reads better as a bare label than "X first".
 
-## 6. Still to test
+## 6. Static files never pass through the proxy (Dec 2)
+
+- The app's native file cache (scripts such as `templates.js` and `app.js`, layouts, art, sounds) downloads **outside the HTTP proxy**. In every capture there are zero `/dff/static/lang/ab/` requests, and the only scripts seen are two small ones the web view loads itself. With its cache entry removed, the device re-downloaded `templates.js` with nothing reaching the proxy.
+- Pointing the shell at a renamed bundle stopped the game at load (system error 1014): the native cache serves only files it knows.
+- **Consequence:** layouts, images and script bundles cannot be rewritten by a proxy. The asset-hash question is moot for Primer.
+- **What works instead:** the shell page does pass through the proxy and runs first. Primer injects a small script into it that swaps known Japanese text nodes for English as the game's templates render them (a MutationObserver over the document). Verified live on the gear sort dialog: title, tabs, section header and button all in English, with no change to any downloaded file.
+- **Still out of reach:** text drawn into images, and text the game draws on its canvas (battles, layouts).
+
+## 7. Still to test
 
 - Does the native downloader accept a rewritten file whose declared hash was updated?
 - Does every screen that shows a dungeon name take it from this response, or do some use cached or other data?

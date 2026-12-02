@@ -12,6 +12,8 @@ Kinds so far:
             (whole values only: never keys, never partial matches, never numbers)
   ui        interface strings: exact Japanese text -> English, applied to the shell page's
             text-master table (the client's interface string table)
+  template  exact Japanese text of template text nodes -> English, swapped in the page as it renders
+            (a script injected into the shell page)
 """
 from __future__ import annotations
 
@@ -22,6 +24,17 @@ import re
 from mitmproxy import ctx, http
 
 HOST = "dff.sp.mbga.jp"
+TEXT_SWAP = (
+    "<script>(function(){var T=__DICT__;"
+    "function tr(n){var s=n.nodeValue;if(!s)return;var k=s.trim();if(!k)return;var e=T[k];"
+    "if(e!==undefined&&e!==k)n.nodeValue=s.replace(k,e);}"
+    "function walk(r){var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT,null,false),n;while((n=w.nextNode()))tr(n);}"
+    "var mo=new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];"
+    "if(m.type==='characterData'){tr(m.target);continue;}"
+    "for(var j=0;j<m.addedNodes.length;j++){var a=m.addedNodes[j];if(a.nodeType===3)tr(a);else if(a.nodeType===1)walk(a);}}});"
+    "function go(){walk(document.documentElement);mo.observe(document.documentElement,{childList:true,subtree:true,characterData:true});}"
+    "if(document.documentElement)go();else document.addEventListener('DOMContentLoaded',go);})();</script>"
+)
 
 
 class Primer:
@@ -64,12 +77,12 @@ class Primer:
         if flow.request.pretty_host != HOST or not flow.response:
             return
         path = flow.request.path.split("?")[0]
-        # the API only: static files (layouts, scripts, art) carry content hashes (docs/FEASIBILITY.md)
+        if self.volumes_mtime() > getattr(self, "loaded_at", 0):  # volumes edited: pick them up
+            self.reload()
+        # otherwise the API only: other static files (layouts, art) carry content hashes
         if not path.startswith("/dff/") or path.startswith("/dff/static/"):
             return
         ctype = flow.response.headers.get("content-type") or ""
-        if self.volumes_mtime() > getattr(self, "loaded_at", 0):  # volumes edited: pick them up
-            self.reload()
         if "html" in ctype:
             self.shell(flow, path)
             return
@@ -100,27 +113,36 @@ class Primer:
     TEXT_MASTER = re.compile(r'(<script[^>]*id="text-master"[^>]*>)(.*?)(</script>)', re.S)
 
     def shell(self, flow, path):
-        html = flow.response.get_text()
-        m = self.TEXT_MASTER.search(html or "")
-        if not m:
-            return
-        try:
-            table = json.loads(m.group(2))
-        except ValueError:
-            return
-        ui = self.tables.get("ui") or {}
-        ph = self.tables.get("phrase") or {}
-        n = 0
-        for k, v in table.items():
-            if isinstance(v, str):
-                en = ui.get(v) or ph.get(v.strip())
-                if en:
-                    table[k] = en
-                    n += 1
-        if n:
-            body = json.dumps(table, ensure_ascii=True, separators=(",", ":")).replace("</", "<\\/")
-            flow.response.set_text(html[: m.start(2)] + body + html[m.end(2):])
-            ctx.log.info(f"[primer] {path}: {n} interface strings")
+        html = flow.response.get_text() or ""
+        m = self.TEXT_MASTER.search(html)
+        if m:
+            try:
+                table = json.loads(m.group(2))
+            except ValueError:
+                table = None
+            if table is not None:
+                ui = self.tables.get("ui") or {}
+                ph = self.tables.get("phrase") or {}
+                n = 0
+                for k, v in table.items():
+                    if isinstance(v, str):
+                        en = ui.get(v) or ph.get(v.strip())
+                        if en:
+                            table[k] = en
+                            n += 1
+                if n:
+                    body = json.dumps(table, ensure_ascii=True, separators=(",", ":")).replace("</", "<\\/")
+                    html = html[: m.start(2)] + body + html[m.end(2):]
+                    ctx.log.info(f"[primer] {path}: {n} interface strings")
+        # Template text (dialogs, tabs, buttons) is drawn by the game's templates bundle, which the
+        # app's native downloader fetches outside the proxy (docs/FEASIBILITY.md). Instead, a small
+        # script in the shell page swaps known Japanese text nodes for English as they appear.
+        tpl = self.tables.get("template") or {}
+        if tpl and "<head>" in html:
+            data = json.dumps(tpl, ensure_ascii=True, separators=(",", ":")).replace("</", "<\\/")
+            html = html.replace("<head>", "<head>" + TEXT_SWAP.replace("__DICT__", data), 1)
+            ctx.log.info(f"[primer] {path}: text swap with {len(tpl)} entries")
+        flow.response.set_text(html)
 
     def phrases(self, root) -> int:
         table = self.tables.get("phrase") or {}
