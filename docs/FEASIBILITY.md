@@ -25,7 +25,18 @@ Findings from reading the client code (from the research workspace; no code is c
 - The game's font draws Latin text cleanly.
 - The app kept working normally afterwards (navigation, other screens).
 
-## 5. Still to test
+## 5. Phrases and the interface table (Dec 2)
+
+- **Phrase table** (12,796 exact Japanese names -> English, applied to every string value of every API response): characters, abilities, gear, items, enemies, dungeons and role types appear in English across screens. Seen live: party list, status view, dungeon lists.
+- **Interface table**: the shell page (`/dff/`, HTML) carries the client's interface string table in `<script id="text-master">`, a JSON object of 3,080 strings keyed by id. Primer rewrites it on the way in; 1,235 distinct strings (every entry up to 100 characters) are translated, which replaces 2,271 entries. The app loads and runs normally with it: nothing checks this table's integrity.
+- **Not covered yet**:
+  - HTML templates inside the game's scripts (`/dff/static/js/...`): dialog titles, tabs and some buttons. Static files, cache-keyed by content hash; next test.
+  - Text drawn into images (home screen, menus, help cards).
+  - Tutorial and story dialogue: arrives as API JSON (`/dff/user/proceed_func_tutorial`, `tutorial_talks[].content`), so it can be translated like the rest, sentence by sentence.
+  - 690 long interface strings (help pages, gacha descriptions; 466,000 characters).
+- **Layout lessons**: buttons are sized for 4 to 6 Japanese characters; long English labels wrap ("Elemental Attack Boost" takes three lines). Labels need short forms. In the sort dialog, "優先" reads better as a bare label than "X first".
+
+## 6. Still to test
 
 - Does the native downloader accept a rewritten file whose declared hash was updated?
 - Does every screen that shows a dungeon name take it from this response, or do some use cached or other data?

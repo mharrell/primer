@@ -32,6 +32,10 @@ Requests are never modified, so the server receives exactly what an unmodified c
 4. **Story and event text**, with the glossary.
 5. **Packaging**: a desktop tool that runs the proxy and does the one-time emulator setup. Distribution is a separate decision.
 
+## Volumes and what they contain
+
+Volumes are currently keyed by the Japanese text they replace, which means they contain game text. Before anything is shared, re-key them by stable ids (interface string ids such as `sortmodal_main_atk`, entity ids for names) so a volume holds only our English. Until then the volumes and their working files stay outside this repository.
+
 ## Open questions
 
 - Has anyone archived the Global client's interface strings or story text?
