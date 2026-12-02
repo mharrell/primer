@@ -1,0 +1,16 @@
+# Primer must never contain game files, captures or account data (RULES.md).
+captures/
+*.har
+*.flow
+*.mitm
+*.png
+*.jpg
+*.ogg
+*.sajson
+*.ttf
+*.woff
+*.apk
+.env
+local/
+__pycache__/
+.venv/
