@@ -19,8 +19,17 @@ Findings from reading the client code (from the research workspace; no code is c
 - The client has one channel that signs and compresses its messages (a keyed hash over each message; a mismatch drops the message). It is the real-time publish/subscribe socket used for multiplayer, not the normal API.
 - **Consequence:** Primer leaves it alone.
 
-## 4. Still to test on the emulator
+## 4. First live test: API text replaced, app unaffected (Dec 2)
 
-- Does the app run normally when API text is replaced? (First live test: dungeon names.)
+- Primer replaced the nine dungeon names in an event's `/dff/world/dungeons` response. The unmodified app showed them in English ("Arena of Myriad Forms 1" to "9") in its normal list, laid out and sized like the originals.
+- The game's font draws Latin text cleanly.
+- The app kept working normally afterwards (navigation, other screens).
+
+## 5. Still to test
+
 - Does the native downloader accept a rewritten file whose declared hash was updated?
-- Do the fonts draw every Latin character the translations need?
+- Does every screen that shows a dungeon name take it from this response, or do some use cached or other data?
+
+## Operational notes
+
+- The emulator trusts the proxy only through a certificate mounted at runtime; restarting the emulator removes it, and the app then reports "We're not able to connect" exactly as if offline. Reinstall the certificate after every emulator restart, then relaunch the app.

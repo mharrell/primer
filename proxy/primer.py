@@ -28,9 +28,19 @@ class Primer:
         loader.add_option("primer_volumes", str, "", "directory of translation volumes")
 
     def configure(self, updated):
-        if "primer_volumes" not in updated:
-            return
+        if "primer_volumes" in updated:
+            self.reload()
+
+    def volumes_mtime(self) -> float:
+        d = ctx.options.primer_volumes
+        try:
+            return max([os.path.getmtime(os.path.join(d, f)) for f in os.listdir(d)] + [os.path.getmtime(d)])
+        except (OSError, ValueError):
+            return 0.0
+
+    def reload(self):
         self.tables = {}
+        self.loaded_at = self.volumes_mtime()
         d = ctx.options.primer_volumes
         if not d or not os.path.isdir(d):
             ctx.log.warn(f"[primer] no volumes directory: {d!r}")
@@ -51,6 +61,8 @@ class Primer:
         path = flow.request.path.split("?")[0]
         if path != "/dff/world/dungeons":
             return
+        if self.volumes_mtime() > getattr(self, "loaded_at", 0):  # volumes edited: pick them up
+            self.reload()
         try:
             j = json.loads(flow.response.get_text())
         except (ValueError, TypeError):
