@@ -1,0 +1,61 @@
+{
+"kind": "pattern",
+"entries": [
+[
+"^(.+?)の「レコードダイブ」で「レコードボード」のスフィアスキルを獲得するのに使うことができる$",
+"Used to earn sphere skills on {1}'s Record Board in Record Dive"
+],
+[
+"^(.+?)の「レコードダイブ」で「レコードリンクスフィア」のスフィアスキルを獲得するのに使うことができる$",
+"Used to earn sphere skills on {1}'s Record Link Sphere in Record Dive"
+],
+[
+"^「レコードダイブ」で「レコードボード」のスフィアスキルを獲得するのに使うことができる$",
+"Used to earn Record Board sphere skills in Record Dive"
+],
+[
+"^「レコードダイブ」で「(.+)のアドバンススフィア」のスフィアスキルを獲得するのに使うことができる$",
+"Used to earn sphere skills on the {1} Advance Sphere in Record Dive"
+],
+[
+"^★(\\d+)(.+?)アビリティ「(.+)」生成のカギとなる貴重な結晶\\s*[（(]売却はできません[）)]$",
+"A rare crystal, the key to creating the {1}★ {2} ability \"{3}\" (cannot be sold)"
+],
+[
+"^(.+?)が(\\d+)回目限界突破済みで、「(.+?)」獲得済みの状態で、(.+?)がLv(\\d+)到達時に獲得$",
+"Earned when {4} reaches Lv{5}, once {1} has limit broken {2} times and earned \"{3}\""
+],
+[
+"^(.+?)が(\\d+)回目限界突破済みで、「(.+?)」獲得済みの状態で、(.+?)同行時にバトル中に獲得$",
+"Earned in battle with {4} in the party, once {1} has limit broken {2} times and earned \"{3}\""
+],
+[
+"^(.+?)が(\\d+)回目限界突破済みで、「(.+?)」獲得済みの状態で、(.+?)同行時にバトル中に一定確率で獲得できる！$",
+"With {1} limit broken {2} times and \"{3}\" earned, there's a chance to earn it in battles with {4} in the party!"
+],
+[
+"^(.+?)の「(.+?)」獲得済みの状態で、(.+?)同行時にバトル中に一定確率で獲得できる！$",
+"With {1}'s \"{2}\" earned, there's a chance to earn it in battles with {3} in the party!"
+],
+[
+"^(.+?)の記憶の断片。$",
+"A fragment of {1}'s memories."
+],
+[
+"^(.+?)で獲得できる記憶の断片。$",
+"A memory fragment earned at {1}."
+],
+[
+"^ラビリンスダンジョンの(.+)の回廊\\(S(\\d+)\\)を1回クリアしよう$",
+"Clear the {1} Corridor (S{2}) in the Labyrinth once"
+],
+[
+"^ラビリンスダンジョンの(.+)の回廊\\(S(\\d+)\\)を(\\d+)回クリアしよう$",
+"Clear the {1} Corridor (S{2}) in the Labyrinth {3} times"
+],
+[
+"^(.+)の回廊\\((S\\d+)\\)$",
+"{1} Corridor ({2})"
+]
+]
+}

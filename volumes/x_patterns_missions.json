@@ -1,0 +1,389 @@
+{
+"kind": "pattern",
+"entries": [
+[
+"^ラビリンスポイントを累計([\\d,]+)pt 獲得しよう$",
+"Earn {1} Labyrinth points in total"
+],
+[
+"^一度の挑戦でラビリンスポイントを ?([\\d,]+)pt 獲得しよう$",
+"Earn {1} Labyrinth points in a single run"
+],
+[
+"^★(\\d+)魔石ダンジョン(「.+」)をマスタークリアしよう$",
+"Master the {1}★ Magicite Dungeon {2}"
+],
+[
+"^クリスタルダンジョン(「.+?」)の難易度(\\d+)を1回マスタークリアしよう$",
+"Master the Crystal Dungeon {1} at difficulty {2} once"
+],
+[
+"^クリスタルダンジョン(「.+?」)の難易度(\\d+)を(\\d+)回マスタークリアしよう$",
+"Master the Crystal Dungeon {1} at difficulty {2} {3} times"
+],
+[
+"^クリスタルダンジョン(「.+?」)（(.+?属性)）をマスタークリアしよう$",
+"Master the Crystal Dungeon {1} ({2})"
+],
+[
+"^クリスタルダンジョン(「.+?」)（(.+?属性) 物理有効）をマスタークリアしよう$",
+"Master the Crystal Dungeon {1} ({2}, physical)"
+],
+[
+"^クリスタルダンジョン(「.+?」)（(.+?属性) 魔法有効）をマスタークリアしよう$",
+"Master the Crystal Dungeon {1} ({2}, magic)"
+],
+[
+"^【(.+?)】シリーズの覇竜(「.+」)をマスタークリアしよう$",
+"Master the {1} Supreme Dragon {2}"
+],
+[
+"^鏡映せし異境の記憶-万象-【(.+?属性)】\\(物理有効\\)の難易度(\\d+)のダンジョンをマスタークリアしよう$",
+"Master the difficulty {2} dungeon of Mirrored Memories -Myriad- [{1}] (physical)"
+],
+[
+"^鏡映せし異境の記憶-万象-【(.+?属性)】\\(魔法有効\\)の難易度(\\d+)のダンジョンをマスタークリアしよう$",
+"Master the difficulty {2} dungeon of Mirrored Memories -Myriad- [{1}] (magic)"
+],
+[
+"^(「.+」)を超越せよ$",
+"Transcend {1}"
+],
+[
+"^【超越】(.+)$",
+"[Transcendence] {1}"
+],
+[
+"^英雄(\\d+)人のヒストリアリンク成長ミッションを(\\d+)ptにしよう$",
+"Bring Historia Link growth missions to {2} pts for {1} heroes"
+],
+[
+"^レコードボードで英雄(\\d+)人のマスを1人(\\d+)個以上解放しよう$",
+"Unlock {2}+ Record Board squares each for {1} heroes"
+],
+[
+"^ギガスコロシアム(「.+」)の(\\d+)段階目をマスタークリアしよう$",
+"Master stage {2} of the Gigas Colosseum's {1}"
+],
+[
+"^(.+?)\\((.+?属性)/物理有効\\)$",
+"{1} ({2}/physical)"
+],
+[
+"^(.+?)\\((.+?属性)/魔法有効\\)$",
+"{1} ({2}/magic)"
+],
+[
+"^巨闘の覇者【(.+?属性)/物理有効】$",
+"Colossal Champion [{1}/physical]"
+],
+[
+"^巨闘の覇者【(.+?属性)/魔法有効】$",
+"Colossal Champion [{1}/magic]"
+],
+[
+"^継承Lvが合計(\\d+)以上の魔石を(\\d+)個つくろう$",
+"Make {2} magicite with a total inheritance Lv of {1}+"
+],
+[
+"^英雄(\\d+)人のマギアクリスタルを合計でマギアポイント(\\d+)ポイント分強化しよう$",
+"Spend {2} Magia Points in total on the Magia Crystals of {1} heroes"
+],
+[
+"^試練の書　おまけ付き無料装備召喚(\\d+)_ガチャ権$",
+"Trials: free gear draw with bonus {1} (ticket)"
+],
+[
+"^試練の書　無料装備召喚(\\d+)_ガチャ権$",
+"Trials: free gear draw {1} (ticket)"
+],
+[
+"^古記の扉内の難易度(\\d+)以上のダンジョンを1種類マスタークリアしよう$",
+"Master 1 dungeon of difficulty {1}+ behind the Chronicle Gate"
+],
+[
+"^古記の扉内の難易度(\\d+)以上のダンジョンを(\\d+)種類マスタークリアしよう$",
+"Master {2} different dungeons of difficulty {1}+ behind the Chronicle Gate"
+],
+[
+"^英雄(\\d+)人をそれぞれ結晶水(\\d+)個以上で強化しよう$",
+"Enhance {1} heroes with {2}+ Crystal Water each"
+],
+[
+"^英雄(\\d+)人をそれぞれ結晶水(\\d+)個で強化しよう$",
+"Enhance {1} heroes with {2} Crystal Water each"
+],
+[
+"^歴史省の錬成所でアビリティの記憶を(\\d+)種類錬成しよう$",
+"Forge {1} kinds of ability memories at the Ministry of History's forge"
+],
+[
+"^英雄(\\d+)人のレコードダイブの上位ジョブスフィア\\(★(\\d+)\\)をすべて解放しよう$",
+"Unlock every advanced job sphere (★{2}) in Record Dive for {1} heroes"
+],
+[
+"^英雄(\\d+)人のレコードダイブのレジェンドスフィア\\(★(\\d+)\\)をすべて解放しよう$",
+"Unlock every Legend Sphere (★{2}) in Record Dive for {1} heroes"
+],
+[
+"^英雄(\\d+)人のレコードダイブの基本ジョブスフィア\\(★(\\d+)\\)をすべて解放しよう$",
+"Unlock every basic job sphere (★{2}) in Record Dive for {1} heroes"
+],
+[
+"^英雄(\\d+)人のレコードダイブのすべてのアドバンススフィアをスフィアレベル(\\d+)にしよう$",
+"Raise every Advance Sphere in Record Dive to sphere level {2} for {1} heroes"
+],
+[
+"^【(.+?)】シリーズの英雄が(\\d+)人以上のパーティでダンジョンを1回マスタークリアしよう$",
+"Master a dungeon once with a party including {2}+ {1} heroes"
+],
+[
+"^【(.+?)】シリーズの英雄が(\\d+)人以上のパーティでダンジョンを(\\d+)回マスタークリアしよう$",
+"Master dungeons {3} times with a party including {2}+ {1} heroes"
+],
+[
+"^★(\\d+)以上のアビリティを(\\d+)個精錬しよう$",
+"Hone {2} ★{1}+ abilities"
+],
+[
+"^★(\\d+)アビリティを(\\d+)個精錬しよう$",
+"Hone {2} ★{1} abilities"
+],
+[
+"^★(\\d+)(.+?)アビリティ(「.+」)を生成しよう$",
+"Create the {1}★ {2} ability {3}"
+],
+[
+"^★(\\d+)以上の(.+?)アビリティを(\\d+)個生成しよう$",
+"Create {3} ★{1}+ {2} abilities"
+],
+[
+"^(「.+」)の全てのシリーズをマスタークリアしよう$",
+"Master every series of {1}"
+],
+[
+"^通算(\\d+)日 ログインしよう$",
+"Log in on {1} days in total"
+],
+[
+"^難易度(\\d+)以上のダンジョンを(\\d+)つマスタークリアしよう$",
+"Master {2} dungeons of difficulty {1}+"
+],
+[
+"^ノーマルダンジョン\\(ヒストリー\\)を(\\d+)種類クリアしよう$",
+"Clear {1} different Normal dungeons (History)"
+],
+[
+"^ノーマルダンジョン\\(ヒストリー\\)を(\\d+)種類マスタークリアしよう$",
+"Master {1} different Normal dungeons (History)"
+],
+[
+"^(.+?)【(I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII|XIII|XIV|XV|XVI|FFT|KH|FFL|BE|DQ|T)】$",
+"{1} ({2})"
+],
+[
+"^(.+?)【零式】$",
+"{1} (Type-0)"
+],
+[
+"^(.+?)【レコードキーパー】$",
+"{1} (Core)"
+],
+[
+"^(.+?) Lv (\\d+)$",
+"{1} Lv {2}"
+],
+[
+"^(.+?)\\(★(\\d+)\\)$",
+"{1} ({2}★)"
+],
+[
+"^★(\\d+)魔石ダンジョン「(.+)の記憶」をマスタークリアしよう$",
+"Master the {1}★ Magicite Dungeon \"{2}'s Memory\""
+],
+[
+"^魔石ダンジョン「(.+)の記憶」をマスタークリアしよう$",
+"Master the Magicite Dungeon \"{1}'s Memory\""
+],
+[
+"^『試練の書 ([IVX]+)巻』のミッションをすべてクリアしてガイド装備召喚のおまけを獲得しよう$",
+"Clear every mission in Trials Vol. {1} to earn the Guide gear draw bonus"
+],
+[
+"^(FF.+?)シリーズの「狂奔の魔角」を全てマスタークリアしよう$",
+"Master every \"Raging Horns\" of the {1} series"
+],
+[
+"^【迷宮】(.+?)\\(難易度(\\d+)以上\\)を撃破しよう$",
+"Defeat [Labyrinth] {1} (difficulty {2}+)"
+],
+[
+"^【迷宮】(.+?)\\(難易度(\\d+)\\)を撃破しよう$",
+"Defeat [Labyrinth] {1} (difficulty {2})"
+],
+[
+"^★(\\d+)(.+?)アビリティをセット可能な英雄\\(JOBシリーズを除く\\)をLv(\\d+)にしよう$",
+"Raise a hero who can set ★{1} {2} abilities (excluding the Job series) to Lv{3}"
+],
+[
+"^★(\\d+)(.+?)アビリティをセット可能な英雄\\(JOBシリーズを除く\\)(\\d+)人をLv(\\d+)にしよう$",
+"Raise {3} heroes who can set ★{1} {2} abilities (excluding the Job series) to Lv{4}"
+],
+[
+"^【(.+?)】シリーズのカルディアダンジョンいずれかをマスタークリアしよう$",
+"Master any {1} Cardia dungeon"
+],
+[
+"^【(.+?)】シリーズのカルディアダンジョンの難易度(\\d+)以上のいずれかのダンジョンをマスタークリアしよう$",
+"Master any {1} Cardia dungeon of difficulty {2}+"
+],
+[
+"^鏡映せし異境の記憶-古記-【(.+?)】シリーズのいずれかのダンジョンをマスタークリアしよう$",
+"Master any dungeon of Mirrored Memories -Chronicle- [{1}]"
+],
+[
+"^鏡映せし異境の記憶-古記-【(.+?)】シリーズの難易度(\\d+)以上のいずれかのダンジョンをマスタークリアしよう$",
+"Master any dungeon of Mirrored Memories -Chronicle- [{1}] at difficulty {2}+"
+],
+[
+"^鏡映せし異境の記憶-万象-【(.+?属性)】の難易度(\\d+)のダンジョンをマスタークリアしよう$",
+"Master the difficulty {2} dungeon of Mirrored Memories -Myriad- [{1}]"
+],
+[
+"^(「.+?」)の難易度(\\d+)のダンジョンを、【(.+?)】シリーズの英雄が(\\d+)人以上のパーティでクリアしよう$",
+"Clear the difficulty {2} dungeon of {1} with a party including {4}+ {3} heroes"
+],
+[
+"^【(.+?)】シリーズラッキー(\\d+)連チケット$",
+"{1} Lucky {2}x ticket"
+],
+[
+"^(万象|古記|天命)の冥漠$",
+"{1} Void"
+],
+[
+"^天命の追想$",
+"Destiny Reminiscence"
+],
+[
+"^天命の追憶$",
+"Destiny Remembrance"
+],
+[
+"^(.+?)\\((.+)の記憶\\)$",
+"{1} ({2} Memory)"
+],
+[
+"^(万象の追.) ?-(.+?)-(「.+?」)のいずれか(\\d+)種類をマスタークリアしよう$",
+"Master any {4} of {3} in {1} -{2}-"
+],
+[
+"^(万象の追.) ?-(.+?)-(「.+?」)のダンジョンを全てマスタークリアしよう$",
+"Master every dungeon of {3} in {1} -{2}-"
+],
+[
+"^クリスタルダンジョン(「.+?」)の(.+?)を1回マスタークリアしよう$",
+"Master {2} in the Crystal Dungeon {1} once"
+],
+[
+"^クリスタルダンジョン(「.+?」)のいずれかのダンジョンを1種類マスタークリアしよう$",
+"Master any 1 dungeon of the Crystal Dungeon {1}"
+],
+[
+"^クリスタルダンジョン(「.+?」)の難易度(\\d+)のダンジョンを1種類マスタークリアしよう$",
+"Master 1 difficulty {2} dungeon of the Crystal Dungeon {1}"
+],
+[
+"^クリスタルダンジョン(「.+?」)の難易度(\\d+)以上を1回マスタークリアしよう$",
+"Master the Crystal Dungeon {1} at difficulty {2}+ once"
+],
+[
+"^クリスタルダンジョン(「.+?」)または(「.+?」)または(「.+?」)のいずれかのダンジョンを1回マスタークリアしよう$",
+"Master any dungeon of the Crystal Dungeons {1}, {2} or {3} once"
+],
+[
+"^クリスタルダンジョン(古記の冥漠)(「.+?」)をマスタークリアしよう$",
+"Master {2} in the Crystal Dungeon {1}"
+],
+[
+"^(古記の冥漠)【(.+?)】のダンジョンを1種類マスタークリアしよう$",
+"Master 1 dungeon of {1} [{2}]"
+],
+[
+"^カオスダンジョン(「.+?」)の難易度(\\d+)をマスタークリアしよう$",
+"Master the Chaos dungeon {1} at difficulty {2}"
+],
+[
+"^カオスダンジョン(「.+?」)内のいずれかのダンジョンをマスタークリアしよう$",
+"Master any dungeon in the Chaos dungeon {1}"
+],
+[
+"^カオスダンジョン(「.+?」)（(.+?属性) 物理有効）の難易度(\\d+)をマスタークリアしよう$",
+"Master the Chaos dungeon {1} ({2}, physical) at difficulty {3}"
+],
+[
+"^カオスダンジョン(「.+?」)（(.+?属性) 魔法有効）の難易度(\\d+)をマスタークリアしよう$",
+"Master the Chaos dungeon {1} ({2}, magic) at difficulty {3}"
+],
+[
+"^深淵の間(「.+?」)をマスタークリアしよう$",
+"Master {1} in the Abyss Chamber"
+],
+[
+"^古記の扉【(.+?)】の難易度(\\d+)以上のダンジョンをいずれかの対象英雄を使用して1種類マスタークリアしよう$",
+"Master 1 dungeon of difficulty {2}+ behind the Chronicle Gate [{1}] using any eligible hero"
+],
+[
+"^いずれかのダンジョンを(\\d+)種類クリアしよう$",
+"Clear {1} different dungeons"
+],
+[
+"^ギガスコロシアムに(\\d+)回挑戦しよう$",
+"Take on the Gigas Colosseum {1} times"
+],
+[
+"^ギガスコロシアムダンジョンの(\\d+)段階目を1回マスタークリアしよう$",
+"Master stage {1} of a Gigas Colosseum dungeon once"
+],
+[
+"^レコードボードで英雄1人のマスを(\\d+)個以上解放しよう$",
+"Unlock {1}+ Record Board squares for 1 hero"
+],
+[
+"^一人の英雄に英雄神器を(\\d+)個装備させて、ダンジョンをクリアしよう$",
+"Clear a dungeon with one hero equipped with {1} Hero Artifacts"
+],
+[
+"^深淵の間で難易度(\\d+)以上のバトルをマスタークリアしよう$",
+"Master a difficulty {1}+ battle in the Abyss Chamber"
+],
+[
+"^英雄1人を結晶水(\\d+)個で強化しよう$",
+"Enhance 1 hero with {1} Crystal Water"
+],
+[
+"^英雄(\\d+)人を限界突破させよう$",
+"Limit break {1} heroes"
+],
+[
+"^週次の書のミッションを(\\d+)個クリアしよう$",
+"Clear {1} Weekly book missions"
+],
+[
+"^難易度(\\d+)以上のダンジョンを1(?:種類|個)クリアしよう$",
+"Clear 1 dungeon of difficulty {1}+"
+],
+[
+"^【(.+?)】シリーズの覇竜(「.+」)をマスタークリアしよう$",
+"Master the {1} Supreme Dragon {2}"
+],
+[
+"^(万象の追.)-(.+?)-(「.+?」)のいずれか(\\d+)種類をマスタークリアしよう$",
+"Master any {4} of {3} in {1} -{2}-"
+],
+[
+"^(万象の追.)-(.+?)-(「.+?」)のダンジョンを全てマスタークリアしよう$",
+"Master every dungeon of {3} in {1} -{2}-"
+]
+]
+}
