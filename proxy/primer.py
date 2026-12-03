@@ -58,16 +58,17 @@ TEXT_SWAP = (
     "if(!t.clientWidth&&!t.offsetParent){if((n||0)<12)setTimeout(function(){fit(t,(n||0)+1);},250);return;}"
     "var fs=parseFloat(getComputedStyle(t).fontSize),min=fs*0.6;"
     "while(fs>min&&b.some(function(e){return over(e)&&getComputedStyle(e).overflow!=='visible'||e===t&&over(e);})){fs-=1;t.style.fontSize=fs+'px';}"
-    "mid(t);}"
-    # Japanese labels filled their buttons, so left alignment never showed; a shorter English label
-    # then hugs the left edge. Center it when the label sits alone on a narrow image-backed button.
-    "function bg(e){var s=e&&getComputedStyle(e);return s&&s.backgroundImage&&s.backgroundImage!=='none';}"
-    "function mid(t){var s=getComputedStyle(t),k=(t.textContent||'').trim();"
-    "if(!k||k.length>18||t.children.length||!/^(left|start)$/.test(s.textAlign))return;"
-    "var p=t.parentElement,btn=[t,p].some(function(e){return e&&bg(e)&&e.clientWidth>0&&e.clientWidth<=320&&(e.textContent||'').trim()===k;});"
-    "if(btn)t.style.textAlign='center';}"
+    "}"
+    # layout report (opt-in via --set primer_debug=Label1,Label2): for a translated label, send the
+    # box chain around it to /__primer_debug, which the proxy answers itself and logs locally
+    "var D=__DEBUG__;function dbg(n,e){if(D.indexOf(e)<0)return;setTimeout(function(){try{"
+    "var r=document.createRange();r.selectNodeContents(n);var tb=r.getBoundingClientRect(),out={text:e,textBox:[tb.left,tb.right,tb.width],chain:[]},el=n.parentElement;"
+    "for(var i=0;i<6&&el;i++,el=el.parentElement){var s=getComputedStyle(el),b=el.getBoundingClientRect();"
+    "out.chain.push({tag:el.tagName,cls:el.className,box:[b.left,b.right,b.width],align:s.textAlign,disp:s.display,pos:s.position,"
+    "pad:[s.paddingLeft,s.paddingRight],indent:s.textIndent,just:s.justifyContent,bg:(s.backgroundImage||'').slice(0,80),style:el.getAttribute('style')});}"
+    "var x=new XMLHttpRequest();x.open('POST','/__primer_debug');x.send(JSON.stringify(out));}catch(_){}},1500);}"
     "function tr(n){var s=n.nodeValue;if(!s)return;var k=s.trim();if(!k)return;var e=T[k];if(e===undefined)e=dt(k);"
-    "if(e!==undefined&&e!==k){n.nodeValue=s.replace(k,e);img(n.parentNode);fit(n.parentNode);}}"
+    "if(e!==undefined&&e!==k){n.nodeValue=s.replace(k,e);img(n.parentNode);fit(n.parentNode);dbg(n,e);}}"
     "function walk(r){var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT,null,false),n;while((n=w.nextNode()))tr(n);}"
     "var mo=new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];"
     "if(m.type==='characterData'){tr(m.target);continue;}"
@@ -124,6 +125,17 @@ class Primer:
 
     def load(self, loader):
         loader.add_option("primer_volumes", str, "", "directory of translation volumes")
+        loader.add_option("primer_debug", str, "", "comma-separated English labels whose page layout is reported to primer_debug.jsonl")
+
+    def request(self, flow: http.HTTPFlow):
+        # layout reports from the page script (see TEXT_SWAP): answered here, never forwarded
+        if flow.request.pretty_host == HOST and flow.request.path.startswith("/__primer_debug"):
+            try:
+                with open(os.path.join(os.path.expanduser(ctx.options.confdir), "primer_debug.jsonl"), "a", encoding="utf-8") as f:
+                    f.write(flow.request.get_text() + "\n")
+            except OSError as e:
+                ctx.log.warn(f"[primer] debug report not saved: {e}")
+            flow.response = http.Response.make(204)
 
     def configure(self, updated):
         if "primer_volumes" in updated:
@@ -228,7 +240,8 @@ class Primer:
         if tpl and "<head>" in html:
             data = json.dumps(tpl, ensure_ascii=True, separators=(",", ":")).replace("</", "<\\/")
             data = data.replace(PLAYER, json.dumps(self.player_name(), ensure_ascii=True)[1:-1].replace("</", "<\\/"))
-            html = html.replace("<head>", "<head>" + TEXT_SWAP.replace("__DICT__", data), 1)
+            dbg = json.dumps([t.strip() for t in ctx.options.primer_debug.split(",") if t.strip()], ensure_ascii=True)
+            html = html.replace("<head>", "<head>" + TEXT_SWAP.replace("__DICT__", data).replace("__DEBUG__", dbg), 1)
             ctx.log.info(f"[primer] {path}: text swap with {len(tpl)} entries")
         flow.response.set_text(html)
 
