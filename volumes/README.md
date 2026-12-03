@@ -13,6 +13,10 @@ Every file is `{"kind": ..., "entries": ...}`:
 | `template`, `dom` | page text → English | swapped in the page itself (needs an app restart to change) |
 | `dungeon` | dungeon id → name | dungeon names |
 
+`{player}` in any English text is the player character (デシ in the Japanese, Global's Tyro). The proxy
+fills in the account's own name, read from `user.name` in the game's responses and cached in mitmproxy's
+config folder, never here; until it has been seen, "Tyro".
+
 **Keys are still the original Japanese text.** That is fine for this private repository; before any
 public release they are to be re-keyed by id, and longer official Global text reviewed (see RULES.md 4–5).
 Short official names come from the FFRK Community Database's Global names.
