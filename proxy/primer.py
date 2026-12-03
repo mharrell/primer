@@ -272,7 +272,9 @@ class Primer:
             if g.startswith(o) and g.endswith(c):
                 inner = self.piece(g[1:-1])
                 close = "]" if q == "[" else q
-                return None if inner is None else q + inner + close
+                if inner is not None:
+                    return q + inner + close
+                # 「A」or「B」 also starts and ends with brackets: fall through to the "or" split
         if "or" in g:
             bits = [self.piece(b) for b in g.split("or")]
             return None if any(b is None for b in bits) else " or ".join(bits)

@@ -384,6 +384,130 @@
 [
 "^(万象の追.)-(.+?)-(「.+?」)のダンジョンを全てマスタークリアしよう$",
 "Master every dungeon of {3} in {1} -{2}-"
+],
+[
+"^ラビリンスダンジョン内の回廊の狭間 (S\\d+-\\d+)の(.+?)（難易度(\\d+) 物理有効）に挑戦してマスタークリアしよう！$",
+"Take on {2} (difficulty {3}, physical) in Corridor Rift {1} of the Labyrinth and master it!"
+],
+[
+"^ラビリンスダンジョン内の回廊の狭間 (S\\d+-\\d+)の(.+?)（難易度(\\d+) 魔法有効）に挑戦してマスタークリアしよう！$",
+"Take on {2} (difficulty {3}, magic) in Corridor Rift {1} of the Labyrinth and master it!"
+],
+[
+"^ラビリンスダンジョン内の回廊の狭間 (S\\d+-\\d+)の(.+?)（難易度(\\d+)）に挑戦してマスタークリアしよう！$",
+"Take on {2} (difficulty {3}) in Corridor Rift {1} of the Labyrinth and master it!"
+],
+[
+"^(?:また)?残HPが(\\d+)%を切ったところで乾坤一擲を使用するため、\\1%近辺になったら乾坤一擲の対応が可能な閃技をすぐ発動できるようにしよう！$",
+"It uses All or Nothing when its HP drops below {1}%, so around {1}% be ready to fire a Glint that counters All or Nothing right away!"
+],
+[
+"^(?:また)?残HPが(\\d+)%を切ったところで乾坤一擲を使用するため、\\1%近辺になったら乾坤一擲の対応が可能な(.+?)を待機させておこう！$",
+"It uses All or Nothing when its HP drops below {1}%, so around {1}% keep {2}, who can counter All or Nothing, on standby!"
+],
+[
+"^Phase2突入時には乾坤一擲も使用するため、(\\d+)%近辺になったら乾坤一擲の対応が可能な(.+?)を待機させておこう！$",
+"It also uses All or Nothing on entering Phase 2, so around {1}% keep {2}, who can counter it, on standby!"
+],
+[
+"^合計でマギアポイント(\\d+)ポイント分強化しよう$",
+"spend {1} Magia Points in total"
+],
+[
+"^ノーマルダンジョン\\(ヒストリー\\)を$",
+"Normal dungeons (History):"
+],
+[
+"^おすすめパーティでイベントダンジョン(「.+?」)内の(.+?)（難易度(\\d+) (.+?属性)）に挑戦してマスタークリアしよう！$",
+"Take on {2} (difficulty {3}, {4}) in the event dungeon {1} with the recommended party and master it!"
+],
+[
+"^イベントダンジョン(「.+?」)内の(.+?)（難易度(\\d+) (.+?属性)）に挑戦してマスタークリアしよう！$",
+"Take on {2} (difficulty {3}, {4}) in the event dungeon {1} and master it!"
+],
+[
+"^イベントダンジョン(「.+?」)内の(.+?)（難易度(\\d+) (.+?属性) 物理有効）に挑戦してマスタークリアしよう！$",
+"Take on {2} (difficulty {3}, {4}, physical) in the event dungeon {1} and master it!"
+],
+[
+"^イベントダンジョン(「.+?」)内の(.+?)（難易度(\\d+) (.+?属性) 魔法有効）に挑戦してマスタークリアしよう！$",
+"Take on {2} (difficulty {3}, {4}, magic) in the event dungeon {1} and master it!"
+],
+[
+"^イベントダンジョン(「.+?」)内の(.+?)に挑戦してマスタークリアしよう！$",
+"Take on {2} in the event dungeon {1} and master it!"
+],
+[
+"^おすすめパーティで魔石ダンジョン(「.+?」)内の(.+?)（難易度(\\d+) (.+?属性)）に挑戦してマスタークリアしよう！$",
+"Take on {2} (difficulty {3}, {4}) in the Magicite Dungeon {1} with the recommended party and master it!"
+],
+[
+"^魔石ダンジョン(「.+?」)内の(.+?)（難易度(\\d+) (.+?属性)）に挑戦してマスタークリアしよう！$",
+"Take on {2} (difficulty {3}, {4}) in the Magicite Dungeon {1} and master it!"
+],
+[
+"^魔石ダンジョン(「.+?」)内の(.+?)（難易度(\\d+) (.+?属性) 物理有効）に挑戦してマスタークリアしよう！$",
+"Take on {2} (difficulty {3}, {4}, physical) in the Magicite Dungeon {1} and master it!"
+],
+[
+"^魔石ダンジョン(「.+?」)内の(.+?)（難易度(\\d+) (.+?属性) 魔法有効）に挑戦してマスタークリアしよう！$",
+"Take on {2} (difficulty {3}, {4}, magic) in the Magicite Dungeon {1} and master it!"
+],
+[
+"^魔石ダンジョン(「.+?」)内の(.+?)に挑戦してマスタークリアしよう！$",
+"Take on {2} in the Magicite Dungeon {1} and master it!"
+],
+[
+"^英雄1人のレコードダイブの$",
+"In Record Dive, for 1 hero,"
+],
+[
+"^英雄(\\d+)人のレコードダイブの$",
+"In Record Dive, for {1} heroes,"
+],
+[
+"^クリスタルダンジョン内の(.+?)（難易度(\\d+) (.+?属性)）に挑戦してマスタークリアしよう！$",
+"Take on {1} (difficulty {2}, {3}) in the Crystal Dungeon and master it!"
+],
+[
+"^クリスタルダンジョン内の(.+?)（難易度(\\d+) (.+?属性) 物理有効）に挑戦してマスタークリアしよう！$",
+"Take on {1} (difficulty {2}, {3}, physical) in the Crystal Dungeon and master it!"
+],
+[
+"^クリスタルダンジョン内の(.+?)（難易度(\\d+) (.+?属性) 魔法有効）に挑戦してマスタークリアしよう！$",
+"Take on {1} (difficulty {2}, {3}, magic) in the Crystal Dungeon and master it!"
+],
+[
+"^【(迷宮|万象|古記|星竜|紅竜|幻宙|魔像|狂|獄|冥|闘技|野菜|覇竜)】(.+)$",
+"[{1}] {2}"
+],
+[
+"^ラビリンスダンジョンの「回廊の狭間 (S\\d+) -(\\d+)」で難易度(\\d+)以上の(.+?)を撃破しよう$",
+"Defeat {4} at difficulty {3}+ in the Labyrinth's \"Corridor Rift {1}-{2}\""
+],
+[
+"^ラビリンスダンジョンの「回廊の狭間 (S\\d+) -(\\d+)」で難易度(\\d+)の(.+?)を撃破しよう$",
+"Defeat {4} at difficulty {3} in the Labyrinth's \"Corridor Rift {1}-{2}\""
+],
+[
+"^『試練の書 ([IVX]+)巻』のミッションをすべてクリアして$",
+"Clear every mission in Trials Vol. {1} and"
+],
+[
+"^(\\d+)種類クリアしよう$",
+"clear {1} of them"
+],
+[
+"^(\\d+)種類マスタークリアしよう$",
+"master {1} of them"
+],
+[
+"^(「.+?」)の難易度(\\d+)のダンジョンを、$",
+"The difficulty {2} dungeon of {1}:"
+],
+[
+"^(「.+?」)の内容をおさらいしてミスリルを獲得しよう！$",
+"Review {1} to get Mythril!"
 ]
 ]
 }
