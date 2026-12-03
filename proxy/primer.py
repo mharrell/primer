@@ -217,12 +217,14 @@ class Primer:
     BRACKETS = {"「": ("「", "」", "\""), "『": ("『", "』", "\""), "【": ("【", "】", "[")}
 
     def by_pattern(self, s: str):
-        if not self.patterns or len(s) > 300 or not self.JP.search(s):
+        multi = "<br>" in s or "\n" in s
+        # long single strings skip the regexes; long multi-line ones (Help pages) are still split
+        if not self.patterns or (len(s) > 300 and not multi) or not self.JP.search(s):
             return None
         if s in self._fallback_cache:
             return self._fallback_cache[s]
         out = None
-        if "<br>" in s or "\n" in s:
+        if multi:
             # several lines (a sentence and its notes): translate each line on its own first, so a
             # pattern's (.+?) can't swallow a line break and stitch two lines into one sentence
             bits = re.split(r"((?:\s*<br>\s*|\s*\n\s*)+)", s)
@@ -238,7 +240,7 @@ class Primer:
                     break
                 done.append(b.replace(t, en))
             out = "".join(done) if done else None
-        if out is None:
+        if out is None and len(s) <= 300:
             # whole-string patterns (some span a <br> on purpose)
             for rx, tmpl in self.patterns:
                 m = rx.match(s.strip())

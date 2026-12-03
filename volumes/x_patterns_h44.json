@@ -10,20 +10,20 @@
 "The follow-up {1} works as follows."
 ],
 [
-"^<span class=\\\"title-level(\\d)\\\">(「.+?」)の(「.+?」)効果内容</span>$",
-"<span class=\"title-level{1}\">{3} effects of {2}</span>"
+"^<span class=\\\"(title-level\\d+)\\\">(「.+?」)の(「.+?」)効果内容</span>$",
+"<span class=\"{1}\">{3} effects of {2}</span>"
 ],
 [
-"^<span class=\\\"title-level(\\d)\\\">(「.+?」)効果内容</span>$",
-"<span class=\"title-level{1}\">{2} effects</span>"
+"^<span class=\\\"(title-level\\d+)\\\">(「.+?」)効果内容</span>$",
+"<span class=\"{1}\">{2} effects</span>"
 ],
 [
-"^<span class=\\\"title-level(\\d)\\\">(「.+?」)(「.+?」)の(「.+?」)効果内容</span>$",
-"<span class=\"title-level{1}\">{4} effects of {2} {3}</span>"
+"^<span class=\\\"(title-level\\d+)\\\">(「.+?」)(「.+?」)の(「.+?」)効果内容</span>$",
+"<span class=\"{1}\">{4} effects of {2} {3}</span>"
 ],
 [
-"^<span class=\\\"title-level(\\d)\\\">(「.+?」)、(「.+?」)の(「.+?」)効果内容</span>$",
-"<span class=\"title-level{1}\">{4} effects of {2} and {3}</span>"
+"^<span class=\\\"(title-level\\d+)\\\">(「.+?」)、(「.+?」)の(「.+?」)効果内容</span>$",
+"<span class=\"{1}\">{4} effects of {2} and {3}</span>"
 ],
 [
 "^■?(「.+?」)効果内容$",
@@ -66,8 +66,20 @@
 "・Grants the user {1} Attach Element [Stacking] for a time"
 ],
 [
-"^・一定時間、自身に(.+?属性)まとい【重式】\\(効果：(.+?)\\)を付与$",
-"・Grants the user {1} Attach Element [Stacking] ({2}) for a time"
+"^・一定時間、自身に(.+?属性)まとい【重式】\\(効果：小\\)を付与$",
+"・Grants the user {1} Attach Element [Stacking] (small) for a time"
+],
+[
+"^・一定時間、自身に(.+?属性)まとい【重式】\\(効果：中\\)を付与$",
+"・Grants the user {1} Attach Element [Stacking] (medium) for a time"
+],
+[
+"^・一定時間、自身に(.+?属性)まとい【重式】\\(効果：大\\)を付与$",
+"・Grants the user {1} Attach Element [Stacking] (large) for a time"
+],
+[
+"^・一定時間、自身に(.+?属性)まとい【重式】\\(効果：特大\\)を付与$",
+"・Grants the user {1} Attach Element [Stacking] (huge) for a time"
 ],
 [
 "^・一定時間、自身に(.+?属性)をまとう$",
@@ -344,6 +356,38 @@
 [
 "^・(.+?)属性の(?:いずれの|どの)属性も含まないアビリティを使用した場合は、属性まとい【重式】\\(効果：中\\)を付与しません。$",
 "・If an ability containing none of {1} is used, Attach Element [Stacking] (medium) isn't granted."
+],
+[
+"^・ただし、(.+?)属性の(?:いずれか)?(\\d+)つ(?:以上)?の属性を含むアビリティを使用した場合は、その中のいずれか1属性が選ばれて、属性まといを付与します。$",
+"・However, if an ability containing {2} or more of {1} is used, one of them is chosen and Attach Element is granted."
+],
+[
+"^・(.+?)属性のどちらの属性も含まないアビリティを使用した場合は、属性まといを付与しません。$",
+"・If an ability containing neither {1} is used, Attach Element isn't granted."
+],
+[
+"^・ただし、(.+?)属性の(?:いずれか)?(\\d+)つ(?:以上)?の属性を含むアビリティを使用した場合は、その中のいずれか1属性が選ばれて、属性まとい【重式】を付与します。$",
+"・However, if an ability containing {2} or more of {1} is used, one of them is chosen and Attach Element [Stacking] is granted."
+],
+[
+"^・(.+?)属性のどちらの属性も含まないアビリティを使用した場合は、属性まとい【重式】を付与しません。$",
+"・If an ability containing neither {1} is used, Attach Element [Stacking] isn't granted."
+],
+[
+"^・ただし、(.+?)属性の(?:いずれか)?(\\d+)つ(?:以上)?の属性を含むアビリティを使用した場合は、その中のいずれか1属性が選ばれて、属性まとい【重式】\\(効果：中\\)を付与します。$",
+"・However, if an ability containing {2} or more of {1} is used, one of them is chosen and Attach Element [Stacking] (medium) is granted."
+],
+[
+"^・(.+?)属性のどちらの属性も含まないアビリティを使用した場合は、属性まとい【重式】\\(効果：中\\)を付与しません。$",
+"・If an ability containing neither {1} is used, Attach Element [Stacking] (medium) isn't granted."
+],
+[
+"^(.+?)の(覚醒奥義|シンクロ奥義|超絶必殺技|閃技)<span class=\"red\">(「.+?」)</span>では、(?:覚醒奥義|シンクロ奥義|超絶必殺技|閃技|必殺技)発動後、<span class=\"red\">(「.+?」)</span>を一定時間付与することができます。$",
+"{1}'s {2} <span class=\"red\">{3}</span> can grant <span class=\"red\">{4}</span> for a time after it triggers."
+],
+[
+"^(.+?)の(覚醒奥義|シンクロ奥義|超絶必殺技|閃技)<span class=\"red\">(「.+?」)</span>(?:、|と)(?:.+?の)?(覚醒奥義|シンクロ奥義|超絶必殺技|閃技)<span class=\"red\">(「.+?」)</span>では、.+?発動後、<span class=\"red\">(「.+?」)</span>を一定時間付与することができます。$",
+"{1}'s {2} <span class=\"red\">{3}</span> and {4} <span class=\"red\">{5}</span> can grant <span class=\"red\">{6}</span> for a time after they trigger."
 ]
 ]
 }
