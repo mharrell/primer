@@ -215,11 +215,15 @@ class Primer:
     # if any piece stays Japanese the whole string is left as it was.
     JP = re.compile(r"[぀-ヿ㐀-鿿]")
     BRACKETS = {"「": ("「", "」", "\""), "『": ("『", "』", "\""), "【": ("【", "】", "[")}
+    CONTINUES = re.compile(r"(?:Raises|Lowers|Grants|Shortens|Removes|Restores|Ends|For|With|After|Triggers|Attaches|Unlimited|Each|Every|Using|When|If|High|Medium|Low|Reduces|Sets|Heals|Fills|A|An)\b")
+    PLUS = re.compile(r"\+(?![^()（）\[\]【】「」]*[)）\]】」])")
 
     def by_pattern(self, s: str):
         multi = "<br>" in s or "\n" in s
-        # long single strings skip the regexes; long multi-line ones (Help pages) are still split
-        if not self.patterns or (len(s) > 300 and not multi) or not self.JP.search(s):
+        plus = "+" in s
+        # long single strings skip the regexes; long multi-line ones (Help pages) and effect lines
+        # joined with "+" are still split
+        if not self.patterns or (len(s) > 300 and not multi and not plus) or not self.JP.search(s):
             return None
         if s in self._fallback_cache:
             return self._fallback_cache[s]
@@ -251,10 +255,28 @@ class Primer:
                     out = tmpl
                     for i, p in enumerate(parts, 1):
                         out = out.replace("{%d}" % i, p)
-                    out = re.sub(r"\s+$", "", out)
+                    # optional pieces that came out empty leave doubled or stray spaces
+                    out = re.sub(r" {2,}", " ", out)
+                    out = re.sub(r" ([,)\]])", r"\1", re.sub(r"([(\[]) ", r"\1", out)).strip()
                     break
                 # a match whose pieces don't all translate falls through to the next pattern, so a
                 # generic shape early in the list doesn't shadow a more specific one
+        if out is None and plus and not multi:
+            # effect lines: "clause+clause+clause", each translated on its own (all or nothing);
+            # a "+" inside brackets or parentheses belongs to its clause
+            bits = self.PLUS.split(s.strip())
+            if len(bits) > 1:
+                done = []
+                for b in bits:
+                    b = b.strip()
+                    en = (self.tables.get("phrase") or {}).get(b) or self.by_pattern(b) if self.JP.search(b) else b
+                    if en is None:
+                        done = None
+                        break
+                    if done and re.match(self.CONTINUES, en):
+                        en = en[0].lower() + en[1:]  # "… + raises …", not "… + Raises …"
+                    done.append(en)
+                out = " + ".join(done) if done else None
         self._fallback_cache[s] = out
         return out
 
