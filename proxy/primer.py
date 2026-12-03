@@ -117,6 +117,12 @@ class Primer:
         try:
             if f:
                 open(f, "w", encoding="utf-8").write(self.player)
+                # every account name ever seen, so personal-data checks still cover the main
+                # account after switching to a second one
+                seen = os.path.join(os.path.dirname(f), "primer_players_seen.txt")
+                old = open(seen, encoding="utf-8").read().splitlines() if os.path.exists(seen) else []
+                if self.player not in old:
+                    open(seen, "a", encoding="utf-8").write(self.player + "\n")
         except OSError:
             pass
 
