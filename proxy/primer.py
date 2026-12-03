@@ -210,7 +210,7 @@ class Primer:
 
     def piece(self, g: str):
         ph = self.tables.get("phrase") or {}
-        if g.isdigit():  # full-width digits too
+        if g.isdecimal():  # full-width digits too (isdigit() would also accept ①, which int() rejects)
             return str(int(g))
         if not self.JP.search(g):
             return g
