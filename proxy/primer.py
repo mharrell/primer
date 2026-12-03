@@ -34,7 +34,10 @@ TEXT_SWAP = (
     # tag the element so the sprite is dropped and the English text shows instead.
     "<style>.img-rep.pr-t{background-image:none!important;color:#fff!important;text-indent:0!important;"
     "overflow:visible!important;font-weight:bold;font-size:10px;letter-spacing:0;"
-    "text-shadow:0 0 2px #000,0 0 2px #000,0 0 1px #000}</style>"
+    "text-shadow:0 0 2px #000,0 0 2px #000,0 0 1px #000}"
+    # the game wraps text with word-break:break-all (fine for Japanese, which breaks anywhere anyway);
+    # English must wrap between words ("Rec|ord Keeper" otherwise), splitting only an over-long word
+    "body,body *{word-break:normal!important;overflow-wrap:break-word!important}</style>"
     "<script>(function(){var T=__DICT__;"
     # only small text-only sprites: big ones are buttons whose art is part of the image
     # (the sprite may sit on the parent: <div class="p-text-x img-rep"><p class="img-rep">text</p></div>)
@@ -44,7 +47,11 @@ TEXT_SWAP = (
     "if(!h){if((t||0)<20)setTimeout(function(){img(p,(t||0)+1);},250);return;}"
     "if(h>32)return;els.forEach(function(e){e.classList.add('pr-t');});"
     "p.style.fontSize=Math.max(8,Math.min(15,Math.round(h*0.8)))+'px';p.style.lineHeight=h+'px';}"
-    "function tr(n){var s=n.nodeValue;if(!s)return;var k=s.trim();if(!k)return;var e=T[k];"
+    # dates the templates format themselves: 2026年12月03日(木) 20:00 -> 12/3/2026 (Thu) 20:00
+    "var DT=/^(\\d{4})\\u5e74(\\d{1,2})\\u6708(\\d{1,2})\\u65e5\\s*(?:[(\\uff08]([\\u6708\\u706b\\u6c34\\u6728\\u91d1\\u571f\\u65e5])[)\\uff09])?\\s*(\\d{1,2}:\\d{2})?$/,"
+    "W={'\\u6708':'Mon','\\u706b':'Tue','\\u6c34':'Wed','\\u6728':'Thu','\\u91d1':'Fri','\\u571f':'Sat','\\u65e5':'Sun'};"
+    "function dt(k){var d=DT.exec(k);return d?(+d[2])+'/'+(+d[3])+'/'+d[1]+(d[4]?' ('+W[d[4]]+')':'')+(d[5]?' '+d[5]:''):undefined;}"
+    "function tr(n){var s=n.nodeValue;if(!s)return;var k=s.trim();if(!k)return;var e=T[k];if(e===undefined)e=dt(k);"
     "if(e!==undefined&&e!==k){n.nodeValue=s.replace(k,e);img(n.parentNode);}}"
     "function walk(r){var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT,null,false),n;while((n=w.nextNode()))tr(n);}"
     "var mo=new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];"
