@@ -21,6 +21,7 @@ Kinds so far:
 """
 from __future__ import annotations
 
+import html as html_mod
 import json
 import os
 import re
@@ -179,19 +180,9 @@ class Primer:
         if s in self._fallback_cache:
             return self._fallback_cache[s]
         out = None
-        for rx, tmpl in self.patterns:
-            m = rx.match(s.strip())
-            if not m:
-                continue
-            parts = [self.piece(g or "") for g in m.groups()]
-            if all(p is not None for p in parts):
-                out = tmpl
-                for i, p in enumerate(parts, 1):
-                    out = out.replace("{%d}" % i, p)
-                out = re.sub(r"\s+$", "", out)
-            break
-        if out is None and ("<br>" in s or "\n" in s):
-            # several lines (a sentence and its notes): translate each line on its own
+        if "<br>" in s or "\n" in s:
+            # several lines (a sentence and its notes): translate each line on its own first, so a
+            # pattern's (.+?) can't swallow a line break and stitch two lines into one sentence
             bits = re.split(r"((?:\s*<br>\s*|\s*\n\s*)+)", s)
             done = []
             for i, b in enumerate(bits):
@@ -205,6 +196,21 @@ class Primer:
                     break
                 done.append(b.replace(t, en))
             out = "".join(done) if done else None
+        if out is None:
+            # whole-string patterns (some span a <br> on purpose)
+            for rx, tmpl in self.patterns:
+                m = rx.match(s.strip())
+                if not m:
+                    continue
+                parts = [self.piece(g or "") for g in m.groups()]
+                if all(p is not None for p in parts):
+                    out = tmpl
+                    for i, p in enumerate(parts, 1):
+                        out = out.replace("{%d}" % i, p)
+                    out = re.sub(r"\s+$", "", out)
+                    break
+                # a match whose pieces don't all translate falls through to the next pattern, so a
+                # generic shape early in the list doesn't shadow a more specific one
         self._fallback_cache[s] = out
         return out
 
@@ -247,13 +253,35 @@ class Primer:
             items = o.items() if isinstance(o, dict) else enumerate(o)
             for k, v in list(items):
                 if isinstance(v, str):
-                    en = (table.get(v.strip()) or self.by_pattern(v) or self.broken(v, table)) if v else None
+                    en = (table.get(v.strip()) or self.by_pattern(v) or self.broken(v, table) or self.list_items(v, table)) if v else None
                     if en:
                         o[k] = en
                         count += 1
                 elif isinstance(v, (dict, list)):
                     stack.append(v)
         return count
+
+    # HTML lists (boss tips, guide notes) mark single words with <span>s, so text nodes are sentence
+    # fragments: translate each <li>'s plain text as a whole, dropping its inner markup. Items with no
+    # translation are left as they were.
+    LI = re.compile(r"(<li\b[^>]*>)(.*?)(</li>)", re.S)
+
+    def list_items(self, v: str, table: dict) -> str | None:
+        if "<li" not in v:
+            return None
+        hit = False
+
+        def one(m):
+            nonlocal hit
+            plain = re.sub(r"<[^>]+>", "", m.group(2)).strip()
+            en = self.JP.search(plain) and (table.get(plain) or self.by_pattern(plain))
+            if not en:
+                return m.group(0)
+            hit = True
+            return m.group(1) + html_mod.escape(en, quote=False) + m.group(3)
+
+        out = self.LI.sub(one, v)
+        return out if hit else None
 
     # Display names split for tight panels carry a "{n}" line break ("ファブラ・{n}ガーディアン"):
     # look the name up without it and put the break back at the space nearest the middle.
