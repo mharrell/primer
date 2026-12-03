@@ -217,6 +217,8 @@ class Primer:
     BRACKETS = {"「": ("「", "」", "\""), "『": ("『", "』", "\""), "【": ("【", "】", "[")}
     CONTINUES = re.compile(r"(?:Raises|Lowers|Grants|Shortens|Removes|Restores|Ends|For|With|After|Triggers|Attaches|Unlimited|Each|Every|Using|When|If|High|Medium|Low|Reduces|Sets|Heals|Fills|Absorbs|Inflicts|Interrupts|Changes|Boosts|Makes|Lets|Mimics|Revives|Once|On|At|Level|The|Its|Huge|Large|Medium|Small|Damage|Tiny|A|An)\b")
     TAG = re.compile(r"(<[^<>]+>)")
+    SPACE_BEFORE_TAG = re.compile(r"(?<=[A-Za-z0-9,.:;!?)\]\"'])(?=<(?!br\b|/)[^<>]+>)")
+    SPACE_AFTER_TAG = re.compile(r"(</[a-z]+>)(?=[A-Za-z0-9(\[\"])")
     PLUS = re.compile(r"[+＋](?![^()（）\[\]【】「」]*[)）\]】」])")
 
     def by_pattern(self, s: str):
@@ -279,6 +281,11 @@ class Primer:
                         break
                     done.append(b.replace(t, en))
                 out = "".join(done) if done else None
+                if out:
+                    # Japanese needs no spaces around inline tags; English does:
+                    # "the event<span>X</span>is scheduled" -> "the event <span>X</span> is scheduled"
+                    out = self.SPACE_BEFORE_TAG.sub(" ", out)
+                    out = self.SPACE_AFTER_TAG.sub(r"\1 ", out)
         if out is None and plus and not multi:
             # effect lines: "clause+clause+clause", each translated on its own (all or nothing);
             # a "+" inside brackets or parentheses belongs to its clause
