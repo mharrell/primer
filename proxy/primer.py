@@ -57,7 +57,15 @@ TEXT_SWAP = (
     "function fit(t,n){if(!t||t.nodeType!==1)return;var b=[t,t.parentElement,t.parentElement&&t.parentElement.parentElement];"
     "if(!t.clientWidth&&!t.offsetParent){if((n||0)<12)setTimeout(function(){fit(t,(n||0)+1);},250);return;}"
     "var fs=parseFloat(getComputedStyle(t).fontSize),min=fs*0.6;"
-    "while(fs>min&&b.some(function(e){return over(e)&&getComputedStyle(e).overflow!=='visible'||e===t&&over(e);})){fs-=1;t.style.fontSize=fs+'px';}}"
+    "while(fs>min&&b.some(function(e){return over(e)&&getComputedStyle(e).overflow!=='visible'||e===t&&over(e);})){fs-=1;t.style.fontSize=fs+'px';}"
+    "mid(t);}"
+    # Japanese labels filled their buttons, so left alignment never showed; a shorter English label
+    # then hugs the left edge. Center it when the label sits alone on a narrow image-backed button.
+    "function bg(e){var s=e&&getComputedStyle(e);return s&&s.backgroundImage&&s.backgroundImage!=='none';}"
+    "function mid(t){var s=getComputedStyle(t),k=(t.textContent||'').trim();"
+    "if(!k||k.length>18||t.children.length||!/^(left|start)$/.test(s.textAlign))return;"
+    "var p=t.parentElement,btn=[t,p].some(function(e){return e&&bg(e)&&e.clientWidth>0&&e.clientWidth<=320&&(e.textContent||'').trim()===k;});"
+    "if(btn)t.style.textAlign='center';}"
     "function tr(n){var s=n.nodeValue;if(!s)return;var k=s.trim();if(!k)return;var e=T[k];if(e===undefined)e=dt(k);"
     "if(e!==undefined&&e!==k){n.nodeValue=s.replace(k,e);img(n.parentNode);fit(n.parentNode);}}"
     "function walk(r){var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT,null,false),n;while((n=w.nextNode()))tr(n);}"
