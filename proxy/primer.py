@@ -55,10 +55,50 @@ TEXT_SWAP = (
 )
 
 
+PLAYER = "{player}"  # in volumes: the player character, named after the account (デシ in the Japanese text)
+PLAYER_DEFAULT = "Tyro"  # until the account name has been seen
+
+
 class Primer:
     def __init__(self):
         self.tables: dict[str, dict[str, str]] = {}
         self.stats: dict[str, int] = {}
+        self.player = None
+
+    # The account name arrives as user.name on most API responses. It is kept in memory and cached in
+    # mitmproxy's config folder (never in the volumes), so the shell page served at app start has it.
+    def player_cache(self) -> str | None:
+        try:
+            return os.path.join(os.path.expanduser(ctx.options.confdir), "primer_player.txt")
+        except Exception:
+            return None
+
+    def player_name(self) -> str:
+        if self.player is None:
+            self.player = ""
+            f = self.player_cache()
+            try:
+                if f and os.path.exists(f):
+                    self.player = open(f, encoding="utf-8").read().strip()[:40]
+            except OSError:
+                pass
+        return self.player or PLAYER_DEFAULT
+
+    def see_player(self, j):
+        u = j.get("user") if isinstance(j, dict) else None
+        name = u.get("name") if isinstance(u, dict) else None
+        if not isinstance(name, str) or not name.strip() or name.strip() == self.player_name():
+            return
+        self.player = name.strip()[:40]
+        f = self.player_cache()
+        try:
+            if f:
+                open(f, "w", encoding="utf-8").write(self.player)
+        except OSError:
+            pass
+
+    def named(self, s: str) -> str:
+        return s.replace(PLAYER, self.player_name()) if PLAYER in s else s
 
     def load(self, loader):
         loader.add_option("primer_volumes", str, "", "directory of translation volumes")
@@ -115,6 +155,7 @@ class Primer:
             j = json.loads(flow.response.get_text())
         except (ValueError, TypeError):
             return
+        self.see_player(j)
         n = 0
         # dungeon names by id (the dungeon list)
         if path == "/dff/world/dungeons":
@@ -152,7 +193,7 @@ class Primer:
                     if isinstance(v, str):
                         en = by_id.get(k) or ui.get(v) or ph.get(v.strip())
                         if en:
-                            table[k] = en
+                            table[k] = self.named(en)
                             n += 1
                 if n:
                     body = json.dumps(table, ensure_ascii=True, separators=(",", ":")).replace("</", "<\\/")
@@ -164,6 +205,7 @@ class Primer:
         tpl = {**(self.tables.get("dom") or {}), **(self.tables.get("template") or {})}
         if tpl and "<head>" in html:
             data = json.dumps(tpl, ensure_ascii=True, separators=(",", ":")).replace("</", "<\\/")
+            data = data.replace(PLAYER, json.dumps(self.player_name(), ensure_ascii=True)[1:-1].replace("</", "<\\/"))
             html = html.replace("<head>", "<head>" + TEXT_SWAP.replace("__DICT__", data), 1)
             ctx.log.info(f"[primer] {path}: text swap with {len(tpl)} entries")
         flow.response.set_text(html)
@@ -248,14 +290,14 @@ class Primer:
             if isinstance(o, dict) and isinstance(o.get("name"), str) and isinstance(o.get("description"), str):
                 fx = effects.get(o["name"].strip())
                 if fx:
-                    o["description"] = fx
+                    o["description"] = self.named(fx)
                     count += 1
             items = o.items() if isinstance(o, dict) else enumerate(o)
             for k, v in list(items):
                 if isinstance(v, str):
                     en = (table.get(v.strip()) or self.by_pattern(v) or self.broken(v, table) or self.list_items(v, table)) if v else None
                     if en:
-                        o[k] = en
+                        o[k] = self.named(en)
                         count += 1
                 elif isinstance(v, (dict, list)):
                     stack.append(v)
