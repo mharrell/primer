@@ -215,7 +215,7 @@ class Primer:
     # if any piece stays Japanese the whole string is left as it was.
     JP = re.compile(r"[぀-ヿ㐀-鿿]")
     BRACKETS = {"「": ("「", "」", "\""), "『": ("『", "』", "\""), "【": ("【", "】", "[")}
-    CONTINUES = re.compile(r"(?:Raises|Lowers|Grants|Shortens|Removes|Restores|Ends|For|With|After|Triggers|Attaches|Unlimited|Each|Every|Using|When|If|High|Medium|Low|Reduces|Sets|Heals|Fills|Absorbs|Inflicts|Interrupts|Changes|Boosts|Makes|Lets|Mimics|Revives|Once|On|At|Level|The|Its|Huge|Large|Medium|Small|A|An)\b")
+    CONTINUES = re.compile(r"(?:Raises|Lowers|Grants|Shortens|Removes|Restores|Ends|For|With|After|Triggers|Attaches|Unlimited|Each|Every|Using|When|If|High|Medium|Low|Reduces|Sets|Heals|Fills|Absorbs|Inflicts|Interrupts|Changes|Boosts|Makes|Lets|Mimics|Revives|Once|On|At|Level|The|Its|Huge|Large|Medium|Small|Damage|Tiny|A|An)\b")
     TAG = re.compile(r"(<[^<>]+>)")
     PLUS = re.compile(r"[+＋](?![^()（）\[\]【】「」]*[)）\]】」])")
 
