@@ -51,8 +51,15 @@ TEXT_SWAP = (
     "var DT=/^(\\d{4})\\u5e74(\\d{1,2})\\u6708(\\d{1,2})\\u65e5\\s*(?:[(\\uff08]([\\u6708\\u706b\\u6c34\\u6728\\u91d1\\u571f\\u65e5])[)\\uff09])?\\s*(\\d{1,2}:\\d{2})?$/,"
     "W={'\\u6708':'Mon','\\u706b':'Tue','\\u6c34':'Wed','\\u6728':'Thu','\\u91d1':'Fri','\\u571f':'Sat','\\u65e5':'Sun'};"
     "function dt(k){var d=DT.exec(k);return d?(+d[2])+'/'+(+d[3])+'/'+d[1]+(d[4]?' ('+W[d[4]]+')':'')+(d[5]?' '+d[5]:''):undefined;}"
+    # English is wider than Japanese: if a translated label overflows its element or one of the
+    # two boxes around it (fixed-size buttons), shrink its font step by step, down to 60%
+    "function over(e){return e&&e.clientWidth&&(e.scrollWidth>e.clientWidth+1||e.scrollHeight>e.clientHeight+2);}"
+    "function fit(t,n){if(!t||t.nodeType!==1)return;var b=[t,t.parentElement,t.parentElement&&t.parentElement.parentElement];"
+    "if(!t.clientWidth&&!t.offsetParent){if((n||0)<12)setTimeout(function(){fit(t,(n||0)+1);},250);return;}"
+    "var fs=parseFloat(getComputedStyle(t).fontSize),min=fs*0.6;"
+    "while(fs>min&&b.some(function(e){return over(e)&&getComputedStyle(e).overflow!=='visible'||e===t&&over(e);})){fs-=1;t.style.fontSize=fs+'px';}}"
     "function tr(n){var s=n.nodeValue;if(!s)return;var k=s.trim();if(!k)return;var e=T[k];if(e===undefined)e=dt(k);"
-    "if(e!==undefined&&e!==k){n.nodeValue=s.replace(k,e);img(n.parentNode);}}"
+    "if(e!==undefined&&e!==k){n.nodeValue=s.replace(k,e);img(n.parentNode);fit(n.parentNode);}}"
     "function walk(r){var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT,null,false),n;while((n=w.nextNode()))tr(n);}"
     "var mo=new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];"
     "if(m.type==='characterData'){tr(m.target);continue;}"
