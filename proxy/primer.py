@@ -36,9 +36,13 @@ TEXT_SWAP = (
     "text-shadow:0 0 2px #000,0 0 2px #000,0 0 1px #000}</style>"
     "<script>(function(){var T=__DICT__;"
     # only small text-only sprites: big ones are buttons whose art is part of the image
-    "function img(p,t){if(!p||!p.classList||!p.classList.contains('img-rep')||!/(^| )p-text-/.test(p.className))return;var h=p.clientHeight;"
+    # (the sprite may sit on the parent: <div class="p-text-x img-rep"><p class="img-rep">text</p></div>)
+    "function img(p,t){if(!p||!p.classList||!p.classList.contains('img-rep'))return;var q=p.parentNode,els=[p];"
+    "if(q&&q.classList&&q.classList.contains('img-rep'))els.push(q);"
+    "if(!els.some(function(e){return /(^| )p-text-/.test(e.className);}))return;var h=els[els.length-1].clientHeight;"
     "if(!h){if((t||0)<20)setTimeout(function(){img(p,(t||0)+1);},250);return;}"
-    "if(h>32)return;p.classList.add('pr-t');p.style.fontSize=Math.max(8,Math.min(15,Math.round(h*0.8)))+'px';p.style.lineHeight=h+'px';}"
+    "if(h>32)return;els.forEach(function(e){e.classList.add('pr-t');});"
+    "p.style.fontSize=Math.max(8,Math.min(15,Math.round(h*0.8)))+'px';p.style.lineHeight=h+'px';}"
     "function tr(n){var s=n.nodeValue;if(!s)return;var k=s.trim();if(!k)return;var e=T[k];"
     "if(e!==undefined&&e!==k){n.nodeValue=s.replace(k,e);img(n.parentNode);}}"
     "function walk(r){var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT,null,false),n;while((n=w.nextNode()))tr(n);}"
