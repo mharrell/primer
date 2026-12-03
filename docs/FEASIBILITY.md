@@ -44,7 +44,14 @@ Findings from reading the client code (from the research workspace; no code is c
 - **What works instead:** the shell page does pass through the proxy and runs first. Primer injects a small script into it that swaps known Japanese text nodes for English as the game's templates render them (a MutationObserver over the document). Verified live on the gear sort dialog: title, tabs, section header and button all in English, with no change to any downloaded file.
 - **Still out of reach:** text drawn into images, and text the game draws on its canvas (battles, layouts).
 
-## 7. Still to test
+## 7. Descriptions, dialogue and sentence patterns (Dec 2)
+
+- **Descriptions**: any API object whose `name` is a known ability, soul break or relic gets its `description` replaced by the database's English effect line, prefixed with school and element ("BLK, Fire: One single attack (1.50)"). 11,357 lines.
+- **Dialogue**: tutorial conversations arrive as API JSON (`tutorial_talks[].content`) and translate as exact phrases; `{DESI}` (the player's name) and `{n}` (line break) are kept. 43 lines so far.
+- **Sentence patterns**: missions and similar text follow a few dozen shapes ("Xを3回クリアしよう"). A pattern volume of regular expressions translates them; each captured piece (a name, a number, a bracketed title, an "or" list) is translated on its own, and if any piece stays Japanese the string is left untouched. Verified live: daily missions read "Clear any dungeon 2 times".
+- **Short labels by id**: an id-keyed interface volume (`ui_id`) overrides the text-keyed one; used for the sort dialog's buttons, which wrap badly when long.
+
+## 8. Still to test
 
 - Does the native downloader accept a rewritten file whose declared hash was updated?
 - Does every screen that shows a dungeon name take it from this response, or do some use cached or other data?

@@ -10,6 +10,8 @@ Kinds so far:
   dungeon   dungeon names by dungeon id   (/dff/world/dungeons: dungeons[].name)
   phrase    exact Japanese string -> English, applied to every string value in every API response
             (whole values only: never keys, never partial matches, never numbers)
+  ui_id     interface string id -> English (overrides "ui"; short forms for tight buttons)
+  effect    Japanese name -> English effect line; replaces the description of any object with that name
   ui        interface strings: exact Japanese text -> English, applied to the shell page's
             text-master table (the client's interface string table)
   template  exact Japanese text of template text nodes -> English, swapped in the page as it renders
@@ -58,6 +60,8 @@ class Primer:
 
     def reload(self):
         self.tables = {}
+        self.patterns = []
+        self._fallback_cache = {}
         self.loaded_at = self.volumes_mtime()
         d = ctx.options.primer_volumes
         if not d or not os.path.isdir(d):
@@ -68,6 +72,9 @@ class Primer:
                 continue
             try:
                 v = json.load(open(os.path.join(d, fn), encoding="utf-8"))
+                if v["kind"] == "pattern":
+                    self.patterns += [(re.compile(rx, re.S), out) for rx, out in v["entries"]]
+                    continue
                 self.tables.setdefault(v["kind"], {}).update({str(k): s for k, s in v["entries"].items()})
             except (OSError, ValueError, KeyError) as e:
                 ctx.log.warn(f"[primer] skipped {fn}: {e}")
@@ -122,11 +129,12 @@ class Primer:
                 table = None
             if table is not None:
                 ui = self.tables.get("ui") or {}
+                by_id = self.tables.get("ui_id") or {}
                 ph = self.tables.get("phrase") or {}
                 n = 0
                 for k, v in table.items():
                     if isinstance(v, str):
-                        en = ui.get(v) or ph.get(v.strip())
+                        en = by_id.get(k) or ui.get(v) or ph.get(v.strip())
                         if en:
                             table[k] = en
                             n += 1
@@ -144,18 +152,72 @@ class Primer:
             ctx.log.info(f"[primer] {path}: text swap with {len(tpl)} entries")
         flow.response.set_text(html)
 
+    # Sentence patterns: "^(.+)を(\d+)回クリアしよう$" -> "Clear {1} {2} times". Each captured piece is
+    # translated on its own (numbers and markup kept, bracketed names looked up, "or" lists split);
+    # if any piece stays Japanese the whole string is left as it was.
+    JP = re.compile(r"[぀-ヿ㐀-鿿]")
+    BRACKETS = {"「": ("「", "」", "\""), "『": ("『", "』", "\""), "【": ("【", "】", "[")}
+
+    def by_pattern(self, s: str):
+        if not self.patterns or len(s) > 300 or not self.JP.search(s):
+            return None
+        if s in self._fallback_cache:
+            return self._fallback_cache[s]
+        out = None
+        for rx, tmpl in self.patterns:
+            m = rx.match(s.strip())
+            if not m:
+                continue
+            parts = [self.piece(g or "") for g in m.groups()]
+            if all(p is not None for p in parts):
+                out = tmpl
+                for i, p in enumerate(parts, 1):
+                    out = out.replace("{%d}" % i, p)
+                out = re.sub(r"\s+$", "", out)
+            break
+        self._fallback_cache[s] = out
+        return out
+
+    def piece(self, g: str):
+        ph = self.tables.get("phrase") or {}
+        if g.isdigit():  # full-width digits too
+            return str(int(g))
+        if not self.JP.search(g):
+            return g
+        if g in ph:
+            return ph[g]
+        if g in (self.tables.get("ui") or {}):
+            return self.tables["ui"][g]
+        for open_, (o, c, q) in self.BRACKETS.items():
+            if g.startswith(o) and g.endswith(c):
+                inner = self.piece(g[1:-1])
+                close = "]" if q == "[" else q
+                return None if inner is None else q + inner + close
+        if "or" in g:
+            bits = [self.piece(b) for b in g.split("or")]
+            return None if any(b is None for b in bits) else " or ".join(bits)
+        return self.by_pattern(g)
+
     def phrases(self, root) -> int:
         table = self.tables.get("phrase") or {}
-        if not table:
+        effects = self.tables.get("effect") or {}
+        if not table and not effects:
             return 0
         count = 0
         stack = [root]
         while stack:
             o = stack.pop()
+            # an object named after a known ability, soul break or relic: its description becomes the
+            # English effect line (checked before the name itself is translated)
+            if isinstance(o, dict) and isinstance(o.get("name"), str) and isinstance(o.get("description"), str):
+                fx = effects.get(o["name"].strip())
+                if fx:
+                    o["description"] = fx
+                    count += 1
             items = o.items() if isinstance(o, dict) else enumerate(o)
             for k, v in list(items):
                 if isinstance(v, str):
-                    en = table.get(v.strip()) if v else None
+                    en = (table.get(v.strip()) or self.by_pattern(v)) if v else None
                     if en:
                         o[k] = en
                         count += 1
