@@ -247,13 +247,28 @@ class Primer:
             items = o.items() if isinstance(o, dict) else enumerate(o)
             for k, v in list(items):
                 if isinstance(v, str):
-                    en = (table.get(v.strip()) or self.by_pattern(v)) if v else None
+                    en = (table.get(v.strip()) or self.by_pattern(v) or self.broken(v, table)) if v else None
                     if en:
                         o[k] = en
                         count += 1
                 elif isinstance(v, (dict, list)):
                     stack.append(v)
         return count
+
+    # Display names split for tight panels carry a "{n}" line break ("ファブラ・{n}ガーディアン"):
+    # look the name up without it and put the break back at the space nearest the middle.
+    @staticmethod
+    def broken(v: str, table: dict) -> str | None:
+        if "{n}" not in v:
+            return None
+        en = table.get(v.replace("{n}", "").strip())
+        if not en:
+            return None
+        spaces = [i for i, c in enumerate(en) if c == " "]
+        if not spaces:
+            return en
+        i = min(spaces, key=lambda i: abs(i - len(en) / 2))
+        return en[:i] + "{n}" + en[i + 1:]
 
 
 addons = [Primer()]
