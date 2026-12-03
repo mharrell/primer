@@ -175,6 +175,21 @@ class Primer:
                     out = out.replace("{%d}" % i, p)
                 out = re.sub(r"\s+$", "", out)
             break
+        if out is None and ("<br>" in s or "\n" in s):
+            # several lines (a sentence and its notes): translate each line on its own
+            bits = re.split(r"((?:\s*<br>\s*|\s*\n\s*)+)", s)
+            done = []
+            for i, b in enumerate(bits):
+                if i % 2 or not self.JP.search(b):
+                    done.append(b)
+                    continue
+                t = b.strip()
+                en = (self.tables.get("phrase") or {}).get(t) or (self.tables.get("ui") or {}).get(t) or self.by_pattern(t)
+                if en is None:
+                    done = None
+                    break
+                done.append(b.replace(t, en))
+            out = "".join(done) if done else None
         self._fallback_cache[s] = out
         return out
 
