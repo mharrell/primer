@@ -215,7 +215,7 @@ class Primer:
     # if any piece stays Japanese the whole string is left as it was.
     JP = re.compile(r"[぀-ヿ㐀-鿿]")
     BRACKETS = {"「": ("「", "」", "\""), "『": ("『", "』", "\""), "【": ("【", "】", "[")}
-    CONTINUES = re.compile(r"(?:Raises|Lowers|Grants|Shortens|Removes|Restores|Ends|For|With|After|Triggers|Attaches|Unlimited|Each|Every|Using|When|If|High|Medium|Low|Reduces|Sets|Heals|Fills|A|An)\b")
+    CONTINUES = re.compile(r"(?:Raises|Lowers|Grants|Shortens|Removes|Restores|Ends|For|With|After|Triggers|Attaches|Unlimited|Each|Every|Using|When|If|High|Medium|Low|Reduces|Sets|Heals|Fills|Absorbs|Inflicts|Interrupts|Changes|Boosts|Makes|Lets|Mimics|Revives|Once|On|At|Level|The|Its|Huge|Large|Medium|Small|A|An)\b")
     PLUS = re.compile(r"\+(?![^()（）\[\]【】「」]*[)）\]】」])")
 
     def by_pattern(self, s: str):
@@ -275,6 +275,7 @@ class Primer:
                         break
                     if done and re.match(self.CONTINUES, en):
                         en = en[0].lower() + en[1:]  # "… + raises …", not "… + Raises …"
+                    en = re.sub(r"(, )(" + self.CONTINUES.pattern + ")", lambda m: m[1] + m[2][0].lower() + m[2][1:], en)
                     done.append(en)
                 out = " + ".join(done) if done else None
         self._fallback_cache[s] = out
