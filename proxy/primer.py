@@ -71,9 +71,17 @@ TEXT_SWAP = (
     "if(e!==undefined&&e!==k){n.nodeValue=s.replace(k,e);img(n.parentNode);fit(n.parentNode);dbg(n,e);}}"
     "function walk(r){var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT,null,false),n;while((n=w.nextNode()))tr(n);}"
     "var mo=new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];"
-    "if(m.type==='characterData'){tr(m.target);continue;}"
-    "for(var j=0;j<m.addedNodes.length;j++){var a=m.addedNodes[j];if(a.nodeType===3)tr(a);else if(a.nodeType===1)walk(a);}}});"
-    "function go(){walk(document.documentElement);mo.observe(document.documentElement,{childList:true,subtree:true,characterData:true});}"
+    "if(m.type==='characterData'){tr(m.target);continue;}if(m.type==='attributes'){im(m.target);continue;}"
+    "for(var j=0;j<m.addedNodes.length;j++){var a=m.addedNodes[j];if(a.nodeType===3)tr(a);else if(a.nodeType===1){walk(a);ims(a);}}}});"
+    # tutorial illustrations: point them at the proxy's English copy when one exists
+    "var IS={};(__IMGS__).forEach(function(p){IS[p]=1;});var IR=/func_tutorial(?:\\/|%2F)([a-z0-9_]+)(?:\\/|%2F)pic_(\\d+)\\.png/i,seen={};"
+    "function eng(u){var m=IR.exec(u||'');if(!m)return null;var p='func_tutorial/'+m[1].toLowerCase()+'/pic_'+m[2]+'.png';"
+    "if(D.length&&!seen[u]){seen[u]=1;try{var x=new XMLHttpRequest();x.open('POST','/__primer_debug');x.send(JSON.stringify({image:u,english:!!IS[p]}));}catch(_){}}"
+    "return IS[p]?'/__primer_img/'+p:null;}"
+    "function im(e){if(!e||e.nodeType!==1||!e.getAttribute)return;var s=e.getAttribute('src'),r;if(s&&s.indexOf('/__primer_img/')<0&&(r=eng(s)))e.setAttribute('src',r);"
+    "var st=e.getAttribute('style');if(st&&IR.test(st)&&st.indexOf('/__primer_img/')<0){var u=/url\\(['\\\"]?([^'\\\")]+)/.exec(st);if(u&&(r=eng(u[1])))e.style.backgroundImage='url('+r+')';}}"
+    "function ims(r){im(r);if(r.querySelectorAll){var l=r.querySelectorAll('img,[style*=\"func_tutorial\"]');for(var i=0;i<l.length;i++)im(l[i]);}}"
+    "function go(){walk(document.documentElement);ims(document.documentElement);mo.observe(document.documentElement,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['src','style']});}"
     "if(document.documentElement)go();else document.addEventListener('DOMContentLoaded',go);})();</script>"
 )
 
@@ -132,6 +140,18 @@ class Primer:
     def load(self, loader):
         loader.add_option("primer_volumes", str, "", "directory of translation volumes")
         loader.add_option("primer_debug", str, "", "comma-separated English labels whose page layout is reported to primer_debug.jsonl")
+        loader.add_option("primer_images", str, "", "directory of English replacement images (func_tutorial/<key>/pic_<n>.png)")
+
+    def image_index(self) -> list[str]:
+        """Relative paths of the English replacement images available, e.g. func_tutorial/job/pic_1.png."""
+        d = ctx.options.primer_images
+        out = []
+        if d and os.path.isdir(d):
+            for root, _, files in os.walk(d):
+                for fn in files:
+                    if fn.endswith(".png"):
+                        out.append(os.path.relpath(os.path.join(root, fn), d).replace(os.sep, "/"))
+        return sorted(out)
 
     def request(self, flow: http.HTTPFlow):
         # layout reports from the page script (see TEXT_SWAP): answered here, never forwarded
@@ -142,6 +162,16 @@ class Primer:
             except OSError as e:
                 ctx.log.warn(f"[primer] debug report not saved: {e}")
             flow.response = http.Response.make(204)
+            return
+        # English replacement images, requested by the page script instead of the Japanese ones
+        if flow.request.pretty_host == HOST and flow.request.path.startswith("/__primer_img/"):
+            rel = flow.request.path.split("?")[0][len("/__primer_img/"):]
+            d = ctx.options.primer_images
+            p = os.path.realpath(os.path.join(d, rel)) if d else ""
+            if d and p.startswith(os.path.realpath(d) + os.sep) and p.endswith(".png") and os.path.isfile(p):
+                flow.response = http.Response.make(200, open(p, "rb").read(), {"Content-Type": "image/png", "Cache-Control": "max-age=3600"})
+            else:
+                flow.response = http.Response.make(404)
 
     def configure(self, updated):
         if "primer_volumes" in updated:
@@ -247,7 +277,8 @@ class Primer:
             data = json.dumps(tpl, ensure_ascii=True, separators=(",", ":")).replace("</", "<\\/")
             data = data.replace(PLAYER, json.dumps(self.player_name(), ensure_ascii=True)[1:-1].replace("</", "<\\/"))
             dbg = json.dumps([t.strip() for t in ctx.options.primer_debug.split(",") if t.strip()], ensure_ascii=True)
-            html = html.replace("<head>", "<head>" + TEXT_SWAP.replace("__DICT__", data).replace("__DEBUG__", dbg), 1)
+            imgs = json.dumps(self.image_index(), ensure_ascii=True)
+            html = html.replace("<head>", "<head>" + TEXT_SWAP.replace("__DICT__", data).replace("__DEBUG__", dbg).replace("__IMGS__", imgs), 1)
             ctx.log.info(f"[primer] {path}: text swap with {len(tpl)} entries")
         flow.response.set_text(html)
 
