@@ -1,0 +1,349 @@
+{
+"kind": "pattern",
+"entries": [
+[
+"^■(「.+?」)$",
+"■{1}"
+],
+[
+"^追撃(「.+?」)の効果は、以下の通りです。$",
+"The follow-up {1} works as follows."
+],
+[
+"^<span class=\\\"title-level(\\d)\\\">(「.+?」)の(「.+?」)効果内容</span>$",
+"<span class=\"title-level{1}\">{3} effects of {2}</span>"
+],
+[
+"^<span class=\\\"title-level(\\d)\\\">(「.+?」)効果内容</span>$",
+"<span class=\"title-level{1}\">{2} effects</span>"
+],
+[
+"^<span class=\\\"title-level(\\d)\\\">(「.+?」)(「.+?」)の(「.+?」)効果内容</span>$",
+"<span class=\"title-level{1}\">{4} effects of {2} {3}</span>"
+],
+[
+"^<span class=\\\"title-level(\\d)\\\">(「.+?」)、(「.+?」)の(「.+?」)効果内容</span>$",
+"<span class=\"title-level{1}\">{4} effects of {2} and {3}</span>"
+],
+[
+"^■?(「.+?」)効果内容$",
+"{1} effects"
+],
+[
+"^一部の必殺技などは味方に(「.+?」)を付与することができます。$",
+"Some soul breaks and the like can grant {1} to allies."
+],
+[
+"^一部の必殺技などは味方に(「.+?」)状態を付与することができます。$",
+"Some soul breaks and the like can grant the {1} state to allies."
+],
+[
+"^一部の必殺技などは味方に(「.+?」)(「.+?」)(「.+?」)のいずれかを付与することができます。$",
+"Some soul breaks and the like can grant {1}, {2} or {3} to allies."
+],
+[
+"^(「.+?」)の効果は発動した必殺技によって異なります。$",
+"The effects of {1} differ depending on the soul break used."
+],
+[
+"^※フレンド召喚などで(「.+?」)を発動し上書きした場合、一定時間経過後(「.+?」)が終了した場合は使用回数はリセットされます。$",
+"*If {1} is overwritten by Friend Summon or the like, or {2} ends after a set time, the use count is reset."
+],
+[
+"^※フレンド召喚などで(「.+?」)を発動し上書きした場合、または(「.+?」)が終了した場合は使用回数はリセットされます。$",
+"*If {1} is overwritten by Friend Summon or the like, or {2} ends, the use count is reset."
+],
+[
+"^(「.+?」)状態になると、以下の効果が発生します。$",
+"In the {1} state, the following effects occur."
+],
+[
+"^(「.+?」)になると、以下の効果が発生します。$",
+"With {1}, the following effects occur."
+],
+[
+"^・一定時間、自身に(.+?属性)まとい【重式】を付与$",
+"・Grants the user {1} Attach Element [Stacking] for a time"
+],
+[
+"^・一定時間、自身に(.+?属性)まとい【重式】\\(効果：(.+?)\\)を付与$",
+"・Grants the user {1} Attach Element [Stacking] ({2}) for a time"
+],
+[
+"^・一定時間、自身に(.+?属性)をまとう$",
+"・Attaches {1} to the user for a time"
+],
+[
+"^・一定時間、自身に(.+?属性)まといを付与$",
+"・Grants the user {1} Attach Element for a time"
+],
+[
+"^敵単体に(\\d+)回連続の(.+?属性)魔法攻撃$",
+"{1} single-target {2} magic attacks"
+],
+[
+"^敵単体に(\\d+)回連続の(.+?属性)物理攻撃$",
+"{1} single-target {2} physical attacks"
+],
+[
+"^敵単体に(\\d+)回連続の(.+?属性)遠距離物理攻撃$",
+"{1} single-target {2} ranged physical attacks"
+],
+[
+"^敵単体に(\\d+)回連続の(.+?属性)遠距離魔法攻撃$",
+"{1} single-target {2} ranged magic attacks"
+],
+[
+"^敵単体に(.+?属性)魔法攻撃$",
+"A single-target {1} magic attack"
+],
+[
+"^敵単体に(.+?属性)物理攻撃$",
+"A single-target {1} physical attack"
+],
+[
+"^敵単体にクリティカル率(\\d+)%のダメージ限界突破可能な(.+?属性)物理攻撃$",
+"A single-target {2} physical attack with {1}% critical rate that can break the damage limit"
+],
+[
+"^敵単体にダメージ限界突破可能な(.+?属性)(物理|魔法)攻撃$",
+"A single-target {1} {2} attack that can break the damage limit"
+],
+[
+"^一定時間、敵単体の(.+?属性)耐性レベルを(\\d+)段階ダウン$",
+"Lowers one enemy's {1} resistance level by {2} for a time"
+],
+[
+"^一定時間、自身の(.+?属性)攻撃力レベルを(\\d+)段階アップ$",
+"Raises the user's {1} attack level by {2} for a time"
+],
+[
+"^一定時間、味方全体の(.+?属性)攻撃力レベルを(\\d+)段階アップ$",
+"Raises the party's {1} attack level by {2} for a time"
+],
+[
+"^■(.+?)を付与された次の行動時に(.+?属性)アビリティを使用すると以下の効果を付与$",
+"■When a {2} ability is used on the next action after being granted {1}, grants the following"
+],
+[
+"^■(.+?属性)アビリティを使用した場合$",
+"■When a {1} ability is used"
+],
+[
+"^※(.+?属性)アビリティで攻撃し、missとなった場合や、無効になった場合でも上記の効果は付与されます。$",
+"*The effects above are granted even if the {1} ability attack misses or is nullified."
+],
+[
+"^※ものまねにより、(.+?属性)アビリティを発動した場合は対象外となります。$",
+"*{1} abilities triggered by Mimic don't count."
+],
+[
+"^※レコードマテリア、レジェンドマテリア等の効果で、(.+?属性)アビリティが複数回発動した場合でも、上記の効果の付与は一回のみです。$",
+"*Even if a {1} ability triggers several times through Record Materia, Legend Materia or the like, the effects above are granted only once."
+],
+[
+"^・(「.+?」)で付与される属性まとい【重式】\\(効果：中\\)は、発動するきっかけとなった(.+?属性)アビリティと同じ属性で付与されます。$",
+"・The Attach Element [Stacking] (medium) granted by {1} has the same element as the {2} ability that triggered it."
+],
+[
+"^・(「.+?」)で付与される属性まとい【重式】は、発動するきっかけとなった(.+?属性)アビリティと同じ属性で付与されます。$",
+"・The Attach Element [Stacking] granted by {1} has the same element as the {2} ability that triggered it."
+],
+[
+"^・(「.+?」)で付与される属性まといは、発動するきっかけとなった(.+?属性)アビリティと同じ属性で付与されます。$",
+"・The Attach Element granted by {1} has the same element as the {2} ability that triggered it."
+],
+[
+"^・ただし、(.+?属性)の(\\d+)つの属性を含むアビリティを使用した場合は、その中のいずれか(\\d+)属性が選ばれて、属性まとい【重式】を付与します。$",
+"・However, if an ability containing {2} of the elements {1} is used, {3} of them is chosen and Attach Element [Stacking] is granted."
+],
+[
+"^・ただし、(.+?属性)の(\\d+)つの属性を含むアビリティを使用した場合は、その中のいずれか(\\d+)属性が選ばれて、属性まといを付与します。$",
+"・However, if an ability containing {2} of the elements {1} is used, {3} of them is chosen and Attach Element is granted."
+],
+[
+"^・(.+?属性)のどちらの属性も含まないアビリティを使用した場合は、属性まとい【重式】を付与しません。$",
+"・If an ability containing neither {1} is used, Attach Element [Stacking] isn't granted."
+],
+[
+"^・(.+?属性)のどちらの属性も含まないアビリティを使用した場合は、属性まといを付与しません。$",
+"・If an ability containing neither {1} is used, Attach Element isn't granted."
+],
+[
+"^・(「.+?」)を最大まで付与している場合、再度、(「.+?」)を付与しても(「.+?」)の数は増えません。$",
+"・If {1} is already at its max, granting {2} again doesn't increase the number of {3}."
+],
+[
+"^・(「.+?」)を付与する必殺技やシンクロアビリティ自体が発動していれば付随する攻撃が外れた場合などでも(「.+?」)は付与されます。$",
+"・As long as the soul break or Synchro Ability that grants {1} itself goes off, {2} is granted even if the accompanying attack misses."
+],
+[
+"^・(「.+?」)が付与された状態は、シンクロモードが解除されると自動的に解除されます。$",
+"・The {1} state ends automatically when Synchro Mode ends."
+],
+[
+"^・(「.+?」)が付与された状態継続中に、フレンド召喚などで重ねて同シンクロ奥義を使用した場合、以前の(「.+?」)を付与された状態はリセットされます。$",
+"・If the same Synchro is used again via Friend Summon or the like while {1} lasts, the previous {2} state is reset."
+],
+[
+"^※(「.+?」)は、指定のバーストモード時特殊アビリティを発動すると解除されます。$",
+"*{1} ends when the specified Burst Mode special ability is used."
+],
+[
+"^※(「.+?」)の解除後に、再度(「.+?」)を同じバトル中に付与することも可能です。$",
+"*After {1} ends, {2} can be granted again in the same battle."
+],
+[
+"^※その他詳細についてはヘルプ(「.+?」)をご確認ください。$",
+"*For other details, see the Help entry {1}."
+],
+[
+"^・(「.+?」)(「.+?」)(「.+?」)で付与できるまといの属性は発動した必殺技によって異なります。$",
+"・The elements {1}, {2} and {3} can attach differ depending on the soul break used."
+],
+[
+"^・(「.+?」)(「.+?」)(「.+?」)はいずれかのモードが付与された英雄の次の行動時に使用したアビリティに応じて、その英雄にそれぞれ属性まとい、属性まとい【重式】、属性まとい【重式】\\(効果：中\\)を一定時間付与します。?$",
+"・{1}, {2} and {3} grant the hero with one of these modes Attach Element, Attach Element [Stacking] or Attach Element [Stacking] (medium) respectively for a time, according to the ability used on their next action."
+],
+[
+"^・ただし、(「.+?」)(「.+?」)(「.+?」)で付与される属性のいずれか(\\d+)つ以上の属性を含むアビリティを使用した場合は、その中のいずれか(\\d+)属性が選ばれて、それぞれ属性まとい、属性まとい【重式】、属性まとい【重式】\\(効果：中\\)を付与します。?$",
+"・However, if an ability containing {4} or more of the elements granted by {1}, {2} and {3} is used, {5} of them is chosen and Attach Element, Attach Element [Stacking] or Attach Element [Stacking] (medium) is granted respectively."
+],
+[
+"^・(「.+?」)(「.+?」)(「.+?」)で付与される属性のどの属性も含まないアビリティを使用した場合は、属性まとい、属性まとい【重式】、属性まとい【重式】\\(効果：中\\)を付与しません。?$",
+"・If an ability containing none of the elements granted by {1}, {2} and {3} is used, Attach Element, Attach Element [Stacking] and Attach Element [Stacking] (medium) aren't granted."
+],
+[
+"^・?この追撃アビリティの○部分の属性は、使用した(.+?)アビリティの属性と同じになります。$",
+"・The ○ element of this follow-up is the same as the element of the {1} ability used."
+],
+[
+"^・?この追撃アビリティの○部分の属性は、使用した機工士アビリティの属性と同じになります。$",
+"・The ○ element of this follow-up is the same as the element of the Machinist ability used."
+],
+[
+"^・?ただし、(.+?)属性のうち2つ以上の属性を含むアビリティを使用した場合は、その中のいずれか1属性が選ばれて、追撃アビリティの属性になります。$",
+"・However, if an ability containing 2 or more of {1} is used, one of them is chosen as the follow-up's element."
+],
+[
+"^・?ただし、(.+?)属性のうち2つ以上の属性を含む機工士アビリティを使用した場合は、その中のいずれか1属性が選ばれて、追撃アビリティの属性になります。$",
+"・However, if a Machinist ability containing 2 or more of {1} is used, one of them is chosen as the follow-up's element."
+],
+[
+"^・?ただし、(.+?)属性のうち2つ以上の属性を含むアビリティを使用した場合は、その中のいずれか1属性が選ばれて、付与される属性まといの属性になります。$",
+"・However, if an ability containing 2 or more of {1} is used, one of them is chosen as the element attached."
+],
+[
+"^・?選ばれる属性が一意に決まらない場合は、(.+?)の順に優先して属性が選ばれます。$",
+"・If the element can't be decided, the order {1} is used."
+],
+[
+"^・?この効果で付与される属性まといは、使用した(.+?)アビリティの属性と同じになります。$",
+"・The Attach Element granted this way has the same element as the {1} ability used."
+],
+[
+"^・?属性が選ばれるときは、使用したアビリティのダメージ判定時に選ばれた属性が優先的に選ばれます。$",
+"・The element chosen is, by priority, the one selected when the ability's damage is calculated."
+],
+[
+"^・?属性が選ばれるときは、使用した機工士アビリティのダメージ判定時に選ばれた属性が優先的に選ばれます。$",
+"・The element chosen is, by priority, the one selected when the Machinist ability's damage is calculated."
+],
+[
+"^追撃(「.+?」)の効果は、以下の2種類の中からランダムで選ばれます。$",
+"The follow-up {1} is chosen at random from the following 2 kinds."
+],
+[
+"^・発動回数のカウントは一定時間経過するなど追撃(「.+?」)が発動する状態が終了した際にリセットされます。$",
+"・The trigger count resets when the state that triggers {1} ends, such as when its time runs out."
+],
+[
+"^・発動回数のカウントは必殺技を再使用するなど追撃(「.+?」)が発動する状態が再度付与された場合もリセットされます。$",
+"・The trigger count also resets when the state that triggers {1} is granted again, such as by reusing the soul break."
+],
+[
+"^(.+?)は、レコードマテリア・レジェンドマテリア等?の効果によって、複数回発動することはありません。$",
+"{1} doesn't trigger more than once through Record Materia or Legend Materia effects."
+],
+[
+"^・(.+?)は、レコードマテリア・レジェンドマテリア等?の効果によって、複数回発動することはありません。$",
+"・{1} doesn't trigger more than once through Record Materia or Legend Materia effects."
+],
+[
+"^(?:覚醒奥義|超絶必殺技|シンクロ奥義)(「.+?」)は(?:必殺技|覚醒奥義)発動時に通常の効果に加えて味方の(.+?)シリーズの生存人数に応じた追加効果を発動します。$",
+"{1} triggers an extra effect on top of its normal effects, depending on the number of surviving {2}-series heroes in the party."
+],
+[
+"^・味方の(.+?)シリーズの生存人数が0～1人の場合$",
+"・With 0-1 surviving {1}-series heroes"
+],
+[
+"^・味方の(.+?)シリーズの生存人数が2～3人の場合$",
+"・With 2-3 surviving {1}-series heroes"
+],
+[
+"^・味方の(.+?)シリーズの生存人数が4人以上の場合$",
+"・With 4 or more surviving {1}-series heroes"
+],
+[
+"^一定時間、味方(?:全体)?の攻撃は弱点or微弱をついた際にダメージアップ\\(効果[：:]極小\\)$",
+"For a time, allies' attacks deal more damage when hitting a weakness or slight weakness (tiny)"
+],
+[
+"^一定時間、味方(?:全体)?の攻撃は弱点or微弱をついた際にダメージアップ\\(効果[：:]小\\)$",
+"For a time, allies' attacks deal more damage when hitting a weakness or slight weakness (small)"
+],
+[
+"^一定時間、味方(?:全体)?の攻撃は弱点or微弱をついた際にダメージアップ\\(効果[：:]中\\)$",
+"For a time, allies' attacks deal more damage when hitting a weakness or slight weakness (medium)"
+],
+[
+"^一定時間、味方(?:全体)?の攻撃は弱点or微弱をついた際にダメージアップ\\(効果[：:]大\\)$",
+"For a time, allies' attacks deal more damage when hitting a weakness or slight weakness (large)"
+],
+[
+"^一定時間、味方(?:全体)?の攻撃は弱点or微弱をついた際にダメージアップ\\(効果[：:]特大\\)$",
+"For a time, allies' attacks deal more damage when hitting a weakness or slight weakness (huge)"
+],
+[
+"^一定時間、味方(?:全体)?の攻撃は弱点or微弱をついた際にダメージアップ\\(効果[：:]超特大\\)$",
+"For a time, allies' attacks deal more damage when hitting a weakness or slight weakness (massive)"
+],
+[
+"^・味方の(.+?)シリーズの生存人数が1人の場合$",
+"・With 1 surviving {1}-series hero"
+],
+[
+"^・味方の(.+?)シリーズの生存人数が2人の場合$",
+"・With 2 surviving {1}-series heroes"
+],
+[
+"^・味方の(.+?)シリーズの生存人数が2～3人の場合$",
+"・With 2-3 surviving {1}-series heroes"
+],
+[
+"^・味方の(.+?)シリーズの生存人数が3人以上の場合$",
+"・With 3 or more surviving {1}-series heroes"
+],
+[
+"^※フレンド召喚などで(「.+?」)を発動した際に味方の(.+?)シリーズの生存人数が0人の場合は追加効果は発動しません。$",
+"*If {1} is triggered via Friend Summon or the like with 0 surviving {2}-series heroes in the party, the extra effect doesn't trigger."
+],
+[
+"^(?:覚醒奥義|超絶必殺技|シンクロ奥義|閃技)(「.+?」)は(?:必殺技|覚醒奥義)発動時に通常の効果に加えて味方の(.+?)シリーズの生存人数に応じた追加効果を発動します。$",
+"{1} triggers an extra effect on top of its normal effects, depending on the number of surviving {2}-series heroes in the party."
+],
+[
+"^・(.+?)属性の(?:いずれの|どの)属性も含まないアビリティを使用した場合は、属性まといを付与しません。$",
+"・If an ability containing none of {1} is used, Attach Element isn't granted."
+],
+[
+"^・(.+?)属性の(?:いずれの|どの)属性も含まないアビリティを使用した場合は、属性まとい【重式】を付与しません。$",
+"・If an ability containing none of {1} is used, Attach Element [Stacking] isn't granted."
+],
+[
+"^・(.+?)属性の(?:いずれの|どの)属性も含まないアビリティを使用した場合は、属性まとい【重式】\\(効果：中\\)を付与しません。$",
+"・If an ability containing none of {1} is used, Attach Element [Stacking] (medium) isn't granted."
+]
+]
+}
