@@ -16,6 +16,8 @@ Kinds so far:
             text-master table (the client's interface string table)
   template  exact Japanese text of template text nodes -> English, swapped in the page as it renders
             (a script injected into the shell page)
+  dom       like template, for text nodes of HTML that arrives inside API strings (boss info
+            tables, event pages); merged into the same in-page swap table
 """
 from __future__ import annotations
 
@@ -154,7 +156,7 @@ class Primer:
         # Template text (dialogs, tabs, buttons) is drawn by the game's templates bundle, which the
         # app's native downloader fetches outside the proxy (docs/FEASIBILITY.md). Instead, a small
         # script in the shell page swaps known Japanese text nodes for English as they appear.
-        tpl = self.tables.get("template") or {}
+        tpl = {**(self.tables.get("dom") or {}), **(self.tables.get("template") or {})}
         if tpl and "<head>" in html:
             data = json.dumps(tpl, ensure_ascii=True, separators=(",", ":")).replace("</", "<\\/")
             html = html.replace("<head>", "<head>" + TEXT_SWAP.replace("__DICT__", data), 1)
