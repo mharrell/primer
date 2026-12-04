@@ -57,7 +57,17 @@ BATTLE_HOOK = (
     "a.processAnimation=function(s){try{fix(s);}catch(_){}return p.apply(this,arguments);};a.__pr=1;}ok=true;}"
     "var f=k.nativefn;if(f&&typeof f.call==='function'&&!f.__pr){try{var o=f.call;f.call=function(n,x){if(n==='processAnimation'){try{arguments[1]=fix(x);}catch(_){}}"
     "return o.apply(this,arguments);};f.__pr=1;}catch(_){}}return ok;}"
-    "if(!hook()){var n=0,iv=setInterval(function(){if(hook()||++n>800)clearInterval(iv);},25);}})();</script>"
+    "if(!hook()){var n=0,iv=setInterval(function(){if(hook()||++n>800)clearInterval(iv);},25);}"
+    # panels the battle page draws as HTML (soul break / ability details, menus): same dict and lookups,
+    # applied to visible text nodes only
+    "function tn(x){var s=x.nodeValue;if(!s||!J.test(s))return;var k=s.trim(),e=en(k);if(e!==null&&e!==k)x.nodeValue=s.replace(k,e);}"
+    "function walk(r){if(!r)return;if(r.nodeType===3){tn(r);return;}if(r.nodeType!==1||r.tagName==='SCRIPT'||r.tagName==='STYLE')return;"
+    "var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT,null,false),x;while((x=w.nextNode()))tn(x);}"
+    "function dom(){if(!document.documentElement)return setTimeout(dom,50);walk(document.body||document.documentElement);"
+    "new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];if(m.type==='characterData')tn(m.target);"
+    "else for(var j=0;j<m.addedNodes.length;j++)walk(m.addedNodes[j]);}}).observe(document.documentElement,{childList:true,subtree:true,characterData:true});}"
+    "if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',dom);else dom();"
+    "})();</script>"
 )
 try:
     VERSION = open(os.path.join(REPO, "VERSION"), encoding="utf-8").read().strip()
