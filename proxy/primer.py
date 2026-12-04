@@ -33,7 +33,7 @@ from mitmproxy import ctx, http
 HOST = "dff.sp.mbga.jp"
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # the Primer checkout
 # the battle page and every battle endpoint (begin/init/win/lose/escape, event variants included)
-BATTLE_RX = re.compile(r"^/dff/battle/|/(get_battle_init_data|begin_battle\w*|win_battle|lose_battle|escape_battle|battle_win|battle_lose)$|/battle/(win|lose|escape|begin_session|begin_battle)")
+BATTLE_RX = re.compile(r"^/dff/battle/|/(get_battle_init_data|begin_battle\w*|win_battle|lose_battle|escape_battle|quit_battle|battle_win|battle_lose)$|/battle/(win|lose|escape|begin_session|begin_battle)")
 try:
     VERSION = open(os.path.join(REPO, "VERSION"), encoding="utf-8").read().strip()
 except OSError:
