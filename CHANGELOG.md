@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.5 (2026-12-04)
+
+- **Battle messages translated in advance.** The battle page's own message table (about 120
+  messages) is now in English: dungeon and world unlocks ("Mount Hobs (FFⅣ) is now open!",
+  force dungeons included), "X joined the party!!", "X learned Y!", "N to next Lv", Record Board
+  unlocks, continue and Mythril prompts, party wipes, battle timeouts and connection errors.
+
 ## 0.1.4 (2026-12-04)
 
 - **English battle text.** Soul break names and details, ability names, enemy names, special-score
