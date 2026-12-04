@@ -246,6 +246,50 @@
 "{1} ability damage +{2}%"
 ],
 [
+"^(.+?)戦で戦闘不能にならない$",
+"Defeat {1} without anyone being KO'd"
+],
+[
+"^(.+?)に弱点の(.+?属性)攻撃$",
+"Hit {1}'s {2} weakness"
+],
+[
+"^(.+?)に(.+?属性)攻撃をしない$",
+"Don't hit {1} with {2} attacks"
+],
+[
+"^(.+?)に(.+?属性)攻撃$",
+"Hit {1} with a {2} attack"
+],
+[
+"^(.+?)を沈黙状態にする$",
+"Silence {1}"
+],
+[
+"^(.+?)を沈黙状態にした$",
+"Silenced {1}"
+],
+[
+"^『試練の書 ([IVXLC]+)巻』のミッションをすべてクリアする$",
+"Clear every mission in the Book of Trials, Vol. {1}"
+],
+[
+"^『古記の書 ([IVXLC]+)巻』のミッションをすべてクリアする$",
+"Clear every mission in the Book of Chronicle, Vol. {1}"
+],
+[
+"^『万象の書 ([IVXLC]+)巻』のミッションをすべてクリアする$",
+"Clear every mission in the Book of Myriad, Vol. {1}"
+],
+[
+"^『天命の書 ([IVXLC]+)巻』のミッションをすべてクリアする$",
+"Clear every mission in the Book of Destiny, Vol. {1}"
+],
+[
+"^(.+?)【(攻撃役|回復役|補助役|盾役|ゲスト|弱体役|強化役|サポート役)】$",
+"{1} [{2}]"
+],
+[
 "^(.+?)シリーズの絆(II|III)$",
 "{1} Series Bond {2}"
 ],
