@@ -1,5 +1,7 @@
 {
 "kind": "phrase",
+"built_by": "chunk",
+"order": "talk_order.json",
 "entries": {
 "ここがその書庫ですか……": "So this is the library...",
 "そうクポ。{n}\nその名も「導きの書庫」クポ！": "That's right, kupo.{n}\nIt's called the Library of Guidance, kupo!",

@@ -1,5 +1,7 @@
 {
 "kind": "phrase",
+"built_by": "chunk",
+"order": "news_order.json",
 "entries": {
 "いつも「FINAL FANTASY Record Keeper」をご利用いただきありがとうございます。": "Thank you for playing FINAL FANTASY Record Keeper.",
 "今後とも「FINAL FANTASY Record Keeper」をよろしくお願いいたします。": "We look forward to your continued support of FINAL FANTASY Record Keeper.",

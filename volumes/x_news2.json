@@ -1,5 +1,7 @@
 {
 "kind": "phrase",
+"built_by": "chunk",
+"order": "news2_order.json",
 "entries": {
 "「ミスリル」や「★8フラグメント」、「アニマレンズ」": "\"Mythril\", \"★8 Fragments\", \"Anima Lenses\"",
 "「クリスマスセルフィ」": "\"Christmas Selphie\"",

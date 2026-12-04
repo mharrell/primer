@@ -1,5 +1,7 @@
 {
 "kind": "phrase",
+"built_by": "chunk",
+"order": "fxh_order.json",
 "entries": {
 "自身をヘイスト＆一定時間バーストモードにする": "Grants the user Haste & Burst Mode for a time",
 "1バトル中に1回のみ、HPが少なくなると自身のHPを回復": "Once per battle, restores the user's HP when it gets low",

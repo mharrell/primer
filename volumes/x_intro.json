@@ -1,5 +1,7 @@
 {
 "kind": "phrase",
+"built_by": "chunk",
+"order": "intro_order.json",
 "entries": {
 "<span class=\"red\">「カラッカの農園」は、1日1回挑戦することができるダンジョン</span>です。<br>\nフラグメント、ドレスレコード、音楽の記憶等のアイテムと交換できるカラッカの野菜を獲得できるダンジョンです。<br><br>\n\n<span class=\"red\">※ダンジョンへの挑戦可能回数は毎日5:00に復活します。</span><br>\n※5:00を跨いでダンジョンをクリアした場合も、クリア後の挑戦可能回数は「1」に復活します。<br>\n※「バトルから逃げる」を行った場合、ダンジョンからも脱出になります。<br>\n※カラッカの農園では「記憶の共鳴」は発生しません。": "<span class=\"red\">\"Krakka's Farm\" is a dungeon you can take on once a day</span>.<br>\nIt's a dungeon where you earn Krakka Greens, which you can trade for Fragments, Dress Records, Music Records and other items.<br><br>\n\n<span class=\"red\">*Dungeon attempts are restored every day at 5:00.</span><br>\n*Even if you clear the dungeon across 5:00, attempts after the clear are restored to \"1\".<br>\n*\"Flee from battle\" also escapes from the dungeon.<br>\n*Memory Resonance doesn't apply at Krakka's Farm.",
 "※バトルスキップを使用した場合、英雄などの経験値は獲得できませんのでご注意ください。": "*If you use Battle Skip, heroes and the like earn no EXP. Please note.",

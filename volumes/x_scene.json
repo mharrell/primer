@@ -1,5 +1,7 @@
 {
 "kind": "phrase",
+"built_by": "chunk",
+"order": "scene_order.json",
 "entries": {
 "<deshi/>、我々歴史省の研究は、\nようやくここまで来たクポ": "<deshi/>, our research at the Ministry of History\nhas finally come this far, kupo",
 "<ul class=\"c-text-indent pl-b3 pr-b3 pb-b4\"><li class=\"c-text-indent__inner is-half mb-b\">・<span class=\"red\">氷</span><span class=\"red\">属性</span>の攻撃が強力</li><li class=\"c-text-indent__inner is-half mb-b\">・<span class=\"red\">スロウ</span>の効果が付いた攻撃を使う</ul>": "<ul class=\"c-text-indent pl-b3 pr-b3 pb-b4\"><li class=\"c-text-indent__inner is-half mb-b\">・Strong <span class=\"red\">Ice</span> <span class=\"red\">attacks</span></li><li class=\"c-text-indent__inner is-half mb-b\">・Uses attacks that inflict <span class=\"red\">Slow</span></ul>",

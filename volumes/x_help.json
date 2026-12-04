@@ -1,5 +1,7 @@
 {
 "kind": "phrase",
+"built_by": "chunk",
+"order": "help_order.json",
 "entries": {
 "ワールドについて": "About worlds",
 "ワールドの選択": "Choosing a world",
