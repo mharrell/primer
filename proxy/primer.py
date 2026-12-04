@@ -624,6 +624,10 @@ class Primer:
                     count += 1
             items = o.items() if isinstance(o, dict) else enumerate(o)
             for k, v in list(items):
+                # link fields are used as addresses even when the server fills them with text
+                # (labyrinth tip_battle.wiki_guide_url holds the boss tip): never rewrite them
+                if isinstance(k, str) and (k.endswith("_url") or k == "url"):
+                    continue
                 if isinstance(v, str):
                     en = (table.get(v.strip()) or self.by_pattern(v) or self.broken(v, table) or self.list_items(v, table)) if v else None
                     if en:
