@@ -1,2 +1,6 @@
-# shell scripts run inside Android: keep LF even on Windows checkouts
+# same bytes on every checkout, so volumes and specs diff cleanly between Windows machines
+* text=auto eol=lf
+# shell scripts run inside Android: LF even on Windows checkouts
 *.sh text eol=lf
+# PowerShell scripts: CRLF, as Windows tools expect
+*.ps1 text eol=crlf

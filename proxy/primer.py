@@ -32,6 +32,10 @@ from mitmproxy import ctx, http
 
 HOST = "dff.sp.mbga.jp"
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # the Primer checkout
+try:
+    VERSION = open(os.path.join(REPO, "VERSION"), encoding="utf-8").read().strip()
+except OSError:
+    VERSION = "unknown"
 TEXT_SWAP = (
     # Image labels (.img-rep) hide their DOM text behind a Japanese sprite; once translated,
     # tag the element so the sprite is dropped and the English text shows instead.
@@ -180,14 +184,25 @@ class Primer:
                 flow.response = http.Response.make(404)
 
     def running(self):
+        ctx.log.info(f"[primer] Primer {VERSION}")
+        imgs = ctx.options.primer_images
+        cards = sum(len(fs) for _, _, fs in os.walk(imgs)) if imgs and os.path.isdir(imgs) else 0
+        if cards:
+            ctx.log.info(f"[primer] tutorial cards: {cards} built")
+        else:
+            ctx.log.info("[primer] tutorial cards not built yet (optional): run cards/build_cards.py")
         if ctx.options.primer_update_check and os.path.isdir(os.path.join(REPO, ".git")):
             threading.Thread(target=self.check_updates, daemon=True).start()
 
     def check_updates(self):
         """Tell the user when the Primer repository has newer volumes or code. Never pulls by itself:
         an update can change the proxy code, so the user decides when to take it."""
+        # never prompt for a login (a private repo with expired credentials would otherwise pop up
+        # Git Credential Manager on every start); a failed fetch just means no update notice
+        env = dict(os.environ, GIT_TERMINAL_PROMPT="0", GCM_INTERACTIVE="never")
+
         def git(*args):
-            return subprocess.run(["git", "-C", REPO, *args], capture_output=True, text=True, timeout=60)
+            return subprocess.run(["git", "-C", REPO, *args], capture_output=True, text=True, timeout=60, env=env)
         try:
             if git("fetch", "--quiet").returncode:
                 return  # offline, or no access: say nothing

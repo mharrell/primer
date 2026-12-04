@@ -18,23 +18,20 @@ Requests are never modified, so the server receives exactly what an unmodified c
 
 1. Official Global names (characters, abilities, soul breaks, gear, places, enemies).
 2. In-game official English, where the JP client has any.
-3. Our own translations for JP-only content, kept consistent through `docs/GLOSSARY.md`.
+3. Our own translations for JP-only content, kept consistent through a glossary of settled terms (Global terms win).
 
 ## Phases
 
-0. **Feasibility check** (emulator test account only). Answer before building anything:
-   - Does the client verify downloaded files against the hashes the server sends? If so, rewritten layouts and images are rejected or re-downloaded.
-   - Does any request send back data derived from a response (checksums, echoed strings, signatures over received content)?
-   - Does the app run normally with a changed UI string table, changed API text, and Latin text in its fonts?
-1. **API text**: one addon rewriting names and descriptions in API responses from a first volume.
-2. **Interface strings and layout text.**
-3. **Images**, most-seen first, once RULES 1 has a decision.
-4. **Story and event text**, with the glossary.
-5. **Packaging**: a desktop tool that runs the proxy and does the one-time emulator setup. Distribution is a separate decision.
+0. **Feasibility check**: done ([FEASIBILITY.md](FEASIBILITY.md)). Response rewriting works; the app's native file cache is outside the proxy, so interface text is changed in the page script instead.
+1. **API text**: done (names, descriptions, effects, missions, news, banners).
+2. **Interface strings and layout text**: mostly done, through the page script.
+3. **Images**: Dr. Mog's tutorial cards done, built locally from specs (RULES 1). Other pictures not started.
+4. **Story and event text**, with the glossary: next.
+5. **Packaging**: 0.1.0 is a git repository plus a setup guide and an emulator script, for invited testers. A one-click desktop tool and any wider distribution are separate decisions.
 
 ## Volumes and what they contain
 
-Volumes are currently keyed by the Japanese text they replace, which means they contain game text. Before anything is shared, re-key them by stable ids (interface string ids such as `sortmodal_main_atk`, entity ids for names) so a volume holds only our English. Until then the volumes and their working files stay outside this repository.
+Volumes are currently keyed by the Japanese text they replace, which means they contain game text. Before any public release, re-key them by stable ids (interface string ids such as `sortmodal_main_atk`, entity ids for names) so a volume holds only our English (RULES 4). Private testers receive them as they are.
 
 ## Open questions
 

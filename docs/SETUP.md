@@ -24,10 +24,21 @@ sees it. Nothing the app sends back to the server is changed.
 | Emulator | [MuMu Player](https://www.mumuplayer.com/) (tested with its Android 15 image) |
 | Game | The Japanese *FINAL FANTASY Record Keeper* app installed in the emulator (package `jp.mbga.a12019103.lite`) |
 | Python | 3.11 or newer, from [python.org](https://www.python.org/downloads/) ("Add python.exe to PATH" ticked) |
+| Git (recommended) | [Git for Windows](https://git-scm.com/download/win), so you get update notices and can `git pull` |
 
 ## 1. Install Primer
 
-Unzip Primer (or clone the repository) somewhere, open **PowerShell** in that folder, then:
+The repository is private. If you were invited, accept the GitHub invitation first, then:
+
+```powershell
+git clone https://github.com/mharrell/primer.git
+cd primer
+```
+
+The first clone opens a browser window to sign in to GitHub; Git remembers it after that. (If
+you were sent a zip instead, unzip it and open the folder; you won't get update notices.)
+
+In **PowerShell**, in the Primer folder:
 
 ```powershell
 python -m venv .venv
@@ -41,8 +52,16 @@ python -m venv .venv
 ```
 
 The first run creates mitmproxy's certificate in `%USERPROFILE%\.mitmproxy`. If Windows Firewall
-asks, allow access on private networks. You should see a line like
-`[primer] volumes: phrase 33000, ...`. Leave it running; it's what does the translating.
+asks, allow access on private networks. You should see lines like:
+
+```
+[primer] volumes: dungeon 457, effect 11357, phrase 33954, ...
+[primer] Primer 0.1.0
+[primer] tutorial cards not built yet (optional): run cards/build_cards.py
+[primer] translations are up to date
+```
+
+Leave it running; it's what does the translating.
 
 ## 3. Prepare the emulator
 
@@ -133,4 +152,6 @@ Not yet: story scenes, many event-specific texts, most text inside pictures.
 ## Feedback
 
 Anything that looks wrong, reads oddly, overflows its box or is still Japanese where you'd
-expect English: a screenshot plus where you were in the game is perfect.
+expect English: a screenshot plus where you were in the game is perfect. Mention the version
+from the `[primer] Primer x.y.z` line. What changed between versions is in
+[CHANGELOG.md](../CHANGELOG.md).

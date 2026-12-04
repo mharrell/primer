@@ -9,12 +9,12 @@
 #
 # Result is lost on emulator reboot. Rerun after every restart.
 #
-# Usage:
+# Usage: tools/setup_emulator.ps1 does all of this. By hand:
 #   adb root
-#   python tools/cert_hash.py .tmp/mitmproxy/mitmproxy-ca-cert.pem   -> <hash>
-#   adb push .tmp/mitmproxy/mitmproxy-ca-cert.pem /data/local/tmp/<hash>.0
+#   adb push %USERPROFILE%\.mitmproxy\mitmproxy-ca-cert.pem /data/local/tmp/c8750f0d.0
+#        (c8750f0d: the OpenSSL subject hash of mitmproxy's CA, the same for every install)
 #   adb push tools/android_ca.sh /data/local/tmp/
-#   adb shell sh /data/local/tmp/android_ca.sh <hash>.0
+#   adb shell sh /data/local/tmp/android_ca.sh c8750f0d.0
 #   adb shell am force-stop <package>   # then relaunch so the app re-forks
 set -e
 
