@@ -46,7 +46,10 @@ TEXT_SWAP = (
     "text-shadow:0 0 2px #000,0 0 2px #000,0 0 1px #000}"
     # the game wraps text with word-break:break-all (fine for Japanese, which breaks anywhere anyway);
     # English must wrap between words ("Rec|ord Keeper" otherwise), splitting only an over-long word
-    "body,body *{word-break:normal!important;overflow-wrap:break-word!important}</style>"
+    # (the :not(#id) pair gives the rule ID-level specificity, so the game's own !important rules on
+    # classes or IDs, as in the Notices body, can't outrank it)
+    "html:not(#_pr1):not(#_pr2) body,html:not(#_pr1):not(#_pr2) body *{word-break:normal!important;"
+    "overflow-wrap:break-word!important;line-break:auto!important}</style>"
     "<script>(function(){var T=__DICT__;"
     # only small text-only sprites: big ones are buttons whose art is part of the image
     # (the sprite may sit on the parent: <div class="p-text-x img-rep"><p class="img-rep">text</p></div>)

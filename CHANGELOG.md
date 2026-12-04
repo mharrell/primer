@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.3 (2026-12-04)
+
+- English no longer breaks mid-word in Notices posts ("Rec|ord Keeper"): the word-wrap rule now
+  outranks the game's own styles everywhere.
+- Translations: item, relic, status and ability names; ability and soul break descriptions; help
+  pages, mission notes and the latest news (about 99% of captured text).
+
 ## 0.1.2 (2026-12-03)
 
 - **Battles are no longer touched.** With battle data translated, the server marked every
