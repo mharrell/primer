@@ -87,6 +87,7 @@ PARTY_LABELS = [
     ("Training", "#ff8fc0"), ("Full Throttle", "#ffb347"), ("Magicite", "#9fb6ff"), ("Abyss", "#7fe8f0"),
     ("Nightmare", "#c49bff"), ("Favorites", "#ff9fe0"), ("Other", "#8fc0ff"), ("Fragment", "#7ff0d0"),
     ("Dreambreaker", "#9fb6ff"), ("Dreamless", "#ff9fb0"), ("Dragon King", "#ff7070"), ("Labyrinth", "#c9a0ff"),
+    ("Job", "#9fff7a"), ("Crystal", "#7fc8ff"), ("Gigas", "#e0d8c8"), ("Chaos", "#d8b8ff"),
 ]
 LABEL_CSS = "".join(
     f".img-rep.p-text-label-{i}{{background-image:none!important;width:auto!important;min-width:46px;"
