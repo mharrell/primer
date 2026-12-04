@@ -21,3 +21,7 @@ __pycache__/
 
 # crash dumps from Git Bash tools
 *.stackdump
+
+# community effect lines: each user builds them from their own copy of the Community Database
+# (tools/build_effects.py); the community's text is not part of this repository
+volumes/effects.json

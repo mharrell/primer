@@ -89,6 +89,16 @@ English on your machine (about 120 images, a minute or two):
 The results go to `local\images\`, which the proxy picks up automatically (restart `mitmdump`
 if it was already running).
 
+**Also optional: effect summaries.** Primer translates ability, soul break and relic descriptions
+itself. If you'd rather see the FFRK Community Database's short summaries with numbers ("BLK,
+Fire: One single attack (1.50)"), download that spreadsheet as `.xlsx` and run:
+
+```powershell
+.venv\Scripts\python tools\build_effects.py "C:\path\to\FFRK Community Database.xlsx"
+```
+
+They're the community's work, so they aren't included here; this builds them on your machine.
+
 ## 5. Play
 
 With `mitmdump` running (step 2), launch the game in the emulator. Primer also picks up your

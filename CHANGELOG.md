@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.6 (2026-12-04)
+
+- **The repository is public**, under the MIT License (Primer's own code and translations only).
+- **Effect summaries from the FFRK Community Database are no longer included.** Descriptions are
+  Primer's own translation of the in-game text (it covers nearly all of them). To get the
+  community's summaries with numbers, build them locally: `tools/build_effects.py` (docs/SETUP.md).
+- **Party labels** show English names (Series, Element, Magicite, Favorites...), drawn over the
+  label pictures only; nothing sent to the server changes.
+- **Labyrinth**: dungeon pages, paintings, quick explore, chests, fatigue, exploration messages,
+  boss tips and mechanics, the progress map. Global names where they exist; see the glossary.
+- Never rewrites link fields (`*_url`), even when the server puts text in them.
+
 ## 0.1.5 (2026-12-04)
 
 - **Battle messages translated in advance.** The battle page's own message table (about 120

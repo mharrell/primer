@@ -2,6 +2,10 @@
 
 Read the Japanese records in English.
 
+> **Use a throwaway account.** Primer changes what the game server sends to the app, which breaks
+> the game's terms of service. Assume any account used with Primer can be banned. Primer never
+> changes battle data or anything the app sends back, but that is no guarantee.
+
 Primer is a translating proxy for the Japanese *FINAL FANTASY Record Keeper* app. The official
 app runs unmodified in an Android emulator; its traffic passes through Primer, which replaces
 the Japanese text in what the server sends (names, descriptions, menus, news, tutorials, and
@@ -18,6 +22,12 @@ An early preview ([CHANGELOG.md](CHANGELOG.md); the version is in [VERSION](VERS
 of the game text the server sends comes out in English, using the Global app's names wherever they
 exist, and battle text is shown in English without changing battle data. Remaining gaps are listed in
 [docs/SETUP.md](docs/SETUP.md#whats-translated).
+
+## License
+
+Primer's code and English translations are under the [MIT License](LICENSE). FINAL FANTASY
+Record Keeper and its text, names and art belong to their owners; Primer is an unofficial fan
+project, not affiliated with SQUARE ENIX or DeNA.
 
 ## What's in here
 
