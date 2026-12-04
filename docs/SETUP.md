@@ -56,7 +56,7 @@ asks, allow access on private networks. You should see lines like:
 
 ```
 [primer] volumes: dungeon 457, effect 11357, phrase 33954, ...
-[primer] Primer 0.1.1
+[primer] Primer 0.1.2
 [primer] tutorial cards not built yet (optional): run cards/build_cards.py
 [primer] translations are up to date
 ```

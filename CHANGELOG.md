@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.2 (2026-12-03)
+
+- **Battles are no longer touched.** With battle data translated, the server marked every
+  battle won through Primer as cheated (`is_cheated: 1`) and voided the result. Primer now
+  leaves the battle page and every battle endpoint exactly as the server sends them, so
+  in-battle names stay Japanese for now. If you played battles with 0.1.0 or 0.1.1, update.
+
 ## 0.1.1 (2026-12-03)
 
 - Card builder: shows progress, stops with one clear message when the image server can't be
