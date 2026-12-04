@@ -5,6 +5,16 @@
 "entries": {
 "メンバーや装備、アビリティの詳しい情報はアイコンを長押しすると見れるクポ！": "Long-press an icon to see details on members, relics and abilities, kupo!",
 "長押しは、パーティ画面や装備変更画面、持ち物画面などでできるクポ！": "You can long-press on the party, relic and inventory screens, kupo!",
-"脱出した...": "Escaped..."
+"脱出した...": "Escaped...",
+"バトル結果": "Battle Results",
+"次へ": "Next",
+"獲得経験値": "EXP Earned",
+"スコア": "Score",
+"経験値": "EXP",
+"ダンジョンクリア!!": "Dungeon Clear!!",
+"ドロップアイテム": "Dropped Items",
+"獲得アイテム": "Items Earned",
+"マスタークリア!!": "Mastered!!",
+"初回クリア報酬": "First-Clear Rewards"
 }
 }

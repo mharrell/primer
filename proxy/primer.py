@@ -41,7 +41,12 @@ BATTLE_HOOK = (
     "<script>(function(){var D=null,J=/[\\u3040-\\u30ff\\u3400-\\u9fff]/;"
     "function dict(){if(D)return D;try{var x=new XMLHttpRequest();x.open('GET','/__primer_battle_dict',false);x.send();"
     "D=JSON.parse(x.responseText||'{}');}catch(_){D={};}return D;}"
-    "function en(t){if(typeof t!=='string'||!J.test(t))return null;var d=dict(),e=d[t];if(e===undefined)e=d[t.trim()];return typeof e==='string'?e:null;}"
+    # strings not in the battle's dict (rewards, result labels...) are asked of the proxy once each
+    "var Q={};function ask(t){if(t in Q)return Q[t];var e=null;try{var x=new XMLHttpRequest();"
+    "x.open('GET','/__primer_battle_dict?t='+encodeURIComponent(t),false);x.send();e=JSON.parse(x.responseText||'{}').t;}catch(_){}"
+    "Q[t]=typeof e==='string'?e:null;return Q[t];}"
+    "function en(t){if(typeof t!=='string'||!J.test(t))return null;var d=dict(),e=d[t];if(e===undefined)e=d[t.trim()];"
+    "if(typeof e==='string')return e;return ask(t);}"
     "function fixc(c){if(c&&c.exec==='setText'){var e=en(c.text);if(e!==null)c.text=e;}}"
     "function fix(a){if(!a)return a;if(typeof a==='string'){if(a.indexOf('setText')<0)return a;try{var o=JSON.parse(a);fix(o);return JSON.stringify(o);}catch(_){return a;}}"
     "if(Array.isArray(a)){for(var i=0;i<a.length;i++){if(typeof a[i]==='string')a[i]=fix(a[i]);else if(Array.isArray(a[i]))fix(a[i]);else fixc(a[i]);}}else fixc(a);return a;}"
@@ -204,7 +209,11 @@ class Primer:
             return
         # English names for the current battle, requested by the battle page hook (BATTLE_HOOK)
         if flow.request.pretty_host == HOST and flow.request.path.startswith("/__primer_battle_dict"):
-            body = json.dumps(getattr(self, "battle_dict", {}) or {}, ensure_ascii=True)
+            q = flow.request.query.get("t")
+            if q is not None:  # one string the battle page met that the dict lacked (rewards, labels...)
+                body = json.dumps({"t": self.battle_lookup(q)}, ensure_ascii=True)
+            else:
+                body = json.dumps(getattr(self, "battle_dict", {}) or {}, ensure_ascii=True)
             flow.response = http.Response.make(200, body, {"Content-Type": "application/json", "Cache-Control": "no-store"})
             return
         # English replacement images, requested by the page script instead of the Japanese ones
@@ -369,6 +378,38 @@ class Primer:
             if "<head>" in html:
                 flow.response.set_text(html.replace("<head>", "<head>" + BATTLE_HOOK, 1))
                 ctx.log.info("[primer] battle page: text hook added")
+
+    COUNT = re.compile(r"^(.*?)\s*([×✕x])\s*([0-9,]+)$")
+
+    def battle_lookup(self, s: str):
+        """English for one string drawn in battle (or None): exact tables, then patterns; "<item> × 10"
+        and "1500ギル" are split and rebuilt. Local only: answered by the proxy, never sent to the server."""
+        if not isinstance(s, str) or not self.JP.search(s):
+            return None
+        cache = self.__dict__.setdefault("_battle_cache", {})
+        if s in cache:
+            return cache[s]
+
+        def one(t):
+            t = t.strip()
+            if not t:
+                return t
+            m = self.COUNT.match(t)
+            if m and self.JP.search(m.group(1)):
+                b = one(m.group(1))
+                return b and f"{b} × {m.group(3)}"
+            m = re.match(r"^([0-9,]+)\s*ギル$", t)
+            if m:
+                return f"{m.group(1)} Gil"
+            en = ((self.tables.get("phrase") or {}).get(t) or (self.tables.get("ui") or {}).get(t)
+                  or (self.tables.get("template") or {}).get(t) or self.piece(t))
+            return en if en and not self.JP.search(en) else None
+
+        lines = s.split("\n")
+        out = [one(x) if self.JP.search(x) else x for x in lines]
+        en = None if any(o is None for o in out) else self.named("\n".join(out))
+        cache[s] = en
+        return en
 
     SHELL_NAME = re.compile(r'("(?:name|title|series_formal_name)":")((?:[^"\\]|\\.)*)"')
 
