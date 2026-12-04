@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.4 (2026-12-04)
+
+- **English battle text.** Soul break names and details, ability names, enemy names, special-score
+  objectives and the reward lines now show in English during battle. Battle data is still never
+  changed: the battle page swaps text just before it's drawn, and wins come back clean (checked on
+  event and story battles). A few result-screen labels (Battle Results, Gil, EXP, Next) are drawn by
+  the game's own layout files and stay Japanese. To turn it off: `--set primer_battle_text=false`.
+- Party labels show their pictures again (they all read "Sort label").
+- Quick-battle dialog, "Changes saved." toast, shorter "with no KOs" special-score wording.
+
 ## 0.1.3 (2026-12-04)
 
 - English no longer breaks mid-word in Notices posts ("Rec|ord Keeper"): the word-wrap rule now

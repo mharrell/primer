@@ -196,8 +196,8 @@ class Primer:
         loader.add_option("primer_volumes", str, os.path.join(REPO, "volumes"), "directory of translation volumes")
         loader.add_option("primer_update_check", bool, True, "on start, check the Primer git repository for newer translations (notify only)")
         loader.add_option("primer_debug", str, "", "comma-separated English labels whose page layout is reported to primer_debug.jsonl")
-        loader.add_option("primer_battle_text", bool, False,
-                          "EXPERIMENTAL: show battle text in English by hooking the battle page's draw calls; "
+        loader.add_option("primer_battle_text", bool, True,
+                          "show battle text in English by hooking the battle page's draw calls (set false to turn off); "
                           "battle data itself is never changed")
         loader.add_option("primer_images", str, os.path.join(REPO, "local", "images"),
                           "directory of English replacement images (func_tutorial/<key>/pic_<n>.png)")
