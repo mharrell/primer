@@ -1,0 +1,200 @@
+{
+ "source": "beast_inheritance_1.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    4,
+    520,
+    62
+   ],
+   "text": "Inheritance lets them\ngrow even more",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    86,
+    440,
+    146
+   ],
+   "text": "Magicite Inheritance",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    24,
+    96,
+    440,
+    146
+   ]
+  },
+  {
+   "box": [
+    96,
+    158,
+    540,
+    204
+   ],
+   "text": "Power up Lv99 magicite even more!!",
+   "style": "body",
+   "erase": "text",
+   "size": 21,
+   "keys": [
+    "white",
+    "red",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    306,
+    220,
+    534,
+    272
+   ],
+   "text": "Magicite of rarity 3 and\nup can inherit!!",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    306,
+    272,
+    560,
+    300
+   ],
+   "text": "*Materials can be any rarity",
+   "style": "body",
+   "erase": "text",
+   "size": 14,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    200,
+    386,
+    280,
+    416
+   ],
+   "text": "ATK",
+   "style": "body",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left"
+  },
+  {
+   "box": [
+    190,
+    418,
+    268,
+    448
+   ],
+   "text": "DEF",
+   "style": "body",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left"
+  },
+  {
+   "box": [
+    306,
+    378,
+    560,
+    454
+   ],
+   "text": "Inherits some of the\nmaterial's stats and\nmagicite effects!!",
+   "style": "body",
+   "erase": "text",
+   "size": 17,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    30,
+    556,
+    214,
+    660
+   ],
+   "text": "Learn new\nmagicite\neffects!!",
+   "style": "band",
+   "erase": true,
+   "size": 22,
+   "textbox": [
+    34,
+    556,
+    192,
+    656
+   ]
+  },
+  {
+   "box": [
+    384,
+    512,
+    584,
+    634
+   ],
+   "text": "Stats go\nup even\nmore!!",
+   "style": "band",
+   "erase": true,
+   "size": 24,
+   "textbox": [
+    384,
+    514,
+    566,
+    630
+   ]
+  },
+  {
+   "box": [
+    156,
+    690,
+    456,
+    720
+   ],
+   "text": "*Material magicite is consumed",
+   "style": "body",
+   "erase": "text",
+   "fill": [
+    240,
+    80,
+    80
+   ],
+   "keys": [
+    "red"
+   ],
+   "size": 15
+  }
+ ]
+}

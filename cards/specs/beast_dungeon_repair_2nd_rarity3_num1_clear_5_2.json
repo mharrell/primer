@@ -1,0 +1,279 @@
+{
+ "source": "beast_dungeon_repair_2nd_rarity3_num1_clear_5_2.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    4,
+    520,
+    62
+   ],
+   "text": "Inheritance lets them\ngrow even more",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    26,
+    100,
+    470,
+    162
+   ],
+   "text": "Trade Magicite Shards for Inheritance\nStones and try things out!",
+   "style": "body",
+   "erase": "text",
+   "size": 21,
+   "keys": [
+    "white",
+    "yellow",
+    "blue",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    370,
+    190,
+    566,
+    248
+   ],
+   "text": "Inherit into a\nLv99 magicite...",
+   "style": "body",
+   "erase": "text",
+   "size": 17,
+   "keys": [
+    "white",
+    "red",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    70,
+    286,
+    176,
+    316
+   ],
+   "text": "Effects",
+   "style": "body",
+   "erase": "text",
+   "size": 16,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left",
+   "textbox": [
+    96,
+    286,
+    176,
+    316
+   ]
+  },
+  {
+   "box": [
+    252,
+    286,
+    356,
+    316
+   ],
+   "text": "Stats",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left",
+   "textbox": [
+    272,
+    286,
+    356,
+    316
+   ]
+  },
+  {
+   "box": [
+    226,
+    320,
+    366,
+    378
+   ],
+   "text": "HP, ATK,\nDEF...etc",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    376,
+    282,
+    566,
+    370
+   ],
+   "text": "The Inheritance Stone's\neffects and some stats\nare inherited!",
+   "style": "body",
+   "erase": "text",
+   "size": 15,
+   "keys": [
+    "white",
+    "yellow",
+    "blue",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    308,
+    370,
+    566,
+    394
+   ],
+   "text": "*Material magicite is consumed",
+   "style": "body",
+   "erase": "text",
+   "size": 13,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "textbox": [
+    352,
+    370,
+    566,
+    394
+   ]
+  },
+  {
+   "box": [
+    30,
+    430,
+    158,
+    496
+   ],
+   "text": "Effects are\ninherited",
+   "style": "red",
+   "fill": [
+    240,
+    110,
+    200
+   ],
+   "erase": true,
+   "size": 18
+  },
+  {
+   "box": [
+    384,
+    470,
+    590,
+    560
+   ],
+   "text": "Build up inheritance\nto raise stats!",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "red",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    70,
+    602,
+    260,
+    634
+   ],
+   "text": "Recommended",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left",
+   "textbox": [
+    96,
+    602,
+    260,
+    634
+   ]
+  },
+  {
+   "box": [
+    80,
+    672,
+    182,
+    722
+   ],
+   "text": "Party\nHP up!",
+   "style": "body",
+   "erase": "text",
+   "size": 15,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    224,
+    672,
+    356,
+    722
+   ],
+   "text": "Less physical &\nmagic damage!",
+   "style": "body",
+   "erase": "text",
+   "size": 15,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    368,
+    672,
+    552,
+    722
+   ],
+   "text": "Elemental damage up\n& damage taken down!",
+   "style": "body",
+   "erase": "text",
+   "size": 15,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

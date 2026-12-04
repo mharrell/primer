@@ -1,0 +1,180 @@
+{
+ "source": "beast_dungeon_repair_2nd_rarity3_num1_clear_5_1.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    4,
+    520,
+    62
+   ],
+   "text": "Let's take a closer look\nat Inheritance Stones",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    14,
+    92,
+    500,
+    162
+   ],
+   "text": "Trade Magicite Shards for Inheritance\nStones at Kaito's Exchange!",
+   "style": "body",
+   "erase": "text",
+   "size": 22,
+   "keys": [
+    "white",
+    "yellow",
+    "blue",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    200,
+    188,
+    570,
+    262
+   ],
+   "text": "Get Magicite Shards as\nMagicite Dungeon rewards!",
+   "style": "body",
+   "erase": "text",
+   "size": 22,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    14,
+    334,
+    262,
+    370
+   ],
+   "text": "Trade them for Inheritance",
+   "style": "body",
+   "erase": "text",
+   "size": 17,
+   "keys": [
+    "white",
+    "yellow",
+    "blue",
+    "dark"
+   ],
+   "dark": 50,
+   "textbox": [
+    14,
+    346,
+    262,
+    374
+   ]
+  },
+  {
+   "box": [
+    14,
+    370,
+    330,
+    412
+   ],
+   "text": "Stones at Kaito's Exchange!",
+   "style": "body",
+   "erase": "text",
+   "size": 17,
+   "keys": [
+    "white",
+    "yellow",
+    "blue",
+    "dark"
+   ],
+   "dark": 50,
+   "textbox": [
+    14,
+    372,
+    262,
+    400
+   ]
+  },
+  {
+   "box": [
+    274,
+    320,
+    440,
+    360
+   ],
+   "text": "Kaito's Exchange",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    462,
+    420,
+    568,
+    460
+   ],
+   "text": "and more",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    390,
+    490,
+    486,
+    534
+   ],
+   "text": "Inherit!",
+   "style": "red",
+   "erase": "text",
+   "fill": [
+    240,
+    110,
+    200
+   ],
+   "size": 20,
+   "keys": [
+    "white",
+    "pink",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    20,
+    668,
+    584,
+    718
+   ],
+   "text": "Inherit magicite effects to power up magicite!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 22,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

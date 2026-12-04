@@ -1,0 +1,103 @@
+{
+ "source": "beast_dungeon_repair_2nd_rarity3_num1_clear_4_1.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    4,
+    520,
+    62
+   ],
+   "text": "Here's how to\nuse them, kupo",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    86,
+    500,
+    146
+   ],
+   "text": "How to use Magicite",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    24,
+    96,
+    500,
+    146
+   ]
+  },
+  {
+   "box": [
+    56,
+    194,
+    352,
+    262
+   ],
+   "text": "Over time in battle, the\nMagicite Gauge fills!",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left"
+  },
+  {
+   "box": [
+    56,
+    340,
+    322,
+    412
+   ],
+   "text": "When it's full, release\nthe magicite's memory!",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left"
+  },
+  {
+   "box": [
+    54,
+    492,
+    244,
+    594
+   ],
+   "text": "Memory\nreleased!",
+   "style": "band",
+   "erase": true,
+   "size": 26
+  },
+  {
+   "box": [
+    40,
+    616,
+    570,
+    726
+   ],
+   "text": "Magicite power is unleashed\nfor a while!!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 30,
+   "keys": [
+    "white",
+    "yellow",
+    "pink",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

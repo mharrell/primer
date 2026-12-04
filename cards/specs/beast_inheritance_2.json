@@ -1,0 +1,126 @@
+{
+ "source": "beast_inheritance_2.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    4,
+    520,
+    62
+   ],
+   "text": "Let's look at what\ninheritance does",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    86,
+    440,
+    146
+   ],
+   "text": "Magicite Inheritance",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    24,
+    96,
+    440,
+    146
+   ]
+  },
+  {
+   "box": [
+    80,
+    154,
+    300,
+    190
+   ],
+   "text": "Inherit magicite effects",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left"
+  },
+  {
+   "box": [
+    290,
+    290,
+    516,
+    334
+   ],
+   "text": "Tap an inheritance slot and\npick an effect from the list",
+   "style": "body",
+   "erase": "text",
+   "size": 14,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    80,
+    344,
+    490,
+    384
+   ],
+   "text": "Build inheritance to raise stats",
+   "style": "body",
+   "erase": "text",
+   "size": 19,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left"
+  },
+  {
+   "box": [
+    140,
+    386,
+    324,
+    428
+   ],
+   "text": "Selecting materials\nbuilds inheritance",
+   "style": "body",
+   "erase": "text",
+   "size": 14,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    314,
+    620,
+    536,
+    680
+   ],
+   "text": "Stats go up each time\nthe gauge fills!!",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

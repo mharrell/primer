@@ -1,0 +1,89 @@
+{
+ "source": "generate_rainbow_crystal_2.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    0,
+    520,
+    62
+   ],
+   "text": "Power up with Rainbow\nCrystals, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    86,
+    440,
+    146
+   ],
+   "text": "Power up Memory Artifacts!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    440,
+    146
+   ]
+  },
+  {
+   "box": [
+    44,
+    210,
+    292,
+    282
+   ],
+   "text": "On the relic Enhance screen,\ntap \"Memory Artifacts\"!",
+   "style": "body",
+   "erase": "text",
+   "size": 15,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    344,
+    346,
+    570,
+    416
+   ],
+   "text": "Use Rainbow\nCrystals",
+   "style": "body",
+   "erase": "text",
+   "size": 22,
+   "keys": [
+    "white",
+    "yellow",
+    "blue",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    60,
+    644,
+    530,
+    718
+   ],
+   "text": "Power up Memory Artifacts!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 30,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

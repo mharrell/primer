@@ -1,0 +1,256 @@
+{
+ "source": "beast_dungeon_repair_2nd_rarity3_num1_clear_4_4.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    4,
+    520,
+    62
+   ],
+   "text": "There are two kinds:\nmain and sub, kupo",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    86,
+    440,
+    146
+   ],
+   "text": "Equipping Magicite",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    24,
+    96,
+    440,
+    146
+   ]
+  },
+  {
+   "box": [
+    72,
+    158,
+    250,
+    194
+   ],
+   "text": "How to equip",
+   "style": "body",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left",
+   "textbox": [
+    80,
+    158,
+    250,
+    194
+   ]
+  },
+  {
+   "box": [
+    56,
+    206,
+    284,
+    262
+   ],
+   "text": "Main",
+   "style": "red",
+   "fill": [
+    190,
+    120,
+    240
+   ],
+   "erase": true,
+   "size": 42
+  },
+  {
+   "box": [
+    326,
+    206,
+    524,
+    262
+   ],
+   "text": "Sub",
+   "style": "red",
+   "fill": [
+    250,
+    170,
+    40
+   ],
+   "erase": true,
+   "size": 42
+  },
+  {
+   "box": [
+    92,
+    272,
+    226,
+    306
+   ],
+   "text": "Equip only 1",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark",
+    "pink",
+    "blue"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    332,
+    272,
+    514,
+    306
+   ],
+   "text": "Equip up to 4",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    56,
+    376,
+    284,
+    480
+   ],
+   "text": "Releases the\nmagicite's memory\nand uses its skill!",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "pink",
+    "blue",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    300,
+    376,
+    544,
+    488
+   ],
+   "text": "Can't release the\nmemory, but some\nabilities still work!",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "textbox": [
+    300,
+    376,
+    544,
+    470
+   ]
+  },
+  {
+   "box": [
+    66,
+    526,
+    240,
+    562
+   ],
+   "text": "When equipped",
+   "style": "body",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left"
+  },
+  {
+   "box": [
+    390,
+    510,
+    516,
+    578
+   ],
+   "text": "Stats\nadded!!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    200,
+    576,
+    400,
+    610
+   ],
+   "text": "Super magicite skill",
+   "style": "body",
+   "erase": "text",
+   "fill": [
+    240,
+    110,
+    200
+   ],
+   "size": 20,
+   "keys": [
+    "white",
+    "pink",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    140,
+    614,
+    470,
+    650
+   ],
+   "text": "Magicite skill    Magicite effects",
+   "style": "body",
+   "erase": "text",
+   "fill": [
+    240,
+    110,
+    200
+   ],
+   "size": 20,
+   "keys": [
+    "white",
+    "pink",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

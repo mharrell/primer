@@ -1,0 +1,88 @@
+{
+ "source": "generate_rainbow_crystal_1.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    0,
+    520,
+    62
+   ],
+   "text": "Turn unneeded relics\ninto crystals, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    90,
+    440,
+    146
+   ],
+   "text": "Make Rainbow Crystals!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    440,
+    146
+   ]
+  },
+  {
+   "box": [
+    270,
+    176,
+    582,
+    250
+   ],
+   "text": "On Enhance or Inventory, tap\n\"Create Rainbow Crystals\"!",
+   "style": "body",
+   "erase": "text",
+   "size": 17,
+   "keys": [
+    "white",
+    "blue",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    104,
+    198,
+    252,
+    238
+   ],
+   "text": "Create Crystals",
+   "style": "body",
+   "erase": true,
+   "size": 14,
+   "textbox": [
+    110,
+    202,
+    250,
+    234
+   ]
+  },
+  {
+   "box": [
+    30,
+    612,
+    572,
+    712
+   ],
+   "text": "Create Rainbow Crystals from\nrelics and Rosetta Stones!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 30,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

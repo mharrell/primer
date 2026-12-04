@@ -1,0 +1,156 @@
+{
+ "source": "beast_dungeon_repair_2nd_rarity3_num1_clear_4_2.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    4,
+    520,
+    62
+   ],
+   "text": "Magicite are\npowerful, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    86,
+    440,
+    146
+   ],
+   "text": "Magicite Abilities",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    24,
+    96,
+    440,
+    146
+   ]
+  },
+  {
+   "box": [
+    70,
+    156,
+    330,
+    194
+   ],
+   "text": "1: Magicite effects",
+   "style": "body",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left",
+   "textbox": [
+    84,
+    156,
+    330,
+    194
+   ]
+  },
+  {
+   "box": [
+    66,
+    190,
+    544,
+    262
+   ],
+   "text": "From the start of battle, the whole\nparty gets all kinds of boosts!",
+   "style": "body",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    70,
+    290,
+    168,
+    360
+   ],
+   "text": "Element\nboost!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 16,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    426,
+    278,
+    536,
+    360
+   ],
+   "text": "Stat\nUP!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    70,
+    456,
+    330,
+    494
+   ],
+   "text": "2: Magicite skill",
+   "style": "body",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left",
+   "textbox": [
+    84,
+    456,
+    330,
+    494
+   ]
+  },
+  {
+   "box": [
+    66,
+    496,
+    572,
+    568
+   ],
+   "text": "While released, it uses skills on its own!\nAttacks, healing and more support you!",
+   "style": "body",
+   "erase": "text",
+   "size": 17,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "source": "stamina_recovery_agent_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "A handy item,\nkupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    42,
+    122,
+    450,
+    190
+   ],
+   "text": "Stamina Potions",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    42,
+    122,
+    400,
+    190
+   ]
+  },
+  {
+   "box": [
+    130,
+    284,
+    490,
+    322
+   ],
+   "text": "When you use a Stamina Potion...",
+   "style": "body",
+   "erase": "text",
+   "size": 19,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    276,
+    614,
+    598,
+    696
+   ],
+   "text": "Stamina restored!",
+   "style": "yellow",
+   "erase": true,
+   "size": 36,
+   "textbox": [
+    280,
+    620,
+    592,
+    692
+   ]
+  },
+  {
+   "box": [
+    60,
+    692,
+    524,
+    740
+   ],
+   "text": "*Stamina restored with potions can\n go over your max stamina",
+   "style": "body",
+   "erase": "text",
+   "size": 15,
+   "keys": [
+    "red",
+    "pink"
+   ],
+   "fill": [
+    240,
+    90,
+    110
+   ]
+  },
+  {
+   "box": [
+    60,
+    740,
+    524,
+    770
+   ],
+   "text": "*There's a limit on how many you can hold",
+   "style": "body",
+   "erase": "text",
+   "size": 15,
+   "keys": [
+    "red",
+    "pink"
+   ],
+   "fill": [
+    240,
+    90,
+    110
+   ]
+  }
+ ]
+}

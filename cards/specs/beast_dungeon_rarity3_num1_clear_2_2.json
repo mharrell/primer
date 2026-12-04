@@ -1,0 +1,220 @@
+{
+ "source": "beast_dungeon_rarity3_num1_clear_2_2.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    4,
+    520,
+    62
+   ],
+   "text": "Break through\nyour limits!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    86,
+    440,
+    146
+   ],
+   "text": "Magicite Level Break",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    24,
+    96,
+    440,
+    146
+   ]
+  },
+  {
+   "box": [
+    66,
+    158,
+    452,
+    196
+   ],
+   "text": "Level Break raises max Lv",
+   "style": "body",
+   "erase": "text",
+   "size": 22,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left"
+  },
+  {
+   "box": [
+    50,
+    326,
+    180,
+    392
+   ],
+   "text": "Lv MAX\nbase magicite",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "blue",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    236,
+    326,
+    352,
+    392
+   ],
+   "text": "Same as\nthe base",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    394,
+    332,
+    552,
+    402
+   ],
+   "text": "Base max\nLv UP!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 22,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    150,
+    398,
+    456,
+    428
+   ],
+   "text": "*Material magicite is consumed",
+   "style": "body",
+   "erase": "text",
+   "fill": [
+    240,
+    80,
+    80
+   ],
+   "keys": [
+    "red"
+   ],
+   "size": 16
+  },
+  {
+   "box": [
+    66,
+    464,
+    470,
+    500
+   ],
+   "text": "Skill evolution & new effects",
+   "style": "body",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left"
+  },
+  {
+   "box": [
+    146,
+    510,
+    266,
+    546
+   ],
+   "text": "Skill",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left"
+  },
+  {
+   "box": [
+    146,
+    564,
+    266,
+    600
+   ],
+   "text": "Skill",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left"
+  },
+  {
+   "box": [
+    70,
+    606,
+    540,
+    650
+   ],
+   "text": "Strong skills trigger more often!!",
+   "style": "caption",
+   "erase": "text",
+   "size": 24,
+   "keys": [
+    "white",
+    "blue",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    160,
+    648,
+    440,
+    680
+   ],
+   "text": "Learn new magicite effects too!",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

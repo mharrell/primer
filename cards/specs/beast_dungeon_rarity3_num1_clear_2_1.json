@@ -1,0 +1,161 @@
+{
+ "source": "beast_dungeon_rarity3_num1_clear_2_1.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    4,
+    520,
+    62
+   ],
+   "text": "Magicite grow\ntoo, you know",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    86,
+    420,
+    146
+   ],
+   "text": "Enhance Magicite",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    24,
+    96,
+    420,
+    146
+   ]
+  },
+  {
+   "box": [
+    60,
+    164,
+    350,
+    202
+   ],
+   "text": "Gain EXP by fusing",
+   "style": "body",
+   "erase": "text",
+   "size": 22,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left"
+  },
+  {
+   "box": [
+    278,
+    232,
+    380,
+    264
+   ],
+   "text": "Arcana",
+   "style": "body",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    62,
+    378,
+    140,
+    410
+   ],
+   "text": "Magicite",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    292,
+    356,
+    362,
+    388
+   ],
+   "text": "Magicite",
+   "style": "body",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    60,
+    470,
+    370,
+    508
+   ],
+   "text": "Gain EXP in battle",
+   "style": "body",
+   "erase": "text",
+   "size": 22,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left"
+  },
+  {
+   "box": [
+    392,
+    506,
+    496,
+    580
+   ],
+   "text": "Bonuses\ntoo!",
+   "style": "red",
+   "fill": [
+    220,
+    40,
+    40
+   ],
+   "erase": true,
+   "size": 22
+  },
+  {
+   "box": [
+    40,
+    662,
+    560,
+    718
+   ],
+   "text": "Raise EXP to level up magicite!!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 28,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

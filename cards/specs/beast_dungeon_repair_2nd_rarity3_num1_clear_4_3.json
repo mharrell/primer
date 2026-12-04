@@ -1,0 +1,101 @@
+{
+ "source": "beast_dungeon_repair_2nd_rarity3_num1_clear_4_3.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    4,
+    520,
+    62
+   ],
+   "text": "Release the magicite's\nmemory, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    86,
+    440,
+    146
+   ],
+   "text": "Magicite Abilities",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    24,
+    96,
+    440,
+    146
+   ]
+  },
+  {
+   "box": [
+    70,
+    156,
+    360,
+    194
+   ],
+   "text": "3: Super magicite skill",
+   "style": "body",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "align": "left",
+   "textbox": [
+    84,
+    156,
+    360,
+    194
+   ]
+  },
+  {
+   "box": [
+    100,
+    200,
+    510,
+    246
+   ],
+   "text": "When released, it uses a powerful skill!",
+   "style": "body",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    26,
+    540,
+    592,
+    712
+   ],
+   "text": "The memory sealed in the\nmagicite fights with you!!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 32,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "textbox": [
+    26,
+    544,
+    584,
+    666
+   ]
+  }
+ ]
+}

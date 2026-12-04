@@ -1,0 +1,384 @@
+{
+ "source": "brave_series_bonus_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Get stronger,\nkupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    92,
+    126,
+    420,
+    190
+   ],
+   "text": "Brave Resonance",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    36,
+    206,
+    470,
+    276
+   ],
+   "text": "In special dungeons with\nBrave Resonance...",
+   "style": "body",
+   "erase": true,
+   "size": 22,
+   "textbox": [
+    36,
+    206,
+    470,
+    280
+   ]
+  },
+  {
+   "box": [
+    116,
+    333,
+    192,
+    355
+   ],
+   "text": "Warrior of Light",
+   "style": "body",
+   "erase": "text",
+   "size": 9,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    194,
+    333,
+    270,
+    355
+   ],
+   "text": "Firion",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    272,
+    333,
+    348,
+    355
+   ],
+   "text": "Luneth",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    352,
+    333,
+    428,
+    355
+   ],
+   "text": "Cecil",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    428,
+    333,
+    504,
+    355
+   ],
+   "text": "Bartz",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    116,
+    410,
+    192,
+    432
+   ],
+   "text": "Terra",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    194,
+    410,
+    270,
+    432
+   ],
+   "text": "Cloud",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    272,
+    410,
+    348,
+    432
+   ],
+   "text": "Squall",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    352,
+    410,
+    428,
+    432
+   ],
+   "text": "Zidane",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    428,
+    410,
+    504,
+    432
+   ],
+   "text": "Tidus",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    116,
+    486,
+    192,
+    508
+   ],
+   "text": "Shantotto",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    194,
+    486,
+    270,
+    508
+   ],
+   "text": "Vaan",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    272,
+    486,
+    348,
+    508
+   ],
+   "text": "Lightning",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    352,
+    486,
+    428,
+    508
+   ],
+   "text": "Y'shtola",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    428,
+    486,
+    504,
+    508
+   ],
+   "text": "Lann",
+   "style": "body",
+   "erase": "text",
+   "size": 11,
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    100,
+    500,
+    596,
+    582
+   ],
+   "text": "Each one has its own set of\nmembers who resonate!",
+   "style": "body",
+   "erase": true,
+   "size": 22,
+   "textbox": [
+    116,
+    502,
+    594,
+    580
+   ]
+  },
+  {
+   "box": [
+    30,
+    594,
+    300,
+    664
+   ],
+   "text": "Those members get:",
+   "style": "body",
+   "erase": true,
+   "size": 24,
+   "textbox": [
+    30,
+    596,
+    300,
+    664
+   ]
+  },
+  {
+   "box": [
+    40,
+    654,
+    428,
+    790
+   ],
+   "text": "Stats UP!\nEXP UP!\nRelic stats UP!",
+   "style": "yellow",
+   "erase": true,
+   "size": 30,
+   "textbox": [
+    62,
+    654,
+    426,
+    778
+   ]
+  }
+ ]
+}
