@@ -1,0 +1,109 @@
+{
+"kind": "pattern",
+"entries": [
+[
+"^(.+?)属性軽減【効果：小】$",
+"{1} resistance (small)"
+],
+[
+"^(.+?)属性軽減$",
+"{1} resistance"
+],
+[
+"^(.+?)属性ダメージを少しだけ軽減する$",
+"Slightly reduces {1} damage taken"
+],
+[
+"^パーティの(FF\\S+?)シリーズ英雄の人数に応じてダメージがUPする\\(最大(\\d+)%\\)$",
+"Damage up by the number of {1} heroes in the party (max {2}%)"
+],
+[
+"^パーティの(FF\\S+?)シリーズ英雄の人数に応じて攻撃&魔力&防御&魔防&精神のステータスがアップする$",
+"ATK, MAG, DEF, RES and MND up by the number of {1} heroes in the party"
+],
+[
+"^味方の(.+?)属性のまといの人数に応じて、ダメージがUPする\\(最大(\\d+)%\\)$",
+"Damage up by the number of allies imbued with {1} (max {2}%)"
+],
+[
+"^味方の(.+?)属性のまといの人数に応じて、自身の待機時間を短縮する\\(最大(\\d+)%\\)$",
+"Shorter cast time by the number of allies imbued with {1} (max {2}%)"
+],
+[
+"^味方の(.+?)属性のまといの人数に応じて、自身の物理or魔法ダメージを軽減\\(最大(\\d+)%\\)$",
+"Less physical or magic damage taken by the number of allies imbued with {1} (max {2}%)"
+],
+[
+"^味方の(.+?)属性のまとい人数に応じて、(.+?)属性物理ダメージがUPする\\(最大(\\d+)%\\)$",
+"{2} physical damage up by the number of allies imbued with {1} (max {3}%)"
+],
+[
+"^(.+?)属性攻撃力Lvの段階に応じてダメージアップ\\(最大(\\d+)%\\)$",
+"Damage up with {1} attack level (max {2}%)"
+],
+[
+"^(.+?)属性攻撃力Lvに応じてダメUP$",
+"Damage up with {1} attack level"
+],
+[
+"^回廊の狭間 (S\\d+) ?-(\\d+)\\(物理有効タイプ・難易度(\\d+)\\)$",
+"Corridor Rift {1}-{2} (Physical-effective, Difficulty {3})"
+],
+[
+"^回廊の狭間 (S\\d+) ?-(\\d+)\\(難易度(\\d+)\\)$",
+"Corridor Rift {1}-{2} (Difficulty {3})"
+],
+[
+"^「(.+?)」をマスタークリア$",
+"Master-clear \"{1}\""
+],
+[
+"^(.+?)属性攻撃のダメージが(\\d+)%UPする$",
+"{1} attack damage +{2}%"
+],
+[
+"^(.+?)属性のアビリティのダメージが(\\d+)％UPする$",
+"{1} ability damage +{2}%"
+],
+[
+"^(.+?)のダメージが(\\d+)％UPする$",
+"{1} damage +{2}%"
+],
+[
+"^(.+?)装備でダメージ(\\d+)%UP$",
+"+{2}% damage with a {1} equipped"
+],
+[
+"^(.+?)を装備しているとダメージが(\\d+)%UPする$",
+"+{2}% damage while a {1} is equipped"
+],
+[
+"^(.+?)★(\\d)が装備可能になる$",
+"Can equip {2}-star {1}"
+],
+[
+"^(.+?)★(\\d)装備可能$",
+"Can equip {2}-star {1}"
+],
+[
+"^(HP|攻撃力|魔力|防御力|魔法防御|精神|命中|回避|素早さ)が(\\d+)増える$",
+"{1} +{2}"
+],
+[
+"^(.+?)の力が秘められたスフィア$",
+"A sphere holding the power of a {1}"
+],
+[
+"^レジェンドスフィア[（(](.+)[)）]$",
+"Legend Sphere ({1})"
+],
+[
+"^レコードボード[（(](.+)[)）]$",
+"Record Board ({1})"
+],
+[
+"^たたかうが(.+?)属性全体魔法攻撃になる\\(威力：(.+?)\\)$",
+"Attack becomes a group {1} magic attack (power: {2})"
+]
+]
+}

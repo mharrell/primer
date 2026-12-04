@@ -1,0 +1,19 @@
+{
+"kind": "phrase",
+"entries": {
+"魔法防御": "RES",
+"命中": "ACC",
+"回避": "EVA",
+"素早さ": "SPD",
+"大": "large",
+"中": "medium",
+"小": "small",
+"ダークナイト": "Dark Knight",
+"スーパーモンク": "Super Monk",
+"魔獣使い": "Beastmaster",
+"砲撃士": "Cannoneer",
+"風": "Wind",
+"炎or風": "Fire or Wind",
+"すっぴん": "Freelancer"
+}
+}
