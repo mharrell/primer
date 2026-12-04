@@ -34,6 +34,26 @@ HOST = "dff.sp.mbga.jp"
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # the Primer checkout
 # the battle page and every battle endpoint (begin/init/win/lose/escape, event variants included)
 BATTLE_RX = re.compile(r"^/dff/battle/|/(get_battle_init_data|begin_battle\w*|win_battle|lose_battle|escape_battle|quit_battle|battle_win|battle_lose)$|/battle/(win|lose|escape|begin_session|begin_battle)")
+# Experimental battle text (primer_battle_text): wraps kickmotor.nativefn.call, the one bridge the battle
+# scripts use to drive the native renderer, and swaps the text of "setText" commands for English from
+# /__primer_battle_dict just before they're drawn. Commands may arrive as objects or JSON strings.
+BATTLE_HOOK = (
+    "<script>(function(){var D=null,J=/[\\u3040-\\u30ff\\u3400-\\u9fff]/;"
+    "function dict(){if(D)return D;try{var x=new XMLHttpRequest();x.open('GET','/__primer_battle_dict',false);x.send();"
+    "D=JSON.parse(x.responseText||'{}');}catch(_){D={};}return D;}"
+    "function en(t){if(typeof t!=='string'||!J.test(t))return null;var d=dict(),e=d[t];if(e===undefined)e=d[t.trim()];return typeof e==='string'?e:null;}"
+    "function fixc(c){if(c&&c.exec==='setText'){var e=en(c.text);if(e!==null)c.text=e;}}"
+    "function fix(a){if(!a)return a;if(typeof a==='string'){if(a.indexOf('setText')<0)return a;try{var o=JSON.parse(a);fix(o);return JSON.stringify(o);}catch(_){return a;}}"
+    "if(Array.isArray(a)){for(var i=0;i<a.length;i++){if(typeof a[i]==='string')a[i]=fix(a[i]);else if(Array.isArray(a[i]))fix(a[i]);else fixc(a[i]);}}else fixc(a);return a;}"
+    # the battle scripts call kickmotor.animation.processAnimation(stream) (a JS wrapper over the native
+    # bridge); wrap that, and the bridge call itself in case a script goes straight to it
+    "function hook(){var k=window.kickmotor,ok=false;if(!k)return false;"
+    "var a=k.animation;if(a&&typeof a.processAnimation==='function'){if(!a.__pr){var p=a.processAnimation;"
+    "a.processAnimation=function(s){try{fix(s);}catch(_){}return p.apply(this,arguments);};a.__pr=1;}ok=true;}"
+    "var f=k.nativefn;if(f&&typeof f.call==='function'&&!f.__pr){try{var o=f.call;f.call=function(n,x){if(n==='processAnimation'){try{arguments[1]=fix(x);}catch(_){}}"
+    "return o.apply(this,arguments);};f.__pr=1;}catch(_){}}return ok;}"
+    "if(!hook()){var n=0,iv=setInterval(function(){if(hook()||++n>800)clearInterval(iv);},25);}})();</script>"
+)
 try:
     VERSION = open(os.path.join(REPO, "VERSION"), encoding="utf-8").read().strip()
 except OSError:
@@ -155,6 +175,9 @@ class Primer:
         loader.add_option("primer_volumes", str, os.path.join(REPO, "volumes"), "directory of translation volumes")
         loader.add_option("primer_update_check", bool, True, "on start, check the Primer git repository for newer translations (notify only)")
         loader.add_option("primer_debug", str, "", "comma-separated English labels whose page layout is reported to primer_debug.jsonl")
+        loader.add_option("primer_battle_text", bool, False,
+                          "EXPERIMENTAL: show battle text in English by hooking the battle page's draw calls; "
+                          "battle data itself is never changed")
         loader.add_option("primer_images", str, os.path.join(REPO, "local", "images"),
                           "directory of English replacement images (func_tutorial/<key>/pic_<n>.png)")
 
@@ -178,6 +201,11 @@ class Primer:
             except OSError as e:
                 ctx.log.warn(f"[primer] debug report not saved: {e}")
             flow.response = http.Response.make(204)
+            return
+        # English names for the current battle, requested by the battle page hook (BATTLE_HOOK)
+        if flow.request.pretty_host == HOST and flow.request.path.startswith("/__primer_battle_dict"):
+            body = json.dumps(getattr(self, "battle_dict", {}) or {}, ensure_ascii=True)
+            flow.response = http.Response.make(200, body, {"Content-Type": "application/json", "Cache-Control": "no-store"})
             return
         # English replacement images, requested by the page script instead of the Japanese ones
         if flow.request.pretty_host == HOST and flow.request.path.startswith("/__primer_img/"):
@@ -271,6 +299,8 @@ class Primer:
         # every win came back "is_cheated": 1 and was voided. Leave anything battle-related
         # exactly as the server sent it.
         if BATTLE_RX.search(path):
+            if ctx.options.primer_battle_text:
+                self.battle_text(flow, path)  # reads the battle data, never changes it
             return
         ctype = flow.response.headers.get("content-type") or ""
         if "html" in ctype:
@@ -302,6 +332,43 @@ class Primer:
     # The shell page carries the interface string table: <script id="text-master">{id: text}</script>.
     # Each value is replaced by the "ui" volume (Japanese text -> English), else by a phrase.
     TEXT_MASTER = re.compile(r'(<script[^>]*id="text-master"[^>]*>)(.*?)(</script>)', re.S)
+
+    def battle_text(self, flow, path):
+        """Experimental English battle text without touching battle data.
+
+        get_battle_init_data is only READ: its Japanese strings are translated on a private copy into
+        self.battle_dict, which the battle page fetches from /__primer_battle_dict. The battle page
+        (/dff/battle/) gets BATTLE_HOOK, which swaps text inside the renderer's setText commands just
+        before they are drawn. The response bodies the server's checks are based on stay byte-identical."""
+        ctype = flow.response.headers.get("content-type") or ""
+        if path.endswith("get_battle_init_data") and "json" in ctype:
+            try:
+                copy = json.loads(flow.response.get_text())
+            except (ValueError, TypeError):
+                return
+            before = []
+
+            def walk(o):
+                if isinstance(o, dict):
+                    for v in o.values():
+                        walk(v)
+                elif isinstance(o, list):
+                    for v in o:
+                        walk(v)
+                elif isinstance(o, str) and self.JP.search(o):
+                    before.append(o)
+            walk(copy)
+            box = {"x": list(before)}
+            self.phrases(box)  # same lookups as everywhere else, on a throwaway copy
+            self.battle_dict = {a: self.named(b) for a, b in zip(before, box["x"]) if a != b and not self.JP.search(b)}
+            # the scripts turn the data's {n} line-break marker into a real newline before drawing
+            self.battle_dict.update({a.replace("{n}", "\n"): b.replace("{n}", "\n") for a, b in list(self.battle_dict.items()) if "{n}" in a})
+            ctx.log.info(f"[primer] battle text: {len(self.battle_dict)} of {len(before)} strings ready (data untouched)")
+        elif path.startswith("/dff/battle/") and "html" in ctype:
+            html = flow.response.get_text() or ""
+            if "<head>" in html:
+                flow.response.set_text(html.replace("<head>", "<head>" + BATTLE_HOOK, 1))
+                ctx.log.info("[primer] battle page: text hook added")
 
     SHELL_NAME = re.compile(r'("(?:name|title|series_formal_name)":")((?:[^"\\]|\\.)*)"')
 
