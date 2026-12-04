@@ -1,0 +1,20 @@
+{
+"kind": "phrase",
+"built_by": "chunk",
+"order": "notice_order.json",
+"entries": {
+"X(旧:Twitter)内で有限スロットルクイズ開催中！": "Limited Slot Quiz now on X (formerly Twitter)!",
+"キャンペーンにご参加いただいた方から": "From everyone who takes part in the campaign,",
+"抽選で合計25名様に、「アニマレンズLv5」1000個をプレゼント！": "25 winners in total will be drawn to receive 1000 \"Anima Lens Lv5\"!",
+"参加方法": "How to take part",
+"公式X(旧:Twitter)をフォローしていただき、ハッシュタグ「#FFRK出張有限スロットルクイズ」のついた、クイズ画像付きのポストに返信で解答いただくことで参加いただけます。": "Follow the official X (formerly Twitter) account and answer by replying to the quiz-image posts tagged with the hashtag \"#FFRK出張有限スロットルクイズ\".",
+"解答期間": "Answer periods",
+"第1問：2026年12月4日(金) 18:00～2026年12月5日(土) 17:59": "Quiz 1: Fri 12/4/2026 18:00 – Sat 12/5/2026 17:59",
+"第2問：2026年12月5日(土) 18:00～2026年12月6日(日) 17:59": "Quiz 2: Sat 12/5/2026 18:00 – Sun 12/6/2026 17:59",
+"第3問：2026年12月6日(日) 18:00～2026年12月7日(月) 17:59": "Quiz 3: Sun 12/6/2026 18:00 – Mon 12/7/2026 17:59",
+"第4問：2026年12月7日(月) 18:00～2026年12月8日(火) 17:59": "Quiz 4: Mon 12/7/2026 18:00 – Tue 12/8/2026 17:59",
+"第5問：2026年12月8日(火) 18:00～2026年12月9日(水) 17:59": "Quiz 5: Tue 12/8/2026 18:00 – Wed 12/9/2026 17:59",
+"※計5問のクイズがポストされ、各問題ごとに5名様の抽選を行います。": "*5 quizzes are posted in total, with 5 winners drawn for each.",
+"今すぐキャンペーンに参加！": "Join the campaign now!"
+}
+}
