@@ -1,0 +1,25 @@
+{
+"kind": "phrase",
+"built_by": "chunk",
+"order": "lab4_order.json",
+"entries": {
+"強力な敵とのバトルに突入します": "Enter a battle with strong enemies",
+"・HPが減ると使う": "・Used when HP drops:",
+"「地獄の火炎」": "\"Hellfire\"",
+"の効果がある": " effect",
+"堅牢の絵画": "Onslaught Painting",
+"火炎": "Flame",
+"地獄の火炎": "Hellfire",
+"ストーム{n}スティール": "Storm{n}Steal",
+"ストームスティール": "Storm Steal",
+"おっ！　やわらかい……": "Oh! So soft...",
+"それで充分だろ？": "That's enough, right?",
+"なんなら、オレが添い寝してやろうか？": "Want me to keep you company tonight?",
+"誰かを助けるのに理由がいるかい？": "You don't need a reason to help someone, right?",
+"レジェンドマテリア用_ジタン2": "Legend Materia: Zidane 2",
+"ストライク[n}ボルト": "Strike Bolt",
+"パイレーツ{n}スティール": "Pirate{n}Steal",
+"パイレーツスティール": "Pirate Steal",
+"レジェンドマテリア用_ティファ2": "Legend Materia: Tifa 2"
+}
+}
