@@ -1,0 +1,139 @@
+{
+ "source": "second_enter_beast_dungeon_list_1.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    4,
+    520,
+    62
+   ],
+   "text": "Uncover the secrets of\nMagicite Dungeons, kupo",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    66,
+    86,
+    514,
+    146
+   ],
+   "text": "About Magicite Dungeon rules",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    66,
+    96,
+    514,
+    146
+   ]
+  },
+  {
+   "box": [
+    76,
+    154,
+    364,
+    194
+   ],
+   "text": "No Friend Summons",
+   "style": "yellow",
+   "erase": "text",
+   "size": 20,
+   "align": "left",
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    264,
+    204,
+    526,
+    276
+   ],
+   "text": "Use magicite instead to\ntake on tough dungeons!",
+   "style": "body",
+   "erase": "text",
+   "keys": [
+    "white",
+    "pink"
+   ],
+   "size": 18
+  },
+  {
+   "box": [
+    76,
+    330,
+    370,
+    370
+   ],
+   "text": "No Memory Resonance",
+   "style": "yellow",
+   "erase": "text",
+   "size": 20,
+   "align": "left",
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    264,
+    379,
+    524,
+    444
+   ],
+   "text": "There's no Memory Resonance\nin magicite memory worlds!",
+   "style": "body",
+   "erase": "text",
+   "keys": [
+    "white",
+    "pink"
+   ],
+   "size": 18
+  },
+  {
+   "box": [
+    76,
+    498,
+    342,
+    538
+   ],
+   "text": "About continues",
+   "style": "yellow",
+   "erase": "text",
+   "size": 20,
+   "align": "left",
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    264,
+    560,
+    524,
+    632
+   ],
+   "text": "You can't continue\nin magicite dungeons",
+   "style": "body",
+   "erase": "text",
+   "keys": [
+    "white",
+    "pink"
+   ],
+   "size": 18
+  }
+ ]
+}

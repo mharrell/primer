@@ -1,0 +1,73 @@
+{
+ "source": "record_dungeon_battle_list_1.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    8,
+    520,
+    58
+   ],
+   "text": "Look for treasure\nchests, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    86,
+    442,
+    146
+   ],
+   "text": "Explore the dungeon!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    24,
+    96,
+    442,
+    146
+   ]
+  },
+  {
+   "box": [
+    290,
+    198,
+    562,
+    296
+   ],
+   "text": "Slide in any direction\nto explore!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 28
+  },
+  {
+   "box": [
+    298,
+    298,
+    528,
+    346
+   ],
+   "text": "Maybe there's a chest...?",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20
+  },
+  {
+   "box": [
+    28,
+    492,
+    306,
+    584
+   ],
+   "text": "Tap an icon and\nyou'll move ahead!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 28
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "source": "anytime_music_room_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Enjoy great\nmusic, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    42,
+    122,
+    332,
+    190
+   ],
+   "text": "Music Room",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    60,
+    186,
+    312,
+    290
+   ],
+   "text": "Get \"Music Memories\"\nfrom events\nand more...",
+   "style": "body",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark",
+    "blue"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    318,
+    246,
+    568,
+    324
+   ],
+   "text": "...then in the Music\nRoom in the Menu...",
+   "style": "body",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark",
+    "blue"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    250,
+    646,
+    596,
+    748
+   ],
+   "text": "Listen to the music\nyou've collected!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 32,
+   "keys": [
+    "white",
+    "yellow",
+    "dark",
+    "blue"
+   ],
+   "dark": 50
+  }
+ ]
+}

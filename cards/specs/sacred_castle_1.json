@@ -1,0 +1,66 @@
+{
+ "source": "sacred_castle_1.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    0,
+    520,
+    72
+   ],
+   "text": "Needed to get Memory\nArtifacts, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    86,
+    432,
+    146
+   ],
+   "text": "Collect Artifact Tablets!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    432,
+    146
+   ]
+  },
+  {
+   "box": [
+    242,
+    178,
+    580,
+    258
+   ],
+   "text": "Collect Artifact Tablets from\nevent rewards and more...",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 22
+  },
+  {
+   "box": [
+    22,
+    610,
+    580,
+    716
+   ],
+   "text": "Use Artifact Tablets to break\nthe seal on Memory Artifacts!",
+   "style": "band",
+   "erase": "text",
+   "keys": [
+    "white",
+    "blue",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 30
+  }
+ ]
+}

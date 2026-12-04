@@ -1,0 +1,121 @@
+{
+ "source": "ability_generation_1.png",
+ "boxes": [
+  {
+   "box": [
+    344,
+    10,
+    510,
+    60
+   ],
+   "text": "Collect orbs!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    78,
+    352,
+    146
+   ],
+   "text": "Create Abilities",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    74,
+    156,
+    422,
+    198
+   ],
+   "text": "1. Defeat enemies to get orbs!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20,
+   "align": "left"
+  },
+  {
+   "box": [
+    74,
+    324,
+    572,
+    366
+   ],
+   "text": "2. Get orbs as dungeon clear rewards!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20,
+   "align": "left",
+   "textbox": [
+    74,
+    324,
+    496,
+    366
+   ]
+  },
+  {
+   "box": [
+    74,
+    494,
+    572,
+    534
+   ],
+   "text": "3. Create abilities from your orbs!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20,
+   "align": "left",
+   "textbox": [
+    74,
+    494,
+    496,
+    534
+   ]
+  },
+  {
+   "box": [
+    274,
+    568,
+    394,
+    620
+   ],
+   "text": "Create!",
+   "style": "yellow",
+   "erase": false,
+   "clear": true,
+   "size": 28
+  },
+  {
+   "box": [
+    110,
+    668,
+    202,
+    704
+   ],
+   "text": "Orbs",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20
+  },
+  {
+   "box": [
+    398,
+    668,
+    520,
+    704
+   ],
+   "text": "Ability",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20
+  }
+ ]
+}

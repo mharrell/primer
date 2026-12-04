@@ -3,13 +3,19 @@
  "boxes": [
   {
    "box": [
-    56,
-    26,
+    74,
+    10,
     240,
     64
    ],
    "text": "Cid's",
-   "style": "header"
+   "style": "header",
+   "textbox": [
+    72,
+    26,
+    240,
+    64
+   ]
   },
   {
    "box": [

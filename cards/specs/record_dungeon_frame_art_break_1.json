@@ -1,0 +1,168 @@
+{
+ "source": "record_dungeon_frame_art_break_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Not your usual\nparty, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    42,
+    134,
+    478,
+    196
+   ],
+   "text": "Broken Painting rules",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    84,
+    212,
+    270,
+    252
+   ],
+   "text": "GUEST members",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "orange",
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 22
+  },
+  {
+   "box": [
+    56,
+    250,
+    272,
+    294
+   ],
+   "text": "Levels don't go up",
+   "style": "body",
+   "erase": "text",
+   "keys": [
+    "white"
+   ],
+   "size": 20
+  },
+  {
+   "box": [
+    144,
+    338,
+    216,
+    378
+   ],
+   "text": "You",
+   "style": "body",
+   "erase": "text",
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 22
+  },
+  {
+   "box": [
+    68,
+    374,
+    258,
+    420
+   ],
+   "text": "Start at Lv1",
+   "style": "yellow",
+   "erase": "text",
+   "size": 24,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    44,
+    476,
+    272,
+    564
+   ],
+   "text": "Relics, soul breaks\nand more are fixed!",
+   "style": "band",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "textbox": [
+    44,
+    476,
+    270,
+    552
+   ]
+  },
+  {
+   "box": [
+    204,
+    648,
+    540,
+    726
+   ],
+   "text": "Members with a lock icon\ncan't be changed",
+   "style": "yellow",
+   "erase": "text",
+   "size": 24,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

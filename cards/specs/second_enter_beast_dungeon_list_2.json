@@ -1,0 +1,66 @@
+{
+ "source": "second_enter_beast_dungeon_list_2.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    4,
+    520,
+    62
+   ],
+   "text": "Elarra lends you\nher power, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    22,
+    84,
+    510,
+    146
+   ],
+   "text": "Magicite Dungeons: Elarra's power",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    22,
+    96,
+    510,
+    146
+   ]
+  },
+  {
+   "box": [
+    372,
+    218,
+    550,
+    300
+   ],
+   "text": "Use her power\nin battle!",
+   "style": "band",
+   "erase": false,
+   "size": 22,
+   "textbox": [
+    368,
+    214,
+    534,
+    300
+   ],
+   "clear": true
+  },
+  {
+   "box": [
+    28,
+    592,
+    578,
+    690
+   ],
+   "text": "Borrow Elarra's power to take\non Magicite Dungeons!",
+   "style": "yellow",
+   "erase": false,
+   "clear": true,
+   "size": 30
+  }
+ ]
+}

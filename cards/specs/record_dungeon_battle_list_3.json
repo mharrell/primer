@@ -1,0 +1,120 @@
+{
+ "source": "record_dungeon_battle_list_3.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    8,
+    520,
+    58
+   ],
+   "text": "A handy feature,\nkupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    86,
+    422,
+    146
+   ],
+   "text": "Watch the Theater!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    24,
+    96,
+    422,
+    146
+   ]
+  },
+  {
+   "box": [
+    22,
+    228,
+    334,
+    308
+   ],
+   "text": "Rewatch the\nconversations!",
+   "style": "band",
+   "erase": "text",
+   "size": 30,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    330,
+    166,
+    484,
+    194
+   ],
+   "text": "From the start",
+   "style": "yellow",
+   "erase": "flat",
+   "color": [
+    72,
+    72,
+    70
+   ],
+   "size": 18
+  },
+  {
+   "box": [
+    386,
+    281,
+    552,
+    311
+   ],
+   "text": "Skip button",
+   "style": "yellow",
+   "erase": "flat",
+   "color": [
+    72,
+    72,
+    70
+   ],
+   "size": 20
+  },
+  {
+   "box": [
+    410,
+    535,
+    566,
+    593
+   ],
+   "text": "Message\nspeed",
+   "style": "yellow",
+   "erase": "flat",
+   "color": [
+    72,
+    72,
+    70
+   ],
+   "size": 20
+  },
+  {
+   "box": [
+    41,
+    623,
+    222,
+    683
+   ],
+   "text": "Auto-advance\nmessages",
+   "style": "yellow",
+   "erase": "flat",
+   "color": [
+    72,
+    72,
+    70
+   ],
+   "size": 20
+  }
+ ]
+}

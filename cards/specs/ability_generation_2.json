@@ -1,0 +1,71 @@
+{
+ "source": "ability_generation_2.png",
+ "boxes": [
+  {
+   "box": [
+    340,
+    10,
+    512,
+    54
+   ],
+   "text": "Sorting is handy too!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    18,
+    86,
+    434,
+    158
+   ],
+   "text": "Find what you want by\ncategory, type and effect",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 28
+  },
+  {
+   "box": [
+    18,
+    174,
+    334,
+    226
+   ],
+   "text": "Ability categories",
+   "style": "greenbig",
+   "erase": "text",
+   "keys": [
+    "green",
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 30
+  },
+  {
+   "box": [
+    116,
+    424,
+    484,
+    476
+   ],
+   "text": "Ability types and effects",
+   "style": "red",
+   "erase": "text",
+   "fill": [
+    240,
+    110,
+    220
+   ],
+   "keys": [
+    "pink",
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 30
+  }
+ ]
+}

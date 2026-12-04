@@ -1,0 +1,72 @@
+{
+ "source": "ability_generation_3.png",
+ "boxes": [
+  {
+   "box": [
+    340,
+    10,
+    512,
+    54
+   ],
+   "text": "Sorting is handy too!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    16,
+    86,
+    496,
+    158
+   ],
+   "text": "You can also search the abilities\na chosen member can equip!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 26
+  },
+  {
+   "box": [
+    198,
+    292,
+    540,
+    340
+   ],
+   "text": "Select Yuna and...",
+   "style": "red",
+   "erase": "text",
+   "fill": [
+    240,
+    110,
+    220
+   ],
+   "keys": [
+    "pink",
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 26
+  },
+  {
+   "box": [
+    140,
+    572,
+    578,
+    678
+   ],
+   "text": "...choose from the abilities\nYuna can equip",
+   "style": "yellow",
+   "erase": "text",
+   "size": 32,
+   "keys": [
+    "white",
+    "yellow",
+    "dark",
+    "orange"
+   ],
+   "dark": 50
+  }
+ ]
+}

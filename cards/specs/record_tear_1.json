@@ -1,0 +1,154 @@
+{
+ "source": "record_tear_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Grow your members\neven more, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    40,
+    126,
+    490,
+    190
+   ],
+   "text": "Raise stats with Crystal Water",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    223,
+    310,
+    291,
+    346
+   ],
+   "text": "MND",
+   "style": "red",
+   "fill": [
+    40,
+    110,
+    210
+   ],
+   "size": 22
+  },
+  {
+   "box": [
+    473,
+    329,
+    560,
+    364
+   ],
+   "text": "ATK",
+   "style": "red",
+   "fill": [
+    40,
+    110,
+    210
+   ],
+   "size": 22
+  },
+  {
+   "box": [
+    217,
+    417,
+    285,
+    452
+   ],
+   "text": "RES",
+   "style": "red",
+   "fill": [
+    40,
+    110,
+    210
+   ],
+   "size": 22
+  },
+  {
+   "box": [
+    467,
+    435,
+    554,
+    471
+   ],
+   "text": "DEF",
+   "style": "red",
+   "fill": [
+    40,
+    110,
+    210
+   ],
+   "size": 22
+  },
+  {
+   "box": [
+    335,
+    489,
+    398,
+    524
+   ],
+   "text": "MAG",
+   "style": "red",
+   "fill": [
+    40,
+    110,
+    210
+   ],
+   "size": 22
+  },
+  {
+   "box": [
+    42,
+    554,
+    384,
+    670
+   ],
+   "text": "Max out every\nstat...",
+   "style": "red",
+   "erase": true,
+   "fill": [
+    240,
+    120,
+    200
+   ],
+   "size": 34
+  }
+ ]
+}

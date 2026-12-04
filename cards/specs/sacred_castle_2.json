@@ -1,0 +1,116 @@
+{
+ "source": "sacred_castle_2.png",
+ "boxes": [
+  {
+   "box": [
+    66,
+    4,
+    222,
+    40
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    0,
+    36,
+    328,
+    108
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    352,
+    4,
+    504,
+    66
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    366,
+    10,
+    490,
+    60
+   ],
+   "size": 14,
+   "text": "Pick the statue of the\nweapon type you want!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    20,
+    90,
+    458,
+    146
+   ],
+   "text": "Get Memory Artifacts!",
+   "style": "band",
+   "erase": "text",
+   "dark": 50,
+   "keys": [
+    "white",
+    "dark"
+   ]
+  },
+  {
+   "box": [
+    36,
+    154,
+    496,
+    194
+   ],
+   "text": "To the Artifact Castle, where Memory Artifacts sleep!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 20,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    236,
+    290,
+    570,
+    352
+   ],
+   "text": "From \"Exchange\" on the Home screen,\ntap the \"Artifact Castle\" banner!",
+   "style": "band",
+   "erase": "text",
+   "size": 18,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    34,
+    616,
+    578,
+    722
+   ],
+   "text": "Tap a weapon-type statue to enter\nthe room of Memory Artifacts!",
+   "style": "band",
+   "erase": "text",
+   "size": 30,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

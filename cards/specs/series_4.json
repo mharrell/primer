@@ -1,0 +1,115 @@
+{
+ "source": "series_4.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Get stronger,\nkupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    92,
+    126,
+    378,
+    190
+   ],
+   "text": "Relic Resonance",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    86,
+    208,
+    364,
+    252
+   ],
+   "text": "In shared worlds...",
+   "style": "body",
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    54,
+    358,
+    420,
+    398
+   ],
+   "text": "Equip VII's Buster Sword...",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "blue",
+    "white"
+   ],
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    192,
+    408,
+    564,
+    452
+   ],
+   "text": "...and go into a VII dungeon...",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "blue",
+    "white"
+   ],
+   "size": 22
+  },
+  {
+   "box": [
+    108,
+    680,
+    542,
+    786
+   ],
+   "text": "Stats UP!!",
+   "style": "big",
+   "erase": "text",
+   "dark": 50,
+   "size": 62
+  }
+ ]
+}

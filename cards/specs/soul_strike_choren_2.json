@@ -1,0 +1,56 @@
+{
+ "source": "soul_strike_choren_2.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    0,
+    520,
+    72
+   ],
+   "text": "Power up soul breaks that\nhave an Overstrike Lv, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    90,
+    402,
+    144
+   ],
+   "text": "Try Soul Break Overstrike!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 32
+  },
+  {
+   "box": [
+    44,
+    166,
+    496,
+    252
+   ],
+   "text": "Get another copy of a relic with\nan Overstrike-ready soul break...",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 22
+  },
+  {
+   "box": [
+    138,
+    652,
+    456,
+    722
+   ],
+   "text": "Overstrike Lv +2!",
+   "style": "yellow",
+   "erase": false,
+   "clear": true,
+   "size": 40
+  }
+ ]
+}

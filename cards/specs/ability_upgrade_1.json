@@ -1,0 +1,150 @@
+{
+ "source": "ability_upgrade_1.png",
+ "boxes": [
+  {
+   "box": [
+    74,
+    10,
+    240,
+    64
+   ],
+   "textbox": [
+    72,
+    26,
+    240,
+    64
+   ],
+   "text": "Cid's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "They'll get\nmore useful",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    42,
+    122,
+    372,
+    190
+   ],
+   "text": "Hone Abilities",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    86,
+    214,
+    500,
+    256
+   ],
+   "text": "Raise an ability's uses!",
+   "style": "body",
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    104,
+    436,
+    196,
+    474
+   ],
+   "text": "Orbs",
+   "style": "body",
+   "size": 20
+  },
+  {
+   "box": [
+    272,
+    436,
+    358,
+    474
+   ],
+   "text": "Cure",
+   "style": "body",
+   "size": 20
+  },
+  {
+   "box": [
+    424,
+    424,
+    562,
+    492
+   ],
+   "text": "Cure\nuses UP!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 22,
+   "keys": [
+    "white",
+    "yellow",
+    "dark",
+    "blue"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    86,
+    532,
+    520,
+    570
+   ],
+   "text": "Orbs and gil used are consumed",
+   "style": "body",
+   "size": 20,
+   "align": "left"
+  },
+  {
+   "box": [
+    436,
+    636,
+    524,
+    688
+   ],
+   "text": "Used",
+   "style": "red",
+   "erase": "flat",
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "fill": [
+    230,
+    60,
+    60
+   ],
+   "size": 26
+  }
+ ]
+}

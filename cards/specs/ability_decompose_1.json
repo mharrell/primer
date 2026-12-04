@@ -1,0 +1,116 @@
+{
+ "source": "ability_decompose_1.png",
+ "boxes": [
+  {
+   "box": [
+    74,
+    10,
+    240,
+    64
+   ],
+   "text": "Cid's",
+   "style": "header",
+   "textbox": [
+    72,
+    26,
+    240,
+    64
+   ]
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Turn abilities\nback into orbs!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    42,
+    122,
+    382,
+    190
+   ],
+   "text": "Break Down Abilities",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    180,
+    222,
+    560,
+    320
+   ],
+   "text": "Pick the ability\nto break down!",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "white",
+    "blue",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 32
+  },
+  {
+   "box": [
+    70,
+    476,
+    402,
+    510
+   ],
+   "text": "Orbs you get back",
+   "style": "body",
+   "size": 20,
+   "fill": [
+    70,
+    55,
+    40
+   ],
+   "align": "left"
+  },
+  {
+   "box": [
+    30,
+    614,
+    602,
+    778
+   ],
+   "text": "Get back half the orbs used\nto create and hone it!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 36,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

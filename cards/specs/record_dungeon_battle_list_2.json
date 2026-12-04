@@ -1,0 +1,119 @@
+{
+ "source": "record_dungeon_battle_list_2.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    8,
+    520,
+    58
+   ],
+   "text": "Look for treasure\nchests, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    28,
+    88,
+    462,
+    146
+   ],
+   "text": "Explore the dungeon!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 36
+  },
+  {
+   "box": [
+    56,
+    150,
+    258,
+    192
+   ],
+   "text": "Icon types",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    176,
+    222,
+    552,
+    270
+   ],
+   "text": "An action happens",
+   "style": "band",
+   "erase": "text",
+   "keys": [
+    "white"
+   ],
+   "size": 24
+  },
+  {
+   "box": [
+    176,
+    316,
+    552,
+    364
+   ],
+   "text": "You move",
+   "style": "band",
+   "erase": "text",
+   "keys": [
+    "white"
+   ],
+   "size": 24
+  },
+  {
+   "box": [
+    176,
+    416,
+    552,
+    464
+   ],
+   "text": "A battle starts",
+   "style": "band",
+   "erase": "text",
+   "keys": [
+    "white"
+   ],
+   "size": 24
+  },
+  {
+   "box": [
+    176,
+    511,
+    552,
+    559
+   ],
+   "text": "The dungeon's final battle",
+   "style": "band",
+   "erase": "text",
+   "keys": [
+    "white"
+   ],
+   "size": 24
+  },
+  {
+   "box": [
+    176,
+    610,
+    552,
+    658
+   ],
+   "text": "Get an item",
+   "style": "band",
+   "erase": "text",
+   "keys": [
+    "white"
+   ],
+   "size": 24
+  }
+ ]
+}

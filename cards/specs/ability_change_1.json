@@ -1,0 +1,135 @@
+{
+ "source": "ability_change_1.png",
+ "boxes": [
+  {
+   "box": [
+    74,
+    10,
+    240,
+    64
+   ],
+   "text": "Cid's",
+   "style": "header",
+   "textbox": [
+    72,
+    26,
+    240,
+    64
+   ]
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Everyone has\nstrengths and\nweaknesses",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    42,
+    122,
+    372,
+    190
+   ],
+   "text": "Change Abilities",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    86,
+    216,
+    502,
+    258
+   ],
+   "text": "Each member can equip different ones",
+   "style": "body",
+   "size": 20,
+   "align": "left"
+  },
+  {
+   "box": [
+    352,
+    284,
+    472,
+    324
+   ],
+   "text": "and below:",
+   "style": "body",
+   "size": 20,
+   "align": "left"
+  },
+  {
+   "box": [
+    296,
+    320,
+    562,
+    358
+   ],
+   "text": "White Magic abilities",
+   "style": "body",
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    352,
+    408,
+    472,
+    444
+   ],
+   "text": "and below:",
+   "style": "body",
+   "size": 20,
+   "align": "left"
+  },
+  {
+   "box": [
+    296,
+    444,
+    562,
+    482
+   ],
+   "text": "Black Magic abilities",
+   "style": "body",
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    86,
+    536,
+    546,
+    576
+   ],
+   "text": "Each hero can equip up to 2 abilities",
+   "style": "body",
+   "size": 20,
+   "align": "left"
+  }
+ ]
+}

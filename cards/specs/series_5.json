@@ -1,0 +1,106 @@
+{
+ "source": "series_5.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "It's the aura,\nkupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    54,
+    126,
+    404,
+    190
+   ],
+   "text": "Resonating relics",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    290,
+    354,
+    478,
+    398
+   ],
+   "text": "For weapons...",
+   "style": "band",
+   "erase": "text",
+   "size": 22,
+   "align": "left",
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    56,
+    538,
+    272,
+    582
+   ],
+   "text": "For armor...",
+   "style": "band",
+   "erase": "text",
+   "size": 22,
+   "align": "left",
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    234,
+    606,
+    598,
+    760
+   ],
+   "text": "This shows\nthey're resonating!!",
+   "style": "big",
+   "erase": "text",
+   "dark": 50,
+   "size": 44
+  }
+ ]
+}

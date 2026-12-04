@@ -1,0 +1,88 @@
+{
+ "source": "soul_strike_choren_1.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    0,
+    520,
+    72
+   ],
+   "text": "Power up soul breaks that\nhave an Overstrike Lv, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    90,
+    402,
+    144
+   ],
+   "text": "Try Soul Break Overstrike!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 32
+  },
+  {
+   "box": [
+    74,
+    162,
+    422,
+    204
+   ],
+   "text": "Raise Overstrike Lv with Overstrike Secret Tomes!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 17,
+   "align": "left"
+  },
+  {
+   "box": [
+    50,
+    210,
+    364,
+    300
+   ],
+   "text": "Use one in Soul Break Overstrike\nfor +1 Overstrike Lv!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20
+  },
+  {
+   "box": [
+    276,
+    360,
+    558,
+    444
+   ],
+   "text": "A higher Overstrike Lv\nboosts the Overstrike effect!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20
+  },
+  {
+   "box": [
+    66,
+    642,
+    534,
+    720
+   ],
+   "text": "Trade for Overstrike Secret Tomes\nat the \"Memory Lab\"!",
+   "style": "band",
+   "erase": "text",
+   "size": 24,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

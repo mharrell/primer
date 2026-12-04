@@ -1,0 +1,82 @@
+{
+ "source": "series_2.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Check it out,\nkupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    54,
+    126,
+    448,
+    190
+   ],
+   "text": "The \"Memory World\" mark",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    92,
+    208,
+    364,
+    252
+   ],
+   "text": "On the party screen...",
+   "style": "body",
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    84,
+    606,
+    572,
+    764
+   ],
+   "text": "Look for\nthis mark!",
+   "style": "big",
+   "erase": "text",
+   "dark": 50,
+   "size": 58
+  }
+ ]
+}

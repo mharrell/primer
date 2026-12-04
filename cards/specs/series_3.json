@@ -1,0 +1,82 @@
+{
+ "source": "series_3.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "It's the aura,\nkupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    54,
+    126,
+    454,
+    190
+   ],
+   "text": "Resonating members",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    92,
+    208,
+    308,
+    252
+   ],
+   "text": "In battle...",
+   "style": "body",
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    96,
+    588,
+    568,
+    750
+   ],
+   "text": "This aura means\nthey're resonating!!",
+   "style": "big",
+   "erase": "text",
+   "dark": 50,
+   "size": 48
+  }
+ ]
+}

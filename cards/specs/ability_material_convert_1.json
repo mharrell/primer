@@ -1,0 +1,100 @@
+{
+ "source": "ability_material_convert_1.png",
+ "boxes": [
+  {
+   "box": [
+    74,
+    10,
+    240,
+    64
+   ],
+   "textbox": [
+    72,
+    26,
+    240,
+    64
+   ],
+   "text": "Cid's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Convert them\ninto other orbs!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    42,
+    126,
+    332,
+    190
+   ],
+   "text": "Orb Conversion",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    48,
+    210,
+    566,
+    320
+   ],
+   "text": "Convert between orbs\nof the same element!",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "white",
+    "blue",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 34
+  },
+  {
+   "box": [
+    40,
+    666,
+    590,
+    764
+   ],
+   "text": "Use spare orbs to get\nthe orbs you want!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 36,
+   "keys": [
+    "white",
+    "yellow",
+    "dark",
+    "orange"
+   ],
+   "dark": 50
+  }
+ ]
+}
