@@ -1,0 +1,80 @@
+{
+ "source": "enhancement_2.png",
+ "boxes": [
+  {
+   "box": [
+    340,
+    10,
+    512,
+    54
+   ],
+   "text": "Auto is handy!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    78,
+    462,
+    156
+   ],
+   "text": "Enhance with materials and\nrelics at the same time!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    90,
+    462,
+    154
+   ]
+  },
+  {
+   "box": [
+    8,
+    200,
+    502,
+    250
+   ],
+   "text": "When it's a hassle, use \"Auto\"!",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "orange",
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 30
+  },
+  {
+   "box": [
+    32,
+    250,
+    308,
+    306
+   ],
+   "text": "It picks materials for you\nwith no wasted EXP!",
+   "style": "body",
+   "erase": "text",
+   "keys": [
+    "white"
+   ],
+   "size": 18
+  },
+  {
+   "box": [
+    100,
+    430,
+    438,
+    532
+   ],
+   "text": "Use enhancement\nmaterials all at once",
+   "style": "greenbig",
+   "erase": true,
+   "size": 40
+  }
+ ]
+}

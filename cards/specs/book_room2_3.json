@@ -1,0 +1,81 @@
+{
+ "source": "book_room2_3.png",
+ "boxes": [
+  {
+   "box": [
+    358,
+    8,
+    492,
+    60
+   ],
+   "text": "All kinds of\nbooks, kupo",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    22,
+    78,
+    498,
+    140
+   ],
+   "text": "Try other books besides the Book of Trials!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    22,
+    96,
+    498,
+    140
+   ]
+  },
+  {
+   "box": [
+    90,
+    336,
+    580,
+    384
+   ],
+   "text": "Touch Challenge Books to switch!",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 40
+  },
+  {
+   "box": [
+    62,
+    418,
+    562,
+    514
+   ],
+   "text": "• Daily   • Weekly   • Monthly\n• Memories",
+   "style": "green",
+   "align": "left"
+  },
+  {
+   "box": [
+    128,
+    522,
+    534,
+    562
+   ],
+   "text": "Take on limited-time missions!",
+   "style": "band",
+   "erase": "text",
+   "size": 26
+  },
+  {
+   "box": [
+    46,
+    608,
+    580,
+    704
+   ],
+   "text": "Take on all kinds of missions and\nbecome a full-fledged historian!",
+   "style": "yellow",
+   "erase": false,
+   "clear": true
+  }
+ ]
+}

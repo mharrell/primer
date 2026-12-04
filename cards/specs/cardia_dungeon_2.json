@@ -1,0 +1,60 @@
+{
+ "source": "cardia_dungeon_2.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    0,
+    524,
+    74
+   ],
+   "text": "Power up your favorite\nseries or job party, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    22,
+    78,
+    452,
+    136
+   ],
+   "text": "What Historia Crystals Do",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    22,
+    92,
+    452,
+    136
+   ]
+  },
+  {
+   "box": [
+    26,
+    158,
+    568,
+    248
+   ],
+   "text": "With each series or job's\nHistoria Crystal effect...",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 32
+  },
+  {
+   "box": [
+    70,
+    614,
+    536,
+    716
+   ],
+   "text": "Power up the heroes\nset in your party!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 36
+  }
+ ]
+}

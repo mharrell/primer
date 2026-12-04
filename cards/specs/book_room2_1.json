@@ -1,0 +1,64 @@
+{
+ "source": "book_room2_1.png",
+ "boxes": [
+  {
+   "box": [
+    366,
+    8,
+    494,
+    60
+   ],
+   "clear": true,
+   "text": "To the missions,\nkupo!",
+   "style": "float"
+  },
+  {
+   "box": [
+    18,
+    98,
+    412,
+    140
+   ],
+   "text": "How to get to the Guide Books",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    42,
+    178,
+    362,
+    248
+   ],
+   "text": "For missions, tap the\nicon on the Home screen!",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 40
+  },
+  {
+   "box": [
+    368,
+    222,
+    460,
+    252
+   ],
+   "text": "Missions",
+   "style": "caption",
+   "erase": "text",
+   "size": 16,
+   "dark": 40
+  },
+  {
+   "box": [
+    28,
+    578,
+    562,
+    702
+   ],
+   "text": "The library shelves hold books\nfull of all kinds of missions!",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 40
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "source": "historia_crystal_enhancement_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Raise stats,\nkupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    32,
+    134,
+    520,
+    186
+   ],
+   "text": "Leveling up Historia Crystals",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    54,
+    210,
+    570,
+    302
+   ],
+   "text": "Use Rat Tails from Weekly\nmissions and more",
+   "style": "yellow",
+   "size": 32
+  },
+  {
+   "box": [
+    94,
+    656,
+    562,
+    772
+   ],
+   "text": "Level up your\nHistoria Crystals!",
+   "style": "big",
+   "erase": "text",
+   "dark": 50,
+   "size": 46
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "source": "magia_crystal_battle_result_2.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    2,
+    520,
+    64
+   ],
+   "text": "Make your favorite\nheroes even stronger, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    84,
+    514,
+    146
+   ],
+   "text": "Enhance Magia Crystals!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    514,
+    146
+   ]
+  },
+  {
+   "box": [
+    36,
+    168,
+    564,
+    206
+   ],
+   "text": "Tap \"Magia Crystals\" on the Enhance/Items screen!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20
+  },
+  {
+   "box": [
+    118,
+    242,
+    254,
+    272
+   ],
+   "text": "Magia Crystals",
+   "style": "body",
+   "erase": true,
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    34,
+    634,
+    586,
+    722
+   ],
+   "text": "Enhance Magia Crystals to grow\nelements and stats!",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 30
+  }
+ ]
+}

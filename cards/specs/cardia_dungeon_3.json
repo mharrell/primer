@@ -1,0 +1,75 @@
+{
+ "source": "cardia_dungeon_3.png",
+ "boxes": [
+  {
+   "box": [
+    354,
+    6,
+    494,
+    62
+   ],
+   "text": "Earn Rat Tails,\nkupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    22,
+    78,
+    466,
+    136
+   ],
+   "text": "About Castle of Trials missions",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    22,
+    92,
+    466,
+    136
+   ]
+  },
+  {
+   "box": [
+    14,
+    162,
+    582,
+    238
+   ],
+   "text": "One-week limited-time\nmissions, back to back!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 34
+  },
+  {
+   "box": [
+    14,
+    224,
+    582,
+    254
+   ],
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "dark"
+   ],
+   "dark": 40,
+   "text": ""
+  },
+  {
+   "box": [
+    26,
+    620,
+    580,
+    716
+   ],
+   "text": "Defeat the target bosses in\nCardia Dungeons during the period!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 32
+  }
+ ]
+}

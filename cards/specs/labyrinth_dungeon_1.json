@@ -1,0 +1,60 @@
+{
+ "source": "labyrinth_dungeon_1.png",
+ "boxes": [
+  {
+   "box": [
+    344,
+    4,
+    506,
+    62
+   ],
+   "text": "Explore the great\nlabyrinth, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    84,
+    484,
+    144
+   ],
+   "text": "Explore Labyrinth Dungeons!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    484,
+    144
+   ]
+  },
+  {
+   "box": [
+    22,
+    142,
+    590,
+    232
+   ],
+   "text": "Take on all kinds of Corridor dungeons, like\n\"Labyrinth Corridor\" and \"Corridor Rift\"!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 24
+  },
+  {
+   "box": [
+    28,
+    616,
+    590,
+    720
+   ],
+   "text": "With Teleport, warp instantly to a Teleport\nCrystal near the corridor you want!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 26
+  }
+ ]
+}

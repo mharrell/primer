@@ -1,0 +1,96 @@
+{
+ "source": "fellow_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Friend Supporters,\nkupo!!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    34,
+    138,
+    482,
+    186
+   ],
+   "text": "Setting Friend Supporters",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    32,
+    198,
+    558,
+    242
+   ],
+   "text": "Your Friend Supporter hero goes",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 50,
+   "size": 26
+  },
+  {
+   "box": [
+    32,
+    242,
+    228,
+    292
+   ],
+   "text": "to other\ndimensions!",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 50,
+   "size": 22
+  },
+  {
+   "box": [
+    38,
+    636,
+    428,
+    776
+   ],
+   "text": "Set relics and members\nseparately from your party!",
+   "style": "band",
+   "erase": "text",
+   "dark": 50,
+   "size": 30
+  }
+ ]
+}

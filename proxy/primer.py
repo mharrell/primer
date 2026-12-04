@@ -29,6 +29,7 @@ import re
 from mitmproxy import ctx, http
 
 HOST = "dff.sp.mbga.jp"
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # the Primer checkout
 TEXT_SWAP = (
     # Image labels (.img-rep) hide their DOM text behind a Japanese sprite; once translated,
     # tag the element so the sprite is dropped and the English text shows instead.
@@ -138,9 +139,11 @@ class Primer:
         return s.replace(PLAYER, self.player_name()) if PLAYER in s else s
 
     def load(self, loader):
-        loader.add_option("primer_volumes", str, "", "directory of translation volumes")
+        # defaults: this repository's volumes/ and the cards built locally by cards/build_cards.py
+        loader.add_option("primer_volumes", str, os.path.join(REPO, "volumes"), "directory of translation volumes")
         loader.add_option("primer_debug", str, "", "comma-separated English labels whose page layout is reported to primer_debug.jsonl")
-        loader.add_option("primer_images", str, "", "directory of English replacement images (func_tutorial/<key>/pic_<n>.png)")
+        loader.add_option("primer_images", str, os.path.join(REPO, "local", "images"),
+                          "directory of English replacement images (func_tutorial/<key>/pic_<n>.png)")
 
     def image_index(self) -> list[str]:
         """Relative paths of the English replacement images available, e.g. func_tutorial/job/pic_1.png."""

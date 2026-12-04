@@ -1,0 +1,108 @@
+{
+ "source": "equipment_change_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Build the strongest\nparty, kupo!",
+   "style": "bubble",
+   "keys": [
+    "ink"
+   ]
+  },
+  {
+   "box": [
+    34,
+    126,
+    524,
+    174
+   ],
+   "text": "Edit formation and relics in Party!",
+   "style": "band",
+   "erase": "text",
+   "keys": [
+    "white",
+    "yellow",
+    "dark",
+    "blue"
+   ]
+  },
+  {
+   "box": [
+    146,
+    284,
+    542,
+    334
+   ],
+   "text": "Switch the relic type with the tabs!",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "orange",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 28
+  },
+  {
+   "box": [
+    120,
+    454,
+    392,
+    528
+   ],
+   "text": "Tap here to\nchange relics →",
+   "style": "greenbig",
+   "size": 34
+  },
+  {
+   "box": [
+    56,
+    676,
+    356,
+    750
+   ],
+   "text": "↑ Switch tabs to change\nall kinds of things!",
+   "style": "red",
+   "fill": [
+    240,
+    90,
+    150
+   ],
+   "size": 26
+  }
+ ]
+}

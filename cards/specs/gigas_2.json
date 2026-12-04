@@ -1,0 +1,60 @@
+{
+ "source": "gigas_2.png",
+ "boxes": [
+  {
+   "box": [
+    344,
+    4,
+    506,
+    62
+   ],
+   "text": "Try again with the\nnext party, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    84,
+    490,
+    174
+   ],
+   "text": "A battle ends when time runs\nout or your party falls!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    92,
+    490,
+    172
+   ]
+  },
+  {
+   "box": [
+    22,
+    174,
+    584,
+    264
+   ],
+   "text": "After a battle, the boss keeps its HP\nand your next party can take it on!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 26
+  },
+  {
+   "box": [
+    58,
+    648,
+    542,
+    692
+   ],
+   "text": "Heroes you've used can't join the next try!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 22
+  }
+ ]
+}

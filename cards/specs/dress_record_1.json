@@ -1,0 +1,106 @@
+{
+ "source": "dress_record_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    366,
+    40,
+    508,
+    104
+   ],
+   "erase": "flat",
+   "textbox": [
+    378,
+    46,
+    500,
+    96
+   ],
+   "size": 17,
+   "text": "Heroes change\ntheir look, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    60,
+    140,
+    368,
+    184
+   ],
+   "text": "Dress Records",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    62,
+    206,
+    574,
+    304
+   ],
+   "text": "From Equip or Items,\nchange Dress Records!",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "white",
+    "blue",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    36,
+    474,
+    496,
+    564
+   ],
+   "text": "Select the Dress Record\nyou want to use...",
+   "style": "body",
+   "size": 30,
+   "textbox": [
+    44,
+    476,
+    492,
+    554
+   ]
+  },
+  {
+   "box": [
+    86,
+    704,
+    548,
+    802
+   ],
+   "text": "Your hero's look changes!!",
+   "style": "big",
+   "erase": "text",
+   "dark": 40,
+   "textbox": [
+    98,
+    716,
+    532,
+    788
+   ]
+  }
+ ]
+}

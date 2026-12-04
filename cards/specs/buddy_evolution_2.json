@@ -1,0 +1,98 @@
+{
+ "source": "buddy_evolution_2.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    366,
+    42,
+    508,
+    92
+   ],
+   "erase": "flat",
+   "textbox": [
+    378,
+    46,
+    500,
+    90
+   ],
+   "size": 17,
+   "text": "Powerful new\nabilities, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    86,
+    140,
+    402,
+    186
+   ],
+   "text": "Record Materia",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    96,
+    214,
+    452,
+    252
+   ],
+   "text": "Level-Broken members...",
+   "style": "body",
+   "align": "left"
+  },
+  {
+   "box": [
+    178,
+    424,
+    578,
+    466
+   ],
+   "text": "Can equip Record Materia!",
+   "style": "caption"
+  },
+  {
+   "box": [
+    46,
+    480,
+    444,
+    552
+   ],
+   "text": "Materia earned by other\nmembers can be equipped too!",
+   "style": "caption",
+   "align": "left"
+  },
+  {
+   "box": [
+    56,
+    672,
+    580,
+    778
+   ],
+   "text": "Customize\nyour members!",
+   "style": "big",
+   "erase": "text",
+   "dark": 40
+  }
+ ]
+}

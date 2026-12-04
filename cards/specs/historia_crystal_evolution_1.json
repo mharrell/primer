@@ -1,0 +1,99 @@
+{
+ "source": "historia_crystal_evolution_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Boost crystal\neffects, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    36,
+    134,
+    492,
+    186
+   ],
+   "text": "Historia Crystal Limit Break",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    32,
+    190,
+    510,
+    292
+   ],
+   "text": "Use Historia Souls from first\nclears of Nightmares and more",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 28
+  },
+  {
+   "box": [
+    38,
+    660,
+    598,
+    712
+   ],
+   "text": "Limit Break your Historia Crystals!",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 50,
+   "size": 30
+  },
+  {
+   "box": [
+    38,
+    710,
+    598,
+    758
+   ],
+   "text": "Raise their level further and gain new power!",
+   "style": "body",
+   "size": 22
+  }
+ ]
+}

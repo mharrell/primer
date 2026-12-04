@@ -1,0 +1,122 @@
+{
+ "source": "legend_materia_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Gain hero-specific\nabilities, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    38,
+    126,
+    410,
+    190
+   ],
+   "text": "Legend Materia",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    340,
+    218,
+    434,
+    284
+   ],
+   "text": "",
+   "erase": "text",
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    46,
+    202,
+    354,
+    284
+   ],
+   "text": "Equip each hero's own\nLegend Materia",
+   "style": "band",
+   "erase": "text",
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 24
+  },
+  {
+   "box": [
+    216,
+    396,
+    584,
+    484
+   ],
+   "text": "Takes effect in battle!",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 50,
+   "size": 32
+  },
+  {
+   "box": [
+    128,
+    646,
+    508,
+    760
+   ],
+   "text": "Power up heroes with\nLegend Materia!",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 38
+  }
+ ]
+}

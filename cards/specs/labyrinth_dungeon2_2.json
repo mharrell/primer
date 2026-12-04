@@ -1,0 +1,104 @@
+{
+ "source": "labyrinth_dungeon2_2.png",
+ "boxes": [
+  {
+   "box": [
+    340,
+    2,
+    516,
+    64
+   ],
+   "text": "Hero Artifacts are\npowerful relics, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    84,
+    466,
+    144
+   ],
+   "text": "Collect 3 kinds of Hero Artifacts!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    466,
+    144
+   ]
+  },
+  {
+   "box": [
+    18,
+    144,
+    584,
+    216
+   ],
+   "text": "In Labyrinth Dungeons you can get powerful\nhero-specific relics, \"Hero Artifacts\"!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 22
+  },
+  {
+   "box": [
+    12,
+    332,
+    588,
+    412
+   ],
+   "text": "They come with random special effects* that\ncarry over when you enhance or limit break!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20
+  },
+  {
+   "box": [
+    12,
+    416,
+    410,
+    492
+   ],
+   "text": "Get Hero Artifacts from all\nkinds of corridor events!",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 24
+  },
+  {
+   "box": [
+    18,
+    662,
+    588,
+    702
+   ],
+   "text": "Check the drop rewards in Dungeon Details!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 26
+  },
+  {
+   "box": [
+    68,
+    700,
+    538,
+    728
+   ],
+   "text": "*Accessory Hero Artifacts have no inheritable special effects",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 13
+  }
+ ]
+}

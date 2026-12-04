@@ -1,0 +1,60 @@
+{
+ "source": "cardia_dungeon_1.png",
+ "boxes": [
+  {
+   "box": [
+    350,
+    2,
+    496,
+    74
+   ],
+   "text": "They hold the power\nof stories, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    22,
+    78,
+    488,
+    136
+   ],
+   "text": "How to Use Historia Crystals",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    22,
+    92,
+    488,
+    136
+   ]
+  },
+  {
+   "box": [
+    18,
+    168,
+    328,
+    324
+   ],
+   "text": "On the party screen,\nswitch between\nMagicite and\nHistoria Crystals...",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 30
+  },
+  {
+   "box": [
+    298,
+    474,
+    596,
+    638
+   ],
+   "text": "Set the Historia\nCrystal for the\nseries or job\nyou want!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 30
+  }
+ ]
+}

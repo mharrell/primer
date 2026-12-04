@@ -1,0 +1,115 @@
+{
+ "source": "growegg_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Level up,\nkupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    40,
+    132,
+    500,
+    186
+   ],
+   "text": "Level up with Growth Eggs!",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    92,
+    208,
+    302,
+    252
+   ],
+   "text": "For a member...",
+   "style": "body",
+   "size": 24,
+   "align": "left"
+  },
+  {
+   "box": [
+    56,
+    256,
+    338,
+    298
+   ],
+   "text": "Use Growth Eggs...",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "blue",
+    "white"
+   ],
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    342,
+    416,
+    594,
+    458
+   ],
+   "text": "...gain EXP...",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "blue",
+    "white"
+   ],
+   "size": 22
+  },
+  {
+   "box": [
+    62,
+    656,
+    540,
+    786
+   ],
+   "text": "Your member\nlevels up!!",
+   "style": "big",
+   "erase": "text",
+   "dark": 50,
+   "size": 56
+  }
+ ]
+}

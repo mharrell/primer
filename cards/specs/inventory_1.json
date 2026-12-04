@@ -1,0 +1,96 @@
+{
+ "source": "inventory_1.png",
+ "boxes": [
+  {
+   "box": [
+    344,
+    4,
+    506,
+    62
+   ],
+   "text": "Tidy up and keep\nthings neat!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    36,
+    82,
+    242,
+    140
+   ],
+   "text": "Items",
+   "style": "band",
+   "erase": "text",
+   "size": 40
+  },
+  {
+   "box": [
+    76,
+    162,
+    302,
+    202
+   ],
+   "text": "Long-press for details",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20,
+   "align": "left"
+  },
+  {
+   "box": [
+    98,
+    356,
+    198,
+    394
+   ],
+   "text": "Long-press",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 18
+  },
+  {
+   "box": [
+    76,
+    456,
+    302,
+    496
+   ],
+   "text": "Select many, sell at once",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20,
+   "align": "left"
+  },
+  {
+   "box": [
+    116,
+    650,
+    242,
+    688
+   ],
+   "text": "Multi-select",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 18
+  },
+  {
+   "box": [
+    404,
+    650,
+    522,
+    688
+   ],
+   "text": "Bulk sell",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 18
+  }
+ ]
+}

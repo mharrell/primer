@@ -1,0 +1,129 @@
+{
+ "source": "enhancement_1.png",
+ "boxes": [
+  {
+   "box": [
+    344,
+    4,
+    506,
+    62
+   ],
+   "text": "A dull blade's\nno good",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    22,
+    78,
+    332,
+    142
+   ],
+   "text": "Relic Enhancement",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    22,
+    86,
+    332,
+    140
+   ]
+  },
+  {
+   "box": [
+    68,
+    172,
+    488,
+    212
+   ],
+   "text": "Enhancing raises a relic's stats",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    290,
+    246,
+    352,
+    284
+   ],
+   "text": "Relic",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20
+  },
+  {
+   "box": [
+    304,
+    362,
+    378,
+    430
+   ],
+   "text": "Enh.\nmaterial",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 18
+  },
+  {
+   "box": [
+    54,
+    394,
+    188,
+    434
+   ],
+   "text": "Base relic",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20
+  },
+  {
+   "box": [
+    398,
+    374,
+    546,
+    450
+   ],
+   "text": "Base relic\nLv UP!!",
+   "style": "yellow",
+   "erase": false,
+   "clear": true,
+   "size": 24
+  },
+  {
+   "box": [
+    68,
+    490,
+    520,
+    530
+   ],
+   "text": "Materials, relics and Gil used are consumed",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20,
+   "align": "left"
+  },
+  {
+   "box": [
+    424,
+    588,
+    510,
+    634
+   ],
+   "text": "Used up",
+   "style": "red",
+   "erase": "text",
+   "keys": [
+    "red"
+   ],
+   "size": 22
+  }
+ ]
+}

@@ -14,3 +14,5 @@ captures/
 local/
 __pycache__/
 .venv/
+# built locally from game art by cards/build_cards.py (RULES.md 1); never committed
+local/

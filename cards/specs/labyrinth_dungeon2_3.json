@@ -1,0 +1,217 @@
+{
+ "source": "labyrinth_dungeon2_3.png",
+ "boxes": [
+  {
+   "box": [
+    344,
+    4,
+    506,
+    62
+   ],
+   "text": "Be careful in the\nlabyrinth, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    80,
+    478,
+    140
+   ],
+   "text": "Labyrinth Dungeon Rules",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    92,
+    478,
+    140
+   ]
+  },
+  {
+   "box": [
+    22,
+    142,
+    586,
+    212
+   ],
+   "text": "Watch out for Labyrinth Dungeon\nrules that differ from usual!",
+   "style": "band",
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 26
+  },
+  {
+   "box": [
+    340,
+    560,
+    560,
+    586
+   ],
+   "text": "",
+   "erase": "text",
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 60
+  },
+  {
+   "box": [
+    340,
+    436,
+    560,
+    462
+   ],
+   "text": "",
+   "erase": "text",
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 60
+  },
+  {
+   "box": [
+    340,
+    308,
+    560,
+    334
+   ],
+   "text": "",
+   "erase": "text",
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 60
+  },
+  {
+   "box": [
+    340,
+    202,
+    560,
+    228
+   ],
+   "text": "",
+   "erase": "text",
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 60
+  },
+  {
+   "box": [
+    342,
+    226,
+    558,
+    300
+   ],
+   "text": "Stamina\nUsed when you enter\nthe dungeon!",
+   "style": "body",
+   "erase": "flat",
+   "size": 18,
+   "color": [
+    28,
+    28,
+    30
+   ],
+   "textbox": [
+    342,
+    226,
+    558,
+    300
+   ]
+  },
+  {
+   "box": [
+    342,
+    332,
+    558,
+    412
+   ],
+   "text": "Labyrinth Party\nSwap within a party\neven while exploring!",
+   "style": "body",
+   "erase": "flat",
+   "size": 18,
+   "color": [
+    28,
+    28,
+    30
+   ],
+   "textbox": [
+    342,
+    332,
+    558,
+    412
+   ]
+  },
+  {
+   "box": [
+    342,
+    460,
+    558,
+    538
+   ],
+   "text": "Rewards you find\nYours when you clear\nor escape a corridor!",
+   "style": "body",
+   "erase": "flat",
+   "size": 18,
+   "color": [
+    28,
+    28,
+    30
+   ],
+   "textbox": [
+    342,
+    460,
+    558,
+    538
+   ]
+  },
+  {
+   "box": [
+    342,
+    584,
+    558,
+    662
+   ],
+   "text": "While exploring!\nOutside battle, you can\nplay other dungeons!",
+   "style": "body",
+   "erase": "flat",
+   "size": 18,
+   "color": [
+    28,
+    28,
+    30
+   ],
+   "textbox": [
+    342,
+    584,
+    558,
+    662
+   ]
+  },
+  {
+   "box": [
+    62,
+    696,
+    538,
+    728
+   ],
+   "text": "*Be sure to see \"How to Play\" and \"Help\" for details",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 13
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "gigas_1.png",
+ "boxes": [
+  {
+   "box": [
+    344,
+    4,
+    506,
+    62
+   ],
+   "text": "Master multiple\nparties, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    26,
+    92,
+    498,
+    182
+   ],
+   "text": "Fight bosses with huge HP\nusing multiple parties!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 32
+  },
+  {
+   "box": [
+    276,
+    198,
+    308,
+    246
+   ],
+   "text": "",
+   "erase": "text",
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    304,
+    198,
+    592,
+    332
+   ],
+   "text": "Your score depends on\nthe damage you deal\nand the boss's strength!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 24
+  },
+  {
+   "box": [
+    124,
+    610,
+    490,
+    708
+   ],
+   "text": "Earn rewards based\non your score!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 30
+  }
+ ]
+}

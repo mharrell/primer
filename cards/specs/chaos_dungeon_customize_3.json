@@ -1,0 +1,47 @@
+{
+ "source": "chaos_dungeon_customize_3.png",
+ "boxes": [
+  {
+   "box": [
+    350,
+    6,
+    494,
+    62
+   ],
+   "text": "Reach your own\ngoals, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    76,
+    508,
+    172
+   ],
+   "text": "Your score comes from the\ndifficulty and Custom Rules!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    90,
+    508,
+    170
+   ]
+  },
+  {
+   "box": [
+    20,
+    616,
+    584,
+    714
+   ],
+   "text": "Beat your high score and aim for\nhigher ranks and more rewards!",
+   "style": "yellow",
+   "erase": false,
+   "clear": true,
+   "size": 32
+  }
+ ]
+}

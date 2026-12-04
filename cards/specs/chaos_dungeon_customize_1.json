@@ -1,0 +1,47 @@
+{
+ "source": "chaos_dungeon_customize_1.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    0,
+    524,
+    74
+   ],
+   "text": "Pick a difficulty that\nsuits you, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    22,
+    76,
+    494,
+    174
+   ],
+   "text": "Press \"Change\" to set\nCustom Rules!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    22,
+    90,
+    494,
+    172
+   ]
+  },
+  {
+   "box": [
+    26,
+    180,
+    484,
+    220
+   ],
+   "text": "First, set a difficulty that suits you",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 24
+  }
+ ]
+}

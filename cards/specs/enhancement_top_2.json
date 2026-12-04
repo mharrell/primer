@@ -1,0 +1,116 @@
+{
+ "source": "enhancement_top_2.png",
+ "boxes": [
+  {
+   "box": [
+    340,
+    10,
+    512,
+    50
+   ],
+   "text": "Let's enhance!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    16,
+    84,
+    478,
+    144
+   ],
+   "text": "Enhance relics, abilities and members here!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    16,
+    98,
+    478,
+    142
+   ],
+   "keys": [
+    "white",
+    "yellow",
+    "dark",
+    "blue"
+   ]
+  },
+  {
+   "box": [
+    312,
+    238,
+    592,
+    306
+   ],
+   "text": "4. Soul Breaks\nSoul Break Overstrike",
+   "style": "red",
+   "erase": false,
+   "clear": true,
+   "fill": [
+    250,
+    130,
+    40
+   ],
+   "size": 26,
+   "align": "left"
+  },
+  {
+   "box": [
+    312,
+    322,
+    594,
+    426
+   ],
+   "text": "5. Abilities\nCreate, Hone, Break Down\nOrb Conversion",
+   "style": "red",
+   "erase": false,
+   "clear": true,
+   "fill": [
+    225,
+    60,
+    200
+   ],
+   "size": 26,
+   "align": "left"
+  },
+  {
+   "box": [
+    312,
+    438,
+    594,
+    544
+   ],
+   "text": "6. Magicite\nEnhance, Limit Break\nInherit Effects",
+   "style": "red",
+   "erase": false,
+   "clear": true,
+   "fill": [
+    150,
+    90,
+    225
+   ],
+   "size": 26,
+   "align": "left"
+  },
+  {
+   "box": [
+    312,
+    562,
+    594,
+    632
+   ],
+   "text": "7. Historia Crystals\nEnhance, Limit Break",
+   "style": "red",
+   "erase": false,
+   "clear": true,
+   "fill": [
+    230,
+    50,
+    50
+   ],
+   "size": 26,
+   "align": "left"
+  }
+ ]
+}

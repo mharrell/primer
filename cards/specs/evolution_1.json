@@ -1,0 +1,129 @@
+{
+ "source": "evolution_1.png",
+ "boxes": [
+  {
+   "box": [
+    56,
+    26,
+    240,
+    64
+   ],
+   "text": "Cid's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Bringing out its\ntrue worth",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    44,
+    126,
+    362,
+    188
+   ],
+   "text": "Relic Evolution",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    92,
+    218,
+    492,
+    258
+   ],
+   "text": "Evolving raises a relic's max Lv",
+   "style": "body",
+   "size": 24,
+   "align": "left"
+  },
+  {
+   "box": [
+    58,
+    430,
+    198,
+    488
+   ],
+   "text": "Base\nrelic",
+   "style": "body",
+   "size": 20
+  },
+  {
+   "box": [
+    200,
+    430,
+    402,
+    488
+   ],
+   "text": "Another copy\nof the base relic",
+   "style": "body",
+   "size": 20
+  },
+  {
+   "box": [
+    402,
+    426,
+    578,
+    490
+   ],
+   "text": "Base relic\nmax Lv UP!!",
+   "style": "yellow",
+   "size": 24
+  },
+  {
+   "box": [
+    92,
+    534,
+    496,
+    574
+   ],
+   "text": "Relics and Gil used as material are consumed",
+   "style": "body",
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    438,
+    636,
+    522,
+    684
+   ],
+   "text": "Used up",
+   "style": "red",
+   "erase": "text",
+   "keys": [
+    "red"
+   ],
+   "size": 22
+  }
+ ]
+}

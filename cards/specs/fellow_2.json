@@ -1,0 +1,100 @@
+{
+ "source": "fellow_2.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Thanks,\nkupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    32,
+    118,
+    502,
+    188
+   ],
+   "text": "Get Gysahl Greens\nwhen you're summoned!!",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    32,
+    200,
+    258,
+    236
+   ],
+   "text": "Friend Summon Reward!!",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "blue",
+    "white"
+   ],
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    38,
+    238,
+    508,
+    324
+   ],
+   "text": "When your member is summoned,\nyou get Gysahl Greens!!",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 50,
+   "size": 28
+  },
+  {
+   "box": [
+    84,
+    672,
+    542,
+    772
+   ],
+   "text": "Gysahl Greens go to your Gift Box\nonce a day, all together",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 50,
+   "size": 28
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "source": "labyrinth_dungeon_3.png",
+ "boxes": [
+  {
+   "box": [
+    340,
+    2,
+    516,
+    64
+   ],
+   "text": "Pick paintings to move\nthrough the corridor, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    84,
+    508,
+    144
+   ],
+   "text": "Pick 1 of 3 paintings!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    508,
+    144
+   ]
+  },
+  {
+   "box": [
+    20,
+    144,
+    584,
+    184
+   ],
+   "text": "In the \"Labyrinth Corridor\", choosing paintings",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 22
+  },
+  {
+   "box": [
+    186,
+    182,
+    584,
+    234
+   ],
+   "text": "triggers all kinds of events!",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 26
+  },
+  {
+   "box": [
+    186,
+    522,
+    586,
+    670
+   ],
+   "text": "Choose a \"Transfer Painting\"\nto go to the next floor!\nKeep an eye on the number of\npaintings and floors as you go",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 22
+  },
+  {
+   "box": [
+    28,
+    666,
+    600,
+    730
+   ],
+   "text": "*Be sure to check \"How to Play\" and \"Help\" before you start.\nOnce on the map, you can start from \"First Corridor -1\".",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 13,
+   "textbox": [
+    28,
+    666,
+    522,
+    730
+   ]
+  }
+ ]
+}

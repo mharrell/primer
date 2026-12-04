@@ -1,0 +1,83 @@
+{
+ "source": "labyrinth_dungeon_2.png",
+ "boxes": [
+  {
+   "box": [
+    338,
+    0,
+    518,
+    66
+   ],
+   "text": "Take on the labyrinth\nwith 15 heroes, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    84,
+    508,
+    144
+   ],
+   "text": "Build your Labyrinth parties!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    508,
+    144
+   ]
+  },
+  {
+   "box": [
+    28,
+    148,
+    586,
+    232
+   ],
+   "text": "Form 3 parties to sortie!\nPick a party before each battle!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 28
+  },
+  {
+   "box": [
+    370,
+    326,
+    574,
+    500
+   ],
+   "text": "This number changes as\nheroes go into battle:\n\"Memory Wear\"\nOver \"7\", a hero's power\ndrops, so be careful!",
+   "style": "body",
+   "size": 15,
+   "erase": "flat",
+   "color": [
+    48,
+    48,
+    52
+   ],
+   "textbox": [
+    376,
+    332,
+    570,
+    494
+   ]
+  },
+  {
+   "box": [
+    22,
+    622,
+    586,
+    720
+   ],
+   "text": "Inside a corridor, you can freely\nreshuffle heroes among the 3 parties!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 28
+  }
+ ]
+}

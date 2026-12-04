@@ -1,0 +1,90 @@
+{
+ "source": "battle_list_2_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    366,
+    42,
+    508,
+    92
+   ],
+   "erase": "flat",
+   "textbox": [
+    378,
+    46,
+    500,
+    90
+   ],
+   "size": 17,
+   "text": "The battle select\nscreen, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    42,
+    110,
+    424,
+    188
+   ],
+   "text": "Win the battles and\nclear the dungeon!",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    46,
+    383,
+    200,
+    421
+   ],
+   "text": "Boss info",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 40
+  },
+  {
+   "box": [
+    286,
+    429,
+    560,
+    496
+   ],
+   "text": "Tap a battle\nto take it on!",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 40
+  },
+  {
+   "box": [
+    72,
+    622,
+    336,
+    702
+   ],
+   "text": "To leave,\npick the exit!",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 40
+  }
+ ]
+}

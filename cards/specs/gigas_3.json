@@ -1,0 +1,86 @@
+{
+ "source": "gigas_3.png",
+ "boxes": [
+  {
+   "box": [
+    340,
+    4,
+    512,
+    62
+   ],
+   "text": "Higher-stage bosses\nare stronger, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    84,
+    496,
+    144
+   ],
+   "text": "Your number of attempts is limited!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    496,
+    144
+   ]
+  },
+  {
+   "box": [
+    54,
+    440,
+    294,
+    482
+   ],
+   "text": "At 0, you're done!",
+   "style": "yellow",
+   "erase": false,
+   "clear": true,
+   "size": 22
+  },
+  {
+   "box": [
+    328,
+    468,
+    578,
+    528
+   ],
+   "text": "Use the stage button to\nset the boss's strength!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20
+  },
+  {
+   "box": [
+    54,
+    542,
+    540,
+    638
+   ],
+   "text": "The higher the boss's stage,\nthe higher the score you can earn!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 28
+  },
+  {
+   "box": [
+    24,
+    662,
+    578,
+    720
+   ],
+   "text": "*If you defeat the boss, you can take on the next stage with the same\nparty without using an attempt. This applies even at 0 attempts.",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 12
+  }
+ ]
+}

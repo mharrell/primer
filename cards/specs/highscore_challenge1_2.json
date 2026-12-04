@@ -1,0 +1,129 @@
+{
+ "source": "highscore_challenge1_2.png",
+ "boxes": [
+  {
+   "box": [
+    344,
+    4,
+    506,
+    62
+   ],
+   "text": "Aim for a higher\nrank, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    78,
+    458,
+    174
+   ],
+   "text": "Your rank changes\nwith your high score!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    90,
+    458,
+    172
+   ]
+  },
+  {
+   "box": [
+    76,
+    224,
+    294,
+    282
+   ],
+   "text": "Rank Up!",
+   "style": "yellow",
+   "size": 36
+  },
+  {
+   "box": [
+    86,
+    488,
+    280,
+    522
+   ],
+   "text": "You reached Platinum 2!",
+   "style": "body",
+   "size": 16
+  },
+  {
+   "box": [
+    444,
+    326,
+    566,
+    354
+   ],
+   "text": "Diamond",
+   "style": "body",
+   "size": 18,
+   "align": "left"
+  },
+  {
+   "box": [
+    444,
+    386,
+    566,
+    412
+   ],
+   "text": "Platinum",
+   "style": "body",
+   "size": 18,
+   "align": "left"
+  },
+  {
+   "box": [
+    444,
+    438,
+    566,
+    464
+   ],
+   "text": "Gold",
+   "style": "body",
+   "size": 18,
+   "align": "left"
+  },
+  {
+   "box": [
+    444,
+    488,
+    566,
+    514
+   ],
+   "text": "Silver",
+   "style": "body",
+   "size": 18,
+   "align": "left"
+  },
+  {
+   "box": [
+    444,
+    536,
+    566,
+    562
+   ],
+   "text": "Bronze",
+   "style": "body",
+   "size": 18,
+   "align": "left"
+  },
+  {
+   "box": [
+    98,
+    592,
+    522,
+    702
+   ],
+   "text": "Beat your high score\nand aim to rank up!",
+   "style": "yellow",
+   "erase": false,
+   "clear": true,
+   "size": 34
+  }
+ ]
+}

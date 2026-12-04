@@ -1,0 +1,94 @@
+{
+ "source": "hammering_2.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Hone relics by enhancing\nand evolving, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    32,
+    124,
+    508,
+    214
+   ],
+   "text": "Use relics with honing values as\nmaterial to enhance or evolve...",
+   "style": "band",
+   "erase": "text",
+   "size": 30
+  },
+  {
+   "box": [
+    118,
+    282,
+    600,
+    412
+   ],
+   "text": "The base relic\ngains honing value!",
+   "style": "yellow",
+   "size": 36,
+   "textbox": [
+    126,
+    282,
+    598,
+    392
+   ]
+  },
+  {
+   "box": [
+    30,
+    530,
+    476,
+    664
+   ],
+   "text": "Honing\nbonus UP!",
+   "style": "big",
+   "erase": "text",
+   "dark": 50,
+   "size": 56,
+   "textbox": [
+    34,
+    534,
+    472,
+    648
+   ]
+  }
+ ]
+}

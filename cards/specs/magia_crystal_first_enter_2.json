@@ -1,0 +1,697 @@
+{
+ "source": "magia_crystal_first_enter_2.png",
+ "boxes": [
+  {
+   "box": [
+    340,
+    2,
+    516,
+    64
+   ],
+   "text": "There are lots of Magia\nCrystals, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    86,
+    430,
+    146
+   ],
+   "text": "Magia Crystal Types",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    430,
+    146
+   ]
+  },
+  {
+   "box": [
+    64,
+    186,
+    150,
+    212
+   ],
+   "text": "Type",
+   "style": "body",
+   "size": 16,
+   "pad": 1,
+   "fill": [
+    45,
+    45,
+    50
+   ]
+  },
+  {
+   "box": [
+    196,
+    186,
+    330,
+    212
+   ],
+   "text": "Attack",
+   "style": "body",
+   "size": 17,
+   "pad": 1,
+   "fill": [
+    45,
+    45,
+    50
+   ]
+  },
+  {
+   "box": [
+    410,
+    186,
+    560,
+    212
+   ],
+   "text": "Defense/Resist",
+   "style": "body",
+   "size": 16,
+   "pad": 1,
+   "fill": [
+    45,
+    45,
+    50
+   ]
+  },
+  {
+   "box": [
+    94,
+    221,
+    156,
+    253
+   ],
+   "text": "Fire",
+   "style": "body",
+   "fill": [
+    250,
+    120,
+    160
+   ],
+   "size": 14,
+   "pad": 1
+  },
+  {
+   "box": [
+    174,
+    222,
+    338,
+    252
+   ],
+   "text": "Fire ATK",
+   "style": "body",
+   "fill": [
+    250,
+    120,
+    160
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    370,
+    222,
+    552,
+    252
+   ],
+   "text": "Fire Resist",
+   "style": "body",
+   "fill": [
+    250,
+    120,
+    160
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    94,
+    263,
+    156,
+    295
+   ],
+   "text": "Ice",
+   "style": "body",
+   "fill": [
+    130,
+    200,
+    250
+   ],
+   "size": 14,
+   "pad": 1
+  },
+  {
+   "box": [
+    174,
+    264,
+    338,
+    294
+   ],
+   "text": "Ice ATK",
+   "style": "body",
+   "fill": [
+    130,
+    200,
+    250
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    370,
+    264,
+    552,
+    294
+   ],
+   "text": "Ice Resist",
+   "style": "body",
+   "fill": [
+    130,
+    200,
+    250
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    94,
+    305,
+    156,
+    337
+   ],
+   "text": "Lightning",
+   "style": "body",
+   "fill": [
+    250,
+    220,
+    90
+   ],
+   "size": 14,
+   "pad": 1
+  },
+  {
+   "box": [
+    174,
+    306,
+    338,
+    336
+   ],
+   "text": "Lightning ATK",
+   "style": "body",
+   "fill": [
+    250,
+    220,
+    90
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    370,
+    306,
+    552,
+    336
+   ],
+   "text": "Lightning Resist",
+   "style": "body",
+   "fill": [
+    250,
+    220,
+    90
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    94,
+    346,
+    156,
+    378
+   ],
+   "text": "Earth",
+   "style": "body",
+   "fill": [
+    230,
+    160,
+    100
+   ],
+   "size": 14,
+   "pad": 1
+  },
+  {
+   "box": [
+    174,
+    347,
+    338,
+    377
+   ],
+   "text": "Earth ATK",
+   "style": "body",
+   "fill": [
+    230,
+    160,
+    100
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    370,
+    347,
+    552,
+    377
+   ],
+   "text": "Earth Resist",
+   "style": "body",
+   "fill": [
+    230,
+    160,
+    100
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    94,
+    388,
+    156,
+    420
+   ],
+   "text": "Wind",
+   "style": "body",
+   "fill": [
+    130,
+    230,
+    130
+   ],
+   "size": 14,
+   "pad": 1
+  },
+  {
+   "box": [
+    174,
+    389,
+    338,
+    419
+   ],
+   "text": "Wind ATK",
+   "style": "body",
+   "fill": [
+    130,
+    230,
+    130
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    370,
+    389,
+    552,
+    419
+   ],
+   "text": "Wind Resist",
+   "style": "body",
+   "fill": [
+    130,
+    230,
+    130
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    94,
+    430,
+    156,
+    462
+   ],
+   "text": "Water",
+   "style": "body",
+   "fill": [
+    110,
+    160,
+    250
+   ],
+   "size": 14,
+   "pad": 1
+  },
+  {
+   "box": [
+    174,
+    431,
+    338,
+    461
+   ],
+   "text": "Water ATK",
+   "style": "body",
+   "fill": [
+    110,
+    160,
+    250
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    370,
+    431,
+    552,
+    461
+   ],
+   "text": "Water Resist",
+   "style": "body",
+   "fill": [
+    110,
+    160,
+    250
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    94,
+    471,
+    156,
+    503
+   ],
+   "text": "Holy",
+   "style": "body",
+   "fill": [
+    240,
+    240,
+    180
+   ],
+   "size": 14,
+   "pad": 1
+  },
+  {
+   "box": [
+    174,
+    472,
+    338,
+    502
+   ],
+   "text": "Holy ATK",
+   "style": "body",
+   "fill": [
+    240,
+    240,
+    180
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    370,
+    472,
+    552,
+    502
+   ],
+   "text": "Holy Resist",
+   "style": "body",
+   "fill": [
+    240,
+    240,
+    180
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    94,
+    513,
+    156,
+    545
+   ],
+   "text": "Dark",
+   "style": "body",
+   "fill": [
+    190,
+    140,
+    240
+   ],
+   "size": 14,
+   "pad": 1
+  },
+  {
+   "box": [
+    174,
+    514,
+    338,
+    544
+   ],
+   "text": "Dark ATK",
+   "style": "body",
+   "fill": [
+    190,
+    140,
+    240
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    370,
+    514,
+    552,
+    544
+   ],
+   "text": "Dark Resist",
+   "style": "body",
+   "fill": [
+    190,
+    140,
+    240
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    94,
+    554,
+    156,
+    586
+   ],
+   "text": "Poison",
+   "style": "body",
+   "fill": [
+    160,
+    230,
+    170
+   ],
+   "size": 14,
+   "pad": 1
+  },
+  {
+   "box": [
+    174,
+    555,
+    338,
+    585
+   ],
+   "text": "Poison ATK",
+   "style": "body",
+   "fill": [
+    160,
+    230,
+    170
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    370,
+    555,
+    552,
+    585
+   ],
+   "text": "Poison Resist",
+   "style": "body",
+   "fill": [
+    160,
+    230,
+    170
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    94,
+    596,
+    156,
+    628
+   ],
+   "text": "Power",
+   "style": "body",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 14,
+   "pad": 1
+  },
+  {
+   "box": [
+    174,
+    597,
+    338,
+    627
+   ],
+   "text": "ATK",
+   "style": "body",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    370,
+    597,
+    552,
+    627
+   ],
+   "text": "DEF",
+   "style": "body",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    94,
+    638,
+    156,
+    670
+   ],
+   "text": "Black",
+   "style": "body",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 14,
+   "pad": 1
+  },
+  {
+   "box": [
+    174,
+    639,
+    338,
+    669
+   ],
+   "text": "MAG",
+   "style": "body",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    370,
+    639,
+    552,
+    669
+   ],
+   "text": "RES",
+   "style": "body",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    94,
+    678,
+    156,
+    710
+   ],
+   "text": "White",
+   "style": "body",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 14,
+   "pad": 1
+  },
+  {
+   "box": [
+    174,
+    679,
+    338,
+    709
+   ],
+   "text": "MND",
+   "style": "body",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 16,
+   "pad": 1
+  },
+  {
+   "box": [
+    370,
+    679,
+    552,
+    709
+   ],
+   "text": "HP",
+   "style": "body",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 16,
+   "pad": 1
+  }
+ ]
+}

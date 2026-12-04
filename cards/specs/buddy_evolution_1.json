@@ -1,0 +1,95 @@
+{
+ "source": "buddy_evolution_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    366,
+    42,
+    508,
+    90
+   ],
+   "text": "Limits aren’t\nlimits, kupo!",
+   "style": "bubble",
+   "textbox": [
+    378,
+    44,
+    500,
+    88
+   ],
+   "size": 17,
+   "erase": "flat"
+  },
+  {
+   "box": [
+    104,
+    140,
+    318,
+    184
+   ],
+   "text": "Level Break",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    96,
+    212,
+    534,
+    252
+   ],
+   "text": "When a member's Lv reaches its cap...",
+   "style": "body",
+   "align": "left"
+  },
+  {
+   "box": [
+    118,
+    368,
+    280,
+    432
+   ],
+   "text": "Lv MAX\nCloud",
+   "style": "label"
+  },
+  {
+   "box": [
+    374,
+    368,
+    520,
+    432
+   ],
+   "text": "Cloud's\nMemory Crystal",
+   "style": "label"
+  },
+  {
+   "box": [
+    70,
+    672,
+    560,
+    752
+   ],
+   "text": "Lv cap unlocked!!",
+   "style": "big"
+  }
+ ]
+}

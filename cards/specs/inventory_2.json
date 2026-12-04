@@ -1,0 +1,83 @@
+{
+ "source": "inventory_2.png",
+ "boxes": [
+  {
+   "box": [
+    340,
+    10,
+    512,
+    54
+   ],
+   "text": "Now you're safe!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    90,
+    386,
+    146
+   ],
+   "text": "Lock what matters!!",
+   "style": "band",
+   "erase": "text",
+   "keys": [
+    "white",
+    "yellow",
+    "dark",
+    "red"
+   ]
+  },
+  {
+   "box": [
+    64,
+    204,
+    386,
+    258
+   ],
+   "text": "Lock it on the detail screen!",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "orange",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 28
+  },
+  {
+   "box": [
+    110,
+    250,
+    322,
+    314
+   ],
+   "text": "Locked items can't be\nsold or used as material!",
+   "style": "body",
+   "erase": "text",
+   "keys": [
+    "white"
+   ],
+   "size": 17
+  },
+  {
+   "box": [
+    302,
+    422,
+    578,
+    522
+   ],
+   "text": "Each tap\ntoggles it",
+   "style": "red",
+   "fill": [
+    240,
+    80,
+    200
+   ],
+   "size": 36
+  }
+ ]
+}

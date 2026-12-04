@@ -1,0 +1,87 @@
+{
+ "source": "fellow_3.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Friend Summon,\nkupo",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    34,
+    138,
+    342,
+    188
+   ],
+   "text": "Summon a friend!",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    40,
+    224,
+    366,
+    270
+   ],
+   "text": "With the Friend Summon button...",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "blue",
+    "white"
+   ],
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    72,
+    610,
+    604,
+    766
+   ],
+   "text": "Your summoned friend's\nsoul break goes off!!",
+   "style": "big",
+   "erase": "text",
+   "dark": 50,
+   "size": 46
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "source": "legend_sphere_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Here's how to\nget them, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    36,
+    126,
+    510,
+    190
+   ],
+   "text": "How Legend Spheres Work",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    54,
+    196,
+    574,
+    290
+   ],
+   "text": "Meet the conditions in Record Dive\nto unlock a Legend Sphere!!",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 26
+  },
+  {
+   "box": [
+    72,
+    646,
+    562,
+    762
+   ],
+   "text": "Get Legend Materia\nand skills!",
+   "style": "big",
+   "erase": "text",
+   "dark": 50,
+   "size": 48
+  }
+ ]
+}

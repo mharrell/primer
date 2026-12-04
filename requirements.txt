@@ -1,0 +1,6 @@
+# Proxy
+mitmproxy>=10
+# Tutorial card builder (cards/build_cards.py)
+pillow>=10
+numpy>=1.26
+opencv-python-headless>=4.8

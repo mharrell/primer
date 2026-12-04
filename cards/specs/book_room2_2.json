@@ -1,0 +1,122 @@
+{
+ "source": "book_room2_2.png",
+ "boxes": [
+  {
+   "box": [
+    354,
+    8,
+    492,
+    60
+   ],
+   "text": "Overcome the\ntrials, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    22,
+    80,
+    492,
+    146
+   ],
+   "text": "First, take on the Book of Trials!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    22,
+    100,
+    492,
+    146
+   ]
+  },
+  {
+   "box": [
+    215,
+    184,
+    592,
+    260
+   ],
+   "text": "Touch a book to see\nits list of missions!",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 40
+  },
+  {
+   "box": [
+    34,
+    558,
+    516,
+    598
+   ],
+   "text": "Clear every mission in a book...",
+   "style": "band",
+   "erase": "text",
+   "clear": false,
+   "size": 24,
+   "keys": [
+    "white"
+   ]
+  },
+  {
+   "box": [
+    56,
+    600,
+    598,
+    636
+   ],
+   "text": "Dungeons and features unlock!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20,
+   "align": "left",
+   "textbox": [
+    56,
+    602,
+    590,
+    634
+   ]
+  },
+  {
+   "box": [
+    56,
+    636,
+    598,
+    670
+   ],
+   "text": "Earn a free Relic Draw with a bonus!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20,
+   "align": "left",
+   "textbox": [
+    56,
+    638,
+    590,
+    668
+   ]
+  },
+  {
+   "box": [
+    44,
+    670,
+    598,
+    716
+   ],
+   "text": "The next Book of Trials unlocks!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 20,
+   "align": "left",
+   "textbox": [
+    56,
+    672,
+    590,
+    702
+   ]
+  }
+ ]
+}

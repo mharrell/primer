@@ -1,0 +1,96 @@
+{
+ "source": "dungeon_list_1.png",
+ "boxes": [
+  {
+   "box": [
+    344,
+    4,
+    506,
+    62
+   ],
+   "text": "Choose on the prep\nscreen, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    22,
+    84,
+    456,
+    140
+   ],
+   "text": "Change relics on the Battle Prep screen",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    22,
+    96,
+    456,
+    140
+   ]
+  },
+  {
+   "box": [
+    28,
+    142,
+    502,
+    176
+   ],
+   "text": "Go in with the best party for the dungeon!!",
+   "style": "caption",
+   "erase": false,
+   "clear": true,
+   "size": 20
+  },
+  {
+   "box": [
+    28,
+    180,
+    274,
+    222
+   ],
+   "text": "Pick a dungeon...",
+   "style": "pink",
+   "erase": true,
+   "dark": 50,
+   "size": 24
+  },
+  {
+   "box": [
+    126,
+    234,
+    376,
+    304
+   ],
+   "text": "Check the party's\nrelics, then",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 75,
+   "keys": [
+    "white",
+    "yellow",
+    "green",
+    "dark"
+   ]
+  },
+  {
+   "box": [
+    40,
+    618,
+    558,
+    696
+   ],
+   "text": "Change members and relics!!",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "white",
+    "blue",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 40
+  }
+ ]
+}

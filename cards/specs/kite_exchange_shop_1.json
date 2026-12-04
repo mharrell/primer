@@ -1,0 +1,83 @@
+{
+ "source": "kite_exchange_shop_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Trade items,\nkupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    26,
+    132,
+    480,
+    186
+   ],
+   "text": "Make good use of Kite's Exchange!",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    32,
+    190,
+    468,
+    298
+   ],
+   "text": "Kite the treasure hunter will\ntrade the items you collect\nfor other items!",
+   "style": "band",
+   "erase": "text",
+   "dark": 50,
+   "size": 26
+  },
+  {
+   "box": [
+    36,
+    678,
+    598,
+    772
+   ],
+   "text": "Collect the required items and\ntrade them for what you want!",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 50,
+   "size": 30
+  }
+ ]
+}

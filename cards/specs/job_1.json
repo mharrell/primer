@@ -1,0 +1,115 @@
+{
+ "source": "job_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Get stronger,\nkupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    98,
+    126,
+    402,
+    190
+   ],
+   "text": "Destiny Resonance",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    92,
+    210,
+    364,
+    252
+   ],
+   "text": "In shared worlds...",
+   "style": "body",
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    68,
+    282,
+    370,
+    328
+   ],
+   "text": "With a Summoner member...",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "blue",
+    "white"
+   ],
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    136,
+    428,
+    596,
+    478
+   ],
+   "text": "...in a Summoner dungeon...",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "blue",
+    "white"
+   ],
+   "size": 24
+  },
+  {
+   "box": [
+    98,
+    644,
+    562,
+    774
+   ],
+   "text": "Member\nstats UP!!",
+   "style": "big",
+   "erase": "text",
+   "dark": 50,
+   "size": 58
+  }
+ ]
+}

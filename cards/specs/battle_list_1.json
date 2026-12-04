@@ -1,0 +1,154 @@
+{
+ "source": "battle_list_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    366,
+    40,
+    508,
+    104
+   ],
+   "erase": "flat",
+   "textbox": [
+    378,
+    46,
+    500,
+    96
+   ],
+   "size": 17,
+   "text": "The adventure lasts\ntill you're home, kupo",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    60,
+    142,
+    364,
+    182
+   ],
+   "text": "Status carries over",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    52,
+    238,
+    414,
+    332
+   ],
+   "text": "Once you enter a dungeon\nin a \"Memory World\"...",
+   "style": "body"
+  },
+  {
+   "box": [
+    90,
+    386,
+    228,
+    413
+   ],
+   "text": "\"Memory World\"",
+   "style": "body",
+   "align": "left",
+   "size": 22
+  },
+  {
+   "box": [
+    310,
+    456,
+    428,
+    492
+   ],
+   "text": "Ailments",
+   "style": "body",
+   "align": "left",
+   "size": 24
+  },
+  {
+   "box": [
+    310,
+    493,
+    530,
+    582
+   ],
+   "text": "Soul break &\nability uses",
+   "style": "body",
+   "align": "left",
+   "size": 24,
+   "erase": "text",
+   "keys": [
+    "white"
+   ],
+   "textbox": [
+    310,
+    493,
+    530,
+    560
+   ]
+  },
+  {
+   "box": [
+    446,
+    400,
+    542,
+    460
+   ],
+   "text": "Kept!",
+   "style": "red",
+   "erase": "text",
+   "keys": [
+    "red",
+    "white"
+   ]
+  },
+  {
+   "box": [
+    48,
+    670,
+    332,
+    726
+   ],
+   "text": "Back at the Ministry...",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 40
+  },
+  {
+   "box": [
+    140,
+    700,
+    362,
+    782
+   ],
+   "text": "Fully restored!",
+   "style": "big",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "erase": "text",
+   "dark": 40
+  }
+ ]
+}

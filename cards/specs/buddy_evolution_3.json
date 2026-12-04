@@ -1,0 +1,96 @@
+{
+ "source": "buddy_evolution_3.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    366,
+    42,
+    508,
+    92
+   ],
+   "erase": "flat",
+   "textbox": [
+    378,
+    46,
+    500,
+    90
+   ],
+   "size": 17,
+   "text": "There are a few\nways, kupo",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    36,
+    138,
+    504,
+    186
+   ],
+   "text": "How to Get Record Materia",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    70,
+    212,
+    578,
+    252
+   ],
+   "text": "1. Get one at your first Level Break",
+   "style": "body",
+   "align": "left"
+  },
+  {
+   "box": [
+    70,
+    478,
+    498,
+    512
+   ],
+   "text": "2. Meet conditions with that member",
+   "style": "body",
+   "align": "left"
+  },
+  {
+   "box": [
+    116,
+    680,
+    280,
+    718
+   ],
+   "text": "Reach a set Lv",
+   "style": "label"
+  },
+  {
+   "box": [
+    372,
+    680,
+    534,
+    718
+   ],
+   "text": "Win it in battle",
+   "style": "label"
+  }
+ ]
+}

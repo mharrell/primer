@@ -1,0 +1,82 @@
+{
+ "source": "chaos_dungeon_customize_2.png",
+ "boxes": [
+  {
+   "box": [
+    340,
+    4,
+    504,
+    62
+   ],
+   "text": "Choose what makes\nbattles easier, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    16,
+    76,
+    458,
+    172
+   ],
+   "text": "What Custom Rules do\ndepends on the difficulty!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    16,
+    90,
+    458,
+    170
+   ]
+  },
+  {
+   "box": [
+    40,
+    180,
+    476,
+    218
+   ],
+   "text": "In Custom Rules (Normal)",
+   "style": "yellow",
+   "erase": false,
+   "clear": true,
+   "size": 26
+  },
+  {
+   "box": [
+    250,
+    390,
+    562,
+    436
+   ],
+   "text": "Makes battles easier!",
+   "style": "caption",
+   "size": 28
+  },
+  {
+   "box": [
+    40,
+    452,
+    464,
+    492
+   ],
+   "text": "In Custom Rules (Hard)",
+   "style": "yellow",
+   "erase": false,
+   "clear": true,
+   "size": 26
+  },
+  {
+   "box": [
+    262,
+    664,
+    558,
+    712
+   ],
+   "text": "Makes battles even harder!",
+   "style": "caption",
+   "size": 28
+  }
+ ]
+}

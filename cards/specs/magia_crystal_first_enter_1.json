@@ -1,0 +1,89 @@
+{
+ "source": "magia_crystal_first_enter_1.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    2,
+    520,
+    64
+   ],
+   "text": "Once you have points, don't\nforget to enhance, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    86,
+    472,
+    146
+   ],
+   "text": "Enhance heroes your way!",
+   "style": "band",
+   "erase": "text",
+   "keys": [
+    "white",
+    "yellow",
+    "dark",
+    "blue"
+   ],
+   "textbox": [
+    24,
+    96,
+    472,
+    146
+   ]
+  },
+  {
+   "box": [
+    56,
+    216,
+    336,
+    326
+   ],
+   "text": "Use Magia Points to\nenhance Magia\nCrystals!",
+   "style": "body",
+   "erase": "text",
+   "keys": [
+    "white",
+    "blue",
+    "dark"
+   ],
+   "size": 26,
+   "dark": 60
+  },
+  {
+   "box": [
+    298,
+    460,
+    564,
+    570
+   ],
+   "text": "Elements and stats\nare enhanced based\non your points!",
+   "style": "body",
+   "erase": "text",
+   "keys": [
+    "white",
+    "blue",
+    "dark"
+   ],
+   "size": 24,
+   "dark": 60
+  },
+  {
+   "box": [
+    90,
+    642,
+    516,
+    720
+   ],
+   "text": "Enhance freely to match your\nabilities and soul breaks!",
+   "style": "yellow",
+   "erase": false,
+   "clear": true,
+   "size": 28
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "source": "dungeon_overdrive_mode_tutorial_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "flat",
+   "textbox": [
+    378,
+    40,
+    500,
+    98
+   ],
+   "size": 17,
+   "text": "Let your heroes\nOverdrive, kupo",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    34,
+    138,
+    506,
+    188
+   ],
+   "text": "Use Overdrive!",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    56,
+    208,
+    320,
+    306
+   ],
+   "text": "In certain dungeons,\nan \"Overdrive\"\nbutton appears",
+   "style": "label",
+   "size": 24
+  },
+  {
+   "box": [
+    360,
+    242,
+    564,
+    306
+   ],
+   "text": "Press it to\nOverdrive!",
+   "style": "label",
+   "size": 26
+  },
+  {
+   "box": [
+    242,
+    524,
+    602,
+    644
+   ],
+   "text": "Overdrive gives your hero\nspecial effects!",
+   "style": "band",
+   "size": 30
+  },
+  {
+   "box": [
+    266,
+    728,
+    604,
+    784
+   ],
+   "text": "*Depending on the dungeon, Overdrive must\nbe unlocked with Mythril or Gems",
+   "style": "pink",
+   "size": 14
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "source": "battle_operation_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    366,
+    40,
+    508,
+    104
+   ],
+   "erase": "flat",
+   "textbox": [
+    378,
+    46,
+    500,
+    96
+   ],
+   "size": 17,
+   "text": "Sometimes you need\na plan, kupo",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    58,
+    140,
+    336,
+    184
+   ],
+   "text": "What Tactics can do",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    92,
+    216,
+    266,
+    248
+   ],
+   "text": "1. Formation",
+   "style": "body",
+   "erase": "text",
+   "align": "left",
+   "size": 24,
+   "keys": [
+    "white"
+   ]
+  },
+  {
+   "box": [
+    120,
+    268,
+    194,
+    304
+   ],
+   "text": "Front",
+   "style": "body",
+   "erase": "text",
+   "align": "left",
+   "size": 20,
+   "keys": [
+    "white"
+   ],
+   "textbox": [
+    120,
+    268,
+    186,
+    304
+   ]
+  },
+  {
+   "box": [
+    70,
+    432,
+    128,
+    464
+   ],
+   "text": "Back",
+   "style": "body",
+   "erase": "text",
+   "align": "left",
+   "size": 20,
+   "keys": [
+    "white"
+   ]
+  },
+  {
+   "box": [
+    202,
+    323,
+    306,
+    354
+   ],
+   "text": "ATK ↑",
+   "style": "green",
+   "erase": true,
+   "align": "left"
+  },
+  {
+   "box": [
+    202,
+    355,
+    306,
+    386
+   ],
+   "text": "DEF ↓",
+   "style": "pink",
+   "erase": true,
+   "align": "left"
+  },
+  {
+   "box": [
+    202,
+    490,
+    306,
+    521
+   ],
+   "text": "ATK ↓",
+   "style": "pink",
+   "erase": true,
+   "align": "left"
+  },
+  {
+   "box": [
+    202,
+    522,
+    306,
+    554
+   ],
+   "text": "DEF ↑",
+   "style": "green",
+   "erase": true,
+   "align": "left"
+  },
+  {
+   "box": [
+    404,
+    216,
+    516,
+    248
+   ],
+   "text": "2. Recovery",
+   "style": "body",
+   "erase": "text",
+   "align": "left",
+   "size": 24,
+   "keys": [
+    "white"
+   ]
+  },
+  {
+   "box": [
+    386,
+    394,
+    476,
+    426
+   ],
+   "text": "Ailments",
+   "style": "body",
+   "erase": "text",
+   "align": "left",
+   "size": 20,
+   "keys": [
+    "white"
+   ]
+  },
+  {
+   "box": [
+    386,
+    428,
+    556,
+    484
+   ],
+   "text": "Soul break &\nability uses",
+   "style": "body",
+   "erase": "text",
+   "align": "left",
+   "size": 20,
+   "keys": [
+    "white"
+   ]
+  },
+  {
+   "box": [
+    364,
+    494,
+    566,
+    568
+   ],
+   "text": "Full recovery in a\n\"Memory World\"!",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 40
+  },
+  {
+   "box": [
+    92,
+    606,
+    210,
+    638
+   ],
+   "text": "3. Escape",
+   "style": "body",
+   "erase": "text",
+   "align": "left",
+   "size": 24,
+   "keys": [
+    "white"
+   ]
+  },
+  {
+   "box": [
+    208,
+    655,
+    548,
+    730
+   ],
+   "text": "Leave the dungeon...\nnext time you start from the first battle",
+   "style": "body",
+   "erase": "text",
+   "size": 22,
+   "keys": [
+    "white"
+   ]
+  }
+ ]
+}

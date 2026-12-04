@@ -1,0 +1,115 @@
+{
+ "source": "highscore_challenge2_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Aim for #1 in the\nrankings, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    38,
+    124,
+    508,
+    214
+   ],
+   "text": "Climb the High Score\nRankings!",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    54,
+    218,
+    370,
+    264
+   ],
+   "text": "From the Rankings button",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 50,
+   "size": 24,
+   "align": "left"
+  },
+  {
+   "box": [
+    248,
+    362,
+    578,
+    408
+   ],
+   "text": "go to the Rankings screen!",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 50,
+   "size": 24
+  },
+  {
+   "box": [
+    54,
+    404,
+    578,
+    490
+   ],
+   "text": "Place in the top 100 to\nreach the Crystal rank!",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "white",
+    "blue",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 30
+  },
+  {
+   "box": [
+    138,
+    660,
+    498,
+    766
+   ],
+   "text": "Beat your high score\nand aim for #1!",
+   "style": "band",
+   "erase": true,
+   "size": 36
+  }
+ ]
+}

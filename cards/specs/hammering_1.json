@@ -1,0 +1,95 @@
+{
+ "source": "hammering_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Raise the honing\nvalue, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    98,
+    122,
+    510,
+    218
+   ],
+   "text": "Raise the honing value\nto power up relics!",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    36,
+    230,
+    600,
+    332
+   ],
+   "text": "Each relic's highest stat gets\na bonus equal to its honing value!",
+   "style": "caption",
+   "erase": true,
+   "dark": 50,
+   "size": 28,
+   "textbox": [
+    36,
+    236,
+    598,
+    308
+   ]
+  },
+  {
+   "box": [
+    36,
+    480,
+    600,
+    596
+   ],
+   "text": "A relic whose highest stat is ATK\ngets an ATK bonus!",
+   "style": "caption",
+   "erase": true,
+   "dark": 50,
+   "size": 28,
+   "textbox": [
+    36,
+    486,
+    598,
+    576
+   ]
+  }
+ ]
+}

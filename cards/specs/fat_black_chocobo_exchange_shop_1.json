@@ -1,0 +1,108 @@
+{
+ "source": "fat_black_chocobo_exchange_shop_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Trade Krakka Greens\nfor great rewards, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    56,
+    112,
+    482,
+    150
+   ],
+   "text": "At Krakka's Farm,",
+   "style": "body",
+   "size": 30
+  },
+  {
+   "box": [
+    40,
+    148,
+    484,
+    208
+   ],
+   "text": "earn Krakka Greens!",
+   "style": "red",
+   "erase": "text",
+   "keys": [
+    "white",
+    "red",
+    "dark"
+   ],
+   "size": 36
+  },
+  {
+   "box": [
+    296,
+    500,
+    600,
+    562
+   ],
+   "text": "",
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "orange",
+    "white",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    40,
+    558,
+    600,
+    734
+   ],
+   "text": "Trade Krakka Greens\nfor great rewards at the\nBlack Fat Chocobo's Exchange!",
+   "style": "yellow",
+   "size": 34,
+   "textbox": [
+    40,
+    560,
+    598,
+    722
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "source": "equipment_hyper_evolve_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Super Evolve relics\nwith Dark Matter, kupo!",
+   "style": "bubble",
+   "keys": [
+    "ink"
+   ]
+  },
+  {
+   "box": [
+    34,
+    132,
+    506,
+    180
+   ],
+   "text": "Power up relics with Super Evolution!",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    96,
+    206,
+    448,
+    250
+   ],
+   "text": "First, evolve a relic twice",
+   "style": "body",
+   "size": 26,
+   "align": "left"
+  },
+  {
+   "box": [
+    96,
+    398,
+    300,
+    432
+   ],
+   "text": "Super Evolution item",
+   "style": "body",
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    70,
+    434,
+    378,
+    518
+   ],
+   "text": "Use \"Dark Matter\"\nand Gil!",
+   "style": "yellow",
+   "size": 30
+  },
+  {
+   "box": [
+    244,
+    590,
+    600,
+    686
+   ],
+   "text": "Rarity +1!\nEnhance Lv cap up too!",
+   "style": "body",
+   "size": 30,
+   "textbox": [
+    244,
+    592,
+    596,
+    668
+   ]
+  },
+  {
+   "box": [
+    210,
+    678,
+    608,
+    766
+   ],
+   "text": "Relic Super Evolved!",
+   "style": "big",
+   "erase": "text",
+   "dark": 40,
+   "size": 50
+  }
+ ]
+}
