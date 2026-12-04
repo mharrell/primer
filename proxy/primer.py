@@ -79,6 +79,21 @@ try:
     VERSION = open(os.path.join(REPO, "VERSION"), encoding="utf-8").read().strip()
 except OSError:
     VERSION = "unknown"
+# Party labels (Label settings, party set lists): 16 picture labels from a sprite sheet, all with the same
+# hidden placeholder text. Drawn over with English names by CSS alone, so nothing the page holds or sends
+# changes. (name, text colour) per label type; 13-15 are guesses for post-GL content except Dreambreaker.
+PARTY_LABELS = [
+    ("No label", "#ffffff"), ("Series", "#b9b2ff"), ("Element", "#7dff6a"), ("Power Up", "#7ff0e0"),
+    ("Training", "#ff8fc0"), ("Full Throttle", "#ffb347"), ("Magicite", "#9fb6ff"), ("Abyss", "#7fe8f0"),
+    ("Nightmare", "#c49bff"), ("Favorites", "#ff9fe0"), ("Other", "#8fc0ff"), ("Fragment", "#7ff0d0"),
+    ("Dreambreaker", "#9fb6ff"), ("Dreamless", "#ff9fb0"), ("Dragon King", "#ff7070"), ("Labyrinth", "#c9a0ff"),
+]
+LABEL_CSS = "".join(
+    f".img-rep.p-text-label-{i}{{background-image:none!important;width:auto!important;min-width:46px;"
+    f"text-indent:0!important;font-size:0!important;overflow:visible!important;text-align:center}}"
+    f".img-rep.p-text-label-{i}::before{{content:\"{name}\";font-size:11px;font-weight:bold;line-height:17px;"
+    f"color:{col};white-space:nowrap;text-shadow:0 0 2px #fff,0 0 2px #fff,0 0 1px #000}}"
+    for i, (name, col) in enumerate(PARTY_LABELS, 1))
 TEXT_SWAP = (
     # Image labels (.img-rep) hide their DOM text behind a Japanese sprite; once translated,
     # tag the element so the sprite is dropped and the English text shows instead.
@@ -90,7 +105,7 @@ TEXT_SWAP = (
     # (the :not(#id) pair gives the rule ID-level specificity, so the game's own !important rules on
     # classes or IDs, as in the Notices body, can't outrank it)
     "html:not(#_pr1):not(#_pr2) body,html:not(#_pr1):not(#_pr2) body *{word-break:normal!important;"
-    "overflow-wrap:break-word!important;line-break:auto!important}</style>"
+    "overflow-wrap:break-word!important;line-break:auto!important}" + LABEL_CSS + "</style>"
     "<script>(function(){var T=__DICT__;"
     # only small text-only sprites: big ones are buttons whose art is part of the image
     # (the sprite may sit on the parent: <div class="p-text-x img-rep"><p class="img-rep">text</p></div>)
