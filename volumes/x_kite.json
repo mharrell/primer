@@ -1,0 +1,28 @@
+{
+"kind": "phrase",
+"built_by": "chunk",
+"order": "kite_order.json",
+"entries": {
+"暁の石": "Dawn Stone",
+"ヒストリーコイン": "History Coin",
+"琥珀の欠片": "Amber Fragment",
+"歴史省コイン交換所で英雄の装備、カイトの交換所でミスリルなどと交換できる": "Exchange for hero relics at the Ministry of History Coin Exchange, and for Mythril and more at Kite's Exchange",
+"お正月カタログギフト": "New Year Catalog Gift",
+"黄昏の石": "Twilight Stone",
+"弱点or微弱をついた際にダメージがさらにアップ(3%)": "Damage further +3% when hitting a weakness or minor weakness",
+"ルビーピアス【FFTA】": "Ruby Earring (FFTA)",
+"ゾーリンシェイプ【FFT】": "Zorlin Shape (FFT)",
+"踊り子アビリティの回復量アップ(3%)": "Dancer ability healing +3%",
+"ねずみのしっぽ(極大)×1": "Major Rat Tail ×1",
+"ガントレット": "Gauntlets",
+"ニルヴァーナ": "Nirvana",
+"ロゼッタ石（新）×1": "Rosetta Stone (New) ×1",
+"ルビーピアス【FFTA】_英雄神器": "Ruby Earring (FFTA) (Hero Artifact)",
+"ゾーリンシェイプ【FFT】_英雄神器": "Zorlin Shape (FFT) (Hero Artifact)",
+"ホワイトスタッフ【FFT】_英雄神器": "White Staff (FFT) (Hero Artifact)",
+"ホワイトスタッフ【FFT】": "White Staff (FFT)",
+"竜の髭": "Dragon Whisker",
+"シルクのローブ【FFTA】": "Silk Robe (FFTA)",
+"シルクのローブ【FFTA】_英雄神器": "Silk Robe (FFTA) (Hero Artifact)"
+}
+}
