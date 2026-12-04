@@ -1,0 +1,26 @@
+{
+"kind": "phrase",
+"built_by": "chunk",
+"order": "tplx_order.json",
+"entries": {
+"イベント報酬一覧": "Event rewards",
+"「深淵の間」とは？": "What is the \"Abyss Chamber\"?",
+"・深い記憶世界で": "・Dungeons in deep memory worlds",
+"特に強力な敵と戦うダンジョン": "where you fight especially powerful enemies",
+"挑戦条件について": "About the challenge conditions",
+"『試練の書 I巻』のミッション": "the missions in \"Book of Trials, Vol. I\"",
+"をすべてクリアすることで、「深淵の間」ダンジョンへ挑戦できるようになります。": "Clear all of them to take on the \"Abyss Chamber\" dungeons.",
+"Dr.モグは偉大な物語の記憶が失われた事件の調査を続け、一冊の文献を手がかりに「深淵の間」と呼ばれる地下遺跡を見つけた。": "Continuing his investigation into the lost memories of the great stories, Dr. Mog followed a clue in an old text and found the underground ruins called the \"Abyss Chamber\".",
+"「深淵の間」には、十二の大いなる力の「記憶」が封印されていたが、歴史省の絵画と同様にそれらの「記憶」も既に失われつつあった。": "Sealed in the \"Abyss Chamber\" were the \"memories\" of twelve great powers, but like the paintings of the Ministry of History, those \"memories\" were already being lost.",
+"Dr.モグは言う。この十二の深い「記憶」を全て取り戻すことができれば、偉大な物語の「記憶」が失われてしまった大事件の真相に近づく大きな一歩となるはずだと。": "Dr. Mog says that recovering all twelve deep \"memories\" would be a big step toward the truth behind the great incident in which the \"memories\" of the great stories were lost.",
+"十二の「深淵の記憶」": "The Twelve \"Abyssal Memories\"",
+"ダンジョンクリア報酬一覧": "Dungeon clear rewards",
+"イントロムービー再生": "Play intro movie",
+"このダンジョンでは「記憶の共鳴」が発動します。": "Memory Resonance applies in this dungeon.",
+"の世界で活躍していた英雄と装備のステータスが上昇し、獲得経験値が増えます。": "Heroes and relics from that world get higher stats and earn more EXP.",
+"深淵の力": "Power of the Abyss",
+"・このダンジョンでは、": "・In this dungeon,",
+"結晶の中に大いなる力を感じる": "You sense a great power within the crystal",
+"しかし、今は何も起こらないようだ": "But nothing seems to happen now"
+}
+}
