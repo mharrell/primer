@@ -426,9 +426,12 @@ class Primer:
                   or (self.tables.get("template") or {}).get(t) or self.piece(t))
             return en if en and not self.JP.search(en) else None
 
-        lines = s.split("\n")
-        out = [one(x) if self.JP.search(x) else x for x in lines]
-        en = None if any(o is None for o in out) else self.named("\n".join(out))
+        en = one(s) if "\n" in s.strip() else None  # whole multi-line messages first (battle message table)
+        if en is None:
+            lines = s.split("\n")
+            out = [one(x) if self.JP.search(x) else x for x in lines]
+            en = None if any(o is None for o in out) else "\n".join(out)
+        en = self.named(en) if en is not None else None
         if en is not None:  # misses aren't cached: the next battle's dict may have them
             cache[s] = en
         return en

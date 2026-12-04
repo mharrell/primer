@@ -1,0 +1,129 @@
+{
+"kind": "pattern",
+"entries": [
+[
+"^※全滅時から数えて「(\\d+)時間(\\d+)分」でバトルが強制終了します。コンティニュー時はご注意ください。\\ \\n※現在はミスリルを使わずにコンティニューできます。$",
+"* The battle ends {1} h {2} min after your party falls. Take care when continuing.\n* You can currently continue without using Mythril."
+],
+[
+"^現在メンテナンス中です。\\nメンテナンス終了時間は　(\\d+)/(\\d+)　(\\d+):(\\d+)　です。\\n（メンテナンス時間は延長される場合があります）$",
+"Maintenance in progress.\nMaintenance ends {1}/{2} {3}:{4}.\n(Maintenance may be extended.)"
+],
+[
+"^※全滅時から数えて「(\\d+)時間(\\d+)分」でバトルが強制終了します。コンティニュー利用時には残り時間にご注意ください。$",
+"* The battle ends {1} h {2} min after your party falls. Mind the time left if you continue."
+],
+[
+"^現在メンテナンス中です。\\nメンテナンス終了時間は　(.+?)　です。\\n（メンテナンス時間は延長される場合があります）$",
+"Maintenance in progress.\nMaintenance ends {1}.\n(Maintenance may be extended.)"
+],
+[
+"^スタミナ上限が(.+?)アップした。\\nスタミナ(.+?)→(.+?)\\nスタミナが全回復しました。$",
+"Max stamina rose by {1}.\nStamina {2}→{3}\nStamina fully restored."
+],
+[
+"^最大HPUP\\n攻撃力・魔力・精神UP\\n防御力・魔法防御力UP\\nアビリティ使用回数\\+(\\d+)$",
+"Max HP up\nATK/MAG/MND up\nDEF/RES up\nAbility uses +{1}"
+],
+[
+"^※全滅時から数えて「(\\d+)時間(\\d+)分」でバトルが強制終了します。残り時間にご注意ください。$",
+"* The battle ends {1} h {2} min after your party falls. Mind the time left."
+],
+[
+"^(.+?)を消費してコンティニューします。\\nよろしいですか。\\n以下の追加効果が全て付与されます。$",
+"Use {1} to continue?\nAll of the following bonus effects are granted."
+],
+[
+"^(.+?)のレコードボードのスキルが追加で解放されました！$",
+"More of {1}'s Record Board skills were unlocked!"
+],
+[
+"^ダンジョン「(.+?)」にいけるようになった！$",
+"Dungeon \"{1}\" is now open!"
+],
+[
+"^(.+?)の(.+?)(.+?)が更新された！$",
+"{1}'s {2}{3} was updated!"
+],
+[
+"^(.+?)（ドレスレコード）を獲得した！！$",
+"Obtained {1} (Dress Record)!!"
+],
+[
+"^(.+?)の最大レベルをUPできます！！$",
+"{1}'s max level can be raised!!"
+],
+[
+"^(.+?)さんが\\nバトルから抜けました$",
+"{1}\nleft the battle"
+],
+[
+"^スタミナのかけらが(.+?)個そろった！$",
+"Collected {1} Stamina Shards!"
+],
+[
+"^(.+?)に必要な条件を達成した！！$",
+"Conditions met for {1}!!"
+],
+[
+"^あと(.+?)個で(.+?)を獲得！$",
+"{1} more to get {2}!"
+],
+[
+"^(.+?)が(.+?)を修得した！$",
+"{1} learned {2}!"
+],
+[
+"^(.+?)を使用してコンティニュー$",
+"Continue using {1}"
+],
+[
+"^(.+?)が仲間になった！！$",
+"{1} joined the party!!"
+],
+[
+"^(.+?)\\ の魔石獲得！！$",
+"{1} Magicite obtained!!"
+],
+[
+"^カウンター：\\ (.+?)$",
+"Counter: {1}"
+],
+[
+"^(.+?)メモリー獲得!!$",
+"{1} Memory obtained!!"
+],
+[
+"^次のLvまであと(.+?)$",
+"{1} to next Lv"
+],
+[
+"^(.+?)を獲得した！！$",
+"Obtained {1}!!"
+],
+[
+"^(.+?)を撃破した$",
+"Defeated {1}"
+],
+[
+"^ミスリル(\\d+)個$",
+"{1} Mythril"
+],
+[
+"^(.+?)を獲得！$",
+"Obtained {1}!"
+],
+[
+"^(.+?)獲得$",
+"{1} obtained"
+],
+[
+"^所持(.+?)$",
+"Owned: {1}"
+],
+[
+"^(.+?)ギル$",
+"{1} Gil"
+]
+]
+}
