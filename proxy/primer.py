@@ -46,9 +46,12 @@ BATTLE_HOOK = (
     "var Q={},M={};function ask(t){if(t in Q)return Q[t];if(M[t]&&Date.now()-M[t]<3000)return null;var e=null;try{var x=new XMLHttpRequest();"
     "x.open('GET','/__primer_battle_dict?t='+encodeURIComponent(t),false);x.send();e=JSON.parse(x.responseText||'{}').t;}catch(_){}"
     "if(typeof e==='string'){Q[t]=e;return e;}M[t]=Date.now();return null;}"
+    # every Japanese setText the hook sees is noted once (locally), to tell layout text from script text
+    "var SEEN={};function note(t){if(SEEN[t])return;SEEN[t]=1;try{var x=new XMLHttpRequest();x.open('POST','/__primer_debug',true);"
+    "x.send(JSON.stringify({battle_settext:t}));}catch(_){}}"
     "function en(t){if(typeof t!=='string'||!J.test(t))return null;var d=dict(),e=d[t];if(e===undefined)e=d[t.trim()];"
     "if(typeof e==='string')return e;return ask(t);}"
-    "function fixc(c){if(c&&c.exec==='setText'){var e=en(c.text);if(e!==null)c.text=e;}}"
+    "function fixc(c){if(c&&c.exec==='setText'){var e=en(c.text);if(e!==null)c.text=e;else if(typeof c.text==='string'&&J.test(c.text))note(c.text);}}"
     "function fix(a){if(!a)return a;if(typeof a==='string'){if(a.indexOf('setText')<0)return a;try{var o=JSON.parse(a);fix(o);return JSON.stringify(o);}catch(_){return a;}}"
     "if(Array.isArray(a)){for(var i=0;i<a.length;i++){if(typeof a[i]==='string')a[i]=fix(a[i]);else if(Array.isArray(a[i]))fix(a[i]);else fixc(a[i]);}}else fixc(a);return a;}"
     # the battle scripts call kickmotor.animation.processAnimation(stream) (a JS wrapper over the native
