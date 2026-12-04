@@ -1,0 +1,25 @@
+{
+"kind": "phrase",
+"built_by": "chunk",
+"order": "lab3_order.json",
+"entries": {
+"全パーティの英雄に強化効果が付与されます": "Heroes in all parties gain a buff",
+"(保持効果がある場合そちらが優先されます)": "(an effect they already hold takes priority)",
+"躍進の絵画": "Advance Painting",
+"全体に最大HP割合ダメージ": "max-HP-percentage damage to all",
+"を与える": ".",
+"「ブレスウイング」": "\"Breath Wing\"",
+"魔法攻撃のみ": "magic attacks only",
+"・パーティメンバーに": "・On party members:",
+"「リフレク」": "\"Reflect\"",
+"・リフレク状態のパーティメンバーが現れると、自身に": "・When a party member under Reflect appears, on itself:",
+"どくガス": "Poison Gas",
+"した": ".",
+"【凶】どくガス": "[Doom] Poison Gas",
+"サンガー": "Sangar",
+"バトル開始時に黒魔法アビリティの使用回数を1回復する": "At the start of battle, restores 1 use of Black Magic abilities",
+"オイル{n}バレット": "Oil{n}Bullet",
+"オイルバレット": "Oil Bullet",
+"「魔力の泉Ⅰ」獲得済みの状態で、黒魔道士同行時にバトル中に獲得": "Earned in battle with a Black Mage in the party, once \"Mana Spring I\" is owned"
+}
+}
