@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 (2026-12-03)
+
+- Card builder: shows progress, stops with one clear message when the image server can't be
+  reached, and sums up missing originals instead of listing every card.
+
 ## 0.1.0 — first tester preview (2026-12-03)
 
 First version shared outside the workspace. Private: for invited testers only.

@@ -176,7 +176,7 @@ def fetch(name, src_dir):
         return False
     key, n = name.rsplit("_", 1)
     req = urllib.request.Request(URL.format(key=key, n=n), headers={"User-Agent": "Mozilla/5.0 (Linux; Android 12)"})
-    data = urllib.request.urlopen(req, timeout=30).read()
+    data = urllib.request.urlopen(req, timeout=20).read()
     if not data.startswith(b"\x89PNG"):
         raise ValueError(f"{name}: not a PNG")
     os.makedirs(src_dir, exist_ok=True)
@@ -211,17 +211,35 @@ def main():
         print(sheet(a.names, a.src if a.sheet == "src" else a.out, a.scale, os.path.join(LOCAL, "card_sheet.png")))
         return
     names = a.names or sorted(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(SPECS, "*.json")))
-    got = failed = 0
-    for n in names:
+    got = failed = missing = net_fails = 0
+    for i, n in enumerate(names, 1):
+        if i == 1 or i % 10 == 0 or i == len(names):
+            print(f"[{i}/{len(names)}] {n}", flush=True)
         try:
-            if not a.no_fetch and fetch(n, a.src):
-                got += 1
+            if not a.no_fetch:
+                try:
+                    got += fetch(n, a.src)
+                    net_fails = 0
+                except OSError as e:  # urllib's network errors are OSErrors
+                    net_fails += 1
+                    if net_fails >= 3 and got == 0:
+                        print(f"\nCan't reach the game's image server ({e}).\nCheck your internet connection "
+                              f"and run this again; cards already built are kept.", flush=True)
+                        sys.exit(1)
+                    raise
+            if not os.path.exists(os.path.join(a.src, n + ".png")):
+                missing += 1
+                failed += 1
+                continue
             render(n, a.src, a.out)
             if not a.no_install:
                 install(n, a.out, a.serve)
         except Exception as e:  # one bad card shouldn't stop the rest
             failed += 1
-            print(f"  {n}: {e}")
+            print(f"  {n}: {e}", flush=True)
+    if missing:
+        print(f"{missing} original{'s' if missing != 1 else ''} not downloaded yet (in {a.src})"
+              + ("; run without --no-fetch to download them" if a.no_fetch else ""))
     print(f"{len(names) - failed} cards built ({got} downloaded, {failed} failed) -> {a.serve if not a.no_install else a.out}")
 
 

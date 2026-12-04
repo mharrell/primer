@@ -14,7 +14,7 @@ little more English.
 
 ## Status
 
-Version 0.1.0, a private preview for invited testers ([CHANGELOG.md](CHANGELOG.md)). About three quarters of the game text the server sends comes out in
+Version 0.1.1, a private preview for invited testers ([CHANGELOG.md](CHANGELOG.md)). About three quarters of the game text the server sends comes out in
 English, using the Global app's names wherever they exist. Remaining gaps are listed in
 [docs/SETUP.md](docs/SETUP.md#whats-translated).
 
