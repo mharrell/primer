@@ -113,7 +113,10 @@ TEXT_SWAP = (
     "function img(p,t){if(!p||!p.classList||!p.classList.contains('img-rep'))return;var q=p.parentNode,els=[p];"
     "if(q&&q.classList&&q.classList.contains('img-rep'))els.push(q);"
     "if(!els.some(function(e){return /(^| )p-text-/.test(e.className);}))return;var h=els[els.length-1].clientHeight;"
-    "if(!h){if((t||0)<20)setTimeout(function(){img(p,(t||0)+1);},250);return;}"
+    # hidden when drawn (menus built before they open): wait until it gets a size, however long that takes
+    "if(!h){if(window.ResizeObserver){if(p.__prw)return;p.__prw=1;var ro=new ResizeObserver(function(){"
+    "if(els[els.length-1].clientHeight){ro.disconnect();p.__prw=0;img(p);}});ro.observe(els[els.length-1]);}"
+    "else if((t||0)<240)setTimeout(function(){img(p,(t||0)+1);},500);return;}"
     "if(h>32)return;els.forEach(function(e){e.classList.add('pr-t');});"
     "p.style.fontSize=Math.max(8,Math.min(15,Math.round(h*0.8)))+'px';p.style.lineHeight=h+'px';}"
     # dates the templates format themselves: 2026年12月03日(木) 20:00 -> 12/3/2026 (Thu) 20:00
