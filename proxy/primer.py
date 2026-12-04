@@ -42,9 +42,10 @@ BATTLE_HOOK = (
     "function dict(){if(D)return D;try{var x=new XMLHttpRequest();x.open('GET','/__primer_battle_dict',false);x.send();"
     "D=JSON.parse(x.responseText||'{}');}catch(_){D={};}return D;}"
     # strings not in the battle's dict (rewards, result labels...) are asked of the proxy once each
-    "var Q={};function ask(t){if(t in Q)return Q[t];var e=null;try{var x=new XMLHttpRequest();"
+    # a miss is retried after 3 s (the battle's data may not have reached the proxy yet)
+    "var Q={},M={};function ask(t){if(t in Q)return Q[t];if(M[t]&&Date.now()-M[t]<3000)return null;var e=null;try{var x=new XMLHttpRequest();"
     "x.open('GET','/__primer_battle_dict?t='+encodeURIComponent(t),false);x.send();e=JSON.parse(x.responseText||'{}').t;}catch(_){}"
-    "Q[t]=typeof e==='string'?e:null;return Q[t];}"
+    "if(typeof e==='string'){Q[t]=e;return e;}M[t]=Date.now();return null;}"
     "function en(t){if(typeof t!=='string'||!J.test(t))return null;var d=dict(),e=d[t];if(e===undefined)e=d[t.trim()];"
     "if(typeof e==='string')return e;return ask(t);}"
     "function fixc(c){if(c&&c.exec==='setText'){var e=en(c.text);if(e!==null)c.text=e;}}"
@@ -398,6 +399,11 @@ class Primer:
         and "1500ギル" are split and rebuilt. Local only: answered by the proxy, never sent to the server."""
         if not isinstance(s, str) or not self.JP.search(s):
             return None
+        # the page may have fetched its dict before this battle's data arrived (a stale or empty copy):
+        # the current battle's dict answers first
+        d = getattr(self, "battle_dict", None) or {}
+        if s in d or s.strip() in d:
+            return d.get(s) or d.get(s.strip())
         cache = self.__dict__.setdefault("_battle_cache", {})
         if s in cache:
             return cache[s]
@@ -420,7 +426,8 @@ class Primer:
         lines = s.split("\n")
         out = [one(x) if self.JP.search(x) else x for x in lines]
         en = None if any(o is None for o in out) else self.named("\n".join(out))
-        cache[s] = en
+        if en is not None:  # misses aren't cached: the next battle's dict may have them
+            cache[s] = en
         return en
 
     SHELL_NAME = re.compile(r'("(?:name|title|series_formal_name)":")((?:[^"\\]|\\.)*)"')
