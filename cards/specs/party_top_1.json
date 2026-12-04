@@ -1,0 +1,161 @@
+{
+ "source": "party_top_1.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    2,
+    520,
+    64
+   ],
+   "text": "Build the strongest\nparty, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    86,
+    302,
+    146
+   ],
+   "text": "Party",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    302,
+    146
+   ]
+  },
+  {
+   "box": [
+    26,
+    150,
+    344,
+    186
+   ],
+   "text": "Pick what to change",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "blue",
+    "white"
+   ],
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    34,
+    186,
+    396,
+    246
+   ],
+   "text": "Tap any item and",
+   "style": "yellow",
+   "erase": "text",
+   "size": 32,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    328,
+    254,
+    458,
+    294
+   ],
+   "text": "Change relics",
+   "style": "greenbig",
+   "erase": "text",
+   "keys": [
+    "green",
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 20
+  },
+  {
+   "box": [
+    360,
+    314,
+    552,
+    358
+   ],
+   "text": "Change abilities",
+   "style": "red",
+   "fill": [
+    245,
+    110,
+    200
+   ],
+   "size": 20
+  },
+  {
+   "box": [
+    16,
+    390,
+    182,
+    434
+   ],
+   "text": "Change member",
+   "style": "yellow",
+   "erase": "text",
+   "fill": [
+    250,
+    150,
+    60
+   ],
+   "keys": [
+    "orange",
+    "yellow",
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 20
+  },
+  {
+   "box": [
+    204,
+    488,
+    376,
+    532
+   ],
+   "text": "Change materia",
+   "style": "red",
+   "fill": [
+    245,
+    110,
+    200
+   ],
+   "size": 20
+  },
+  {
+   "box": [
+    34,
+    578,
+    566,
+    690
+   ],
+   "text": "Go to the change screen for\nmembers or each relic!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 32,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

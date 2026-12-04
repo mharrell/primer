@@ -1,0 +1,259 @@
+{
+ "source": "party_top_2.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    2,
+    520,
+    64
+   ],
+   "text": "Build the strongest\nparty, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    86,
+    302,
+    146
+   ],
+   "text": "Party",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    302,
+    146
+   ]
+  },
+  {
+   "box": [
+    26,
+    150,
+    270,
+    186
+   ],
+   "text": "Pick an item to change",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "blue",
+    "white"
+   ],
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    40,
+    242,
+    354,
+    510
+   ],
+   "text": "",
+   "erase": true,
+   "pad": 2
+  },
+  {
+   "box": [
+    48,
+    242,
+    350,
+    276
+   ],
+   "text": "Change members",
+   "style": "red",
+   "fill": [
+    250,
+    150,
+    60
+   ],
+   "stroke_fill": [
+    40,
+    30,
+    30
+   ],
+   "erase": false,
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    48,
+    280,
+    350,
+    314
+   ],
+   "text": "Change relics",
+   "style": "red",
+   "fill": [
+    120,
+    230,
+    110
+   ],
+   "stroke_fill": [
+    40,
+    30,
+    30
+   ],
+   "erase": false,
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    48,
+    318,
+    350,
+    352
+   ],
+   "text": "Change abilities",
+   "style": "red",
+   "fill": [
+    245,
+    110,
+    200
+   ],
+   "stroke_fill": [
+    40,
+    30,
+    30
+   ],
+   "erase": false,
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    48,
+    356,
+    350,
+    390
+   ],
+   "text": "Change soul breaks",
+   "style": "red",
+   "fill": [
+    110,
+    180,
+    250
+   ],
+   "stroke_fill": [
+    40,
+    30,
+    30
+   ],
+   "erase": false,
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    48,
+    394,
+    350,
+    428
+   ],
+   "text": "Change materia",
+   "style": "red",
+   "fill": [
+    245,
+    110,
+    200
+   ],
+   "stroke_fill": [
+    40,
+    30,
+    30
+   ],
+   "erase": false,
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    48,
+    433,
+    350,
+    467
+   ],
+   "text": "Change magicite",
+   "style": "red",
+   "fill": [
+    190,
+    130,
+    245
+   ],
+   "stroke_fill": [
+    40,
+    30,
+    30
+   ],
+   "erase": false,
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    48,
+    473,
+    350,
+    507
+   ],
+   "text": "Change Historia Crystals",
+   "style": "red",
+   "fill": [
+    250,
+    150,
+    60
+   ],
+   "stroke_fill": [
+    40,
+    30,
+    30
+   ],
+   "erase": false,
+   "size": 22,
+   "align": "left"
+  },
+  {
+   "box": [
+    16,
+    510,
+    566,
+    624
+   ],
+   "text": "...or pick them from\n[Change Menu]!!",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "orange",
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 36,
+   "textbox": [
+    16,
+    510,
+    496,
+    622
+   ]
+  },
+  {
+   "box": [
+    420,
+    638,
+    536,
+    674
+   ],
+   "text": "Change Menu",
+   "style": "body",
+   "size": 16
+  }
+ ]
+}

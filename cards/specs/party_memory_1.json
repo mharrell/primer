@@ -1,0 +1,145 @@
+{
+ "source": "party_memory_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Save it, then\nload it, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    36,
+    134,
+    412,
+    190
+   ],
+   "text": "Save to a Party Set!!",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    42,
+    192,
+    480,
+    240
+   ],
+   "text": "Save parties, then switch in one go!",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "blue",
+    "white"
+   ],
+   "size": 24
+  },
+  {
+   "box": [
+    42,
+    348,
+    358,
+    420
+   ],
+   "text": "Save a party to\na \"Party Set\"...",
+   "style": "band",
+   "erase": "text",
+   "size": 24,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    254,
+    422,
+    598,
+    520
+   ],
+   "text": "Load it to switch\nparties in one go!!",
+   "style": "band",
+   "erase": "text",
+   "size": 32,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    36,
+    598,
+    358,
+    670
+   ],
+   "text": "Give each saved party\na \"Label\"...",
+   "style": "band",
+   "erase": "text",
+   "size": 24,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    180,
+    692,
+    460,
+    788
+   ],
+   "text": "Then you can sort\nby \"Label\"!!",
+   "style": "band",
+   "erase": "text",
+   "size": 32,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "source": "memory_labo_3.png",
+ "boxes": [
+  {
+   "box": [
+    344,
+    4,
+    506,
+    62
+   ],
+   "text": "Get Anima Lenses\nhere, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    86,
+    430,
+    146
+   ],
+   "text": "How to get Anima Lenses",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    430,
+    146
+   ]
+  },
+  {
+   "box": [
+    42,
+    148,
+    484,
+    196
+   ],
+   "text": "Mainly from 2 kinds of dungeons!",
+   "style": "caption",
+   "erase": false,
+   "clear": true,
+   "size": 26
+  },
+  {
+   "box": [
+    72,
+    212,
+    242,
+    280
+   ],
+   "text": "Event Dungeons\nRecord Dungeons",
+   "style": "body",
+   "size": 18,
+   "align": "left"
+  },
+  {
+   "box": [
+    318,
+    212,
+    502,
+    282
+   ],
+   "text": "Earned on\nfirst clear*",
+   "style": "body",
+   "size": 22
+  },
+  {
+   "box": [
+    42,
+    292,
+    270,
+    370
+   ],
+   "text": "Also from some\nRelic Draws,",
+   "style": "caption",
+   "erase": "text",
+   "size": 24,
+   "keys": [
+    "white",
+    "blue",
+    "dark",
+    "yellow"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    42,
+    536,
+    414,
+    618
+   ],
+   "text": "when you get a relic already\nin Relic Records,",
+   "style": "caption",
+   "erase": "text",
+   "size": 22,
+   "keys": [
+    "white",
+    "blue",
+    "dark",
+    "yellow"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    192,
+    616,
+    572,
+    670
+   ],
+   "text": "and from missions and more!",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "white",
+    "blue",
+    "red",
+    "dark",
+    "yellow"
+   ],
+   "dark": 50,
+   "size": 28
+  },
+  {
+   "box": [
+    6,
+    672,
+    594,
+    726
+   ],
+   "text": "*Some dungeons, Relic Draws and missions are excluded. See each How to\nPlay or the Help for eligible content and the kinds and numbers of lenses.",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 12
+  }
+ ]
+}

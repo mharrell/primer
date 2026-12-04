@@ -1,0 +1,104 @@
+{
+ "source": "party_edit_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Build the strongest\nparty, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    38,
+    122,
+    322,
+    184
+   ],
+   "text": "Change members!!",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    42,
+    322,
+    364,
+    384
+   ],
+   "text": "Tap to swap",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "orange",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 36
+  },
+  {
+   "box": [
+    394,
+    324,
+    494,
+    352
+   ],
+   "text": "Status",
+   "style": "body",
+   "size": 18
+  },
+  {
+   "box": [
+    328,
+    492,
+    596,
+    546
+   ],
+   "text": "Shows stats!!",
+   "style": "greenbig",
+   "erase": "text",
+   "keys": [
+    "green",
+    "white",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 32
+  }
+ ]
+}

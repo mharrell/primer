@@ -1,0 +1,109 @@
+{
+ "source": "record_board_3.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    2,
+    520,
+    64
+   ],
+   "text": "You can get them all\nat once, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    86,
+    398,
+    146
+   ],
+   "text": "Try Get All!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    398,
+    146
+   ]
+  },
+  {
+   "box": [
+    20,
+    148,
+    508,
+    226
+   ],
+   "text": "Squares whose conditions you meet can all\nbe earned at once with the \"Get All\" button!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 22
+  },
+  {
+   "box": [
+    376,
+    262,
+    568,
+    322
+   ],
+   "text": "Glowing squares\ncan be earned",
+   "style": "yellow",
+   "erase": "flat",
+   "size": 22,
+   "color": [
+    72,
+    72,
+    70
+   ]
+  },
+  {
+   "box": [
+    36,
+    386,
+    250,
+    498
+   ],
+   "text": "Tap to select several!\nSquares needed to\nunlock it get\nselected too",
+   "style": "yellow",
+   "erase": "flat",
+   "size": 18,
+   "color": [
+    72,
+    72,
+    70
+   ]
+  },
+  {
+   "box": [
+    306,
+    676,
+    550,
+    706
+   ],
+   "text": "Then get them here!",
+   "style": "yellow",
+   "erase": "flat",
+   "size": 22,
+   "color": [
+    72,
+    72,
+    70
+   ]
+  },
+  {
+   "box": [
+    222,
+    606,
+    366,
+    636
+   ],
+   "text": "Get All",
+   "style": "body",
+   "size": 18
+  }
+ ]
+}

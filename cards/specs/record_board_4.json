@@ -1,0 +1,127 @@
+{
+ "source": "record_board_4.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    2,
+    520,
+    64
+   ],
+   "text": "Some have unlock\nconditions, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    86,
+    448,
+    146
+   ],
+   "text": "Squares with unlock conditions",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    448,
+    146
+   ]
+  },
+  {
+   "box": [
+    22,
+    148,
+    358,
+    252
+   ],
+   "text": "Some squares need conditions,\nlike earning other squares!",
+   "style": "band",
+   "erase": "text",
+   "size": 24,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "textbox": [
+    22,
+    172,
+    358,
+    252
+   ]
+  },
+  {
+   "box": [
+    286,
+    326,
+    552,
+    353
+   ],
+   "text": "Check unlock conditions here!",
+   "style": "yellow",
+   "erase": "flat",
+   "size": 18,
+   "color": [
+    72,
+    72,
+    70
+   ]
+  },
+  {
+   "box": [
+    62,
+    387,
+    194,
+    440
+   ],
+   "text": "Tap the\nicon!",
+   "style": "yellow",
+   "erase": "flat",
+   "size": 20,
+   "color": [
+    72,
+    72,
+    70
+   ]
+  },
+  {
+   "box": [
+    288,
+    392,
+    550,
+    440
+   ],
+   "text": "Squares that are conditions\nglow with a yellow border",
+   "style": "yellow",
+   "erase": "flat",
+   "size": 17,
+   "color": [
+    72,
+    72,
+    70
+   ]
+  },
+  {
+   "box": [
+    66,
+    616,
+    566,
+    720
+   ],
+   "text": "Meet the conditions and\nthe square unlocks!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 34,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

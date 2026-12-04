@@ -1,0 +1,153 @@
+{
+ "source": "profile_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "Leave a comment,\nkupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    38,
+    126,
+    490,
+    190
+   ],
+   "text": "Ask Namingway!!",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    32,
+    214,
+    488,
+    254
+   ],
+   "text": "Namingway appears on the Profile screen!!",
+   "style": "caption",
+   "erase": "text",
+   "keys": [
+    "blue"
+   ],
+   "size": 22,
+   "textbox": [
+    32,
+    214,
+    452,
+    254
+   ]
+  },
+  {
+   "box": [
+    36,
+    282,
+    370,
+    352
+   ],
+   "text": "Namingway can",
+   "style": "band",
+   "erase": "text",
+   "size": 38,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    36,
+    366,
+    396,
+    490
+   ],
+   "text": "change your hero's\nname, and",
+   "style": "band",
+   "erase": "text",
+   "size": 34,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    56,
+    648,
+    588,
+    696
+   ],
+   "text": "Nice to meet you!!",
+   "style": "body",
+   "erase": "text",
+   "keys": [
+    "dark"
+   ],
+   "dark": 110,
+   "fill": [
+    50,
+    50,
+    50
+   ],
+   "size": 20
+  },
+  {
+   "box": [
+    54,
+    702,
+    584,
+    764
+   ],
+   "text": "...your comment, too!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 36,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  }
+ ]
+}

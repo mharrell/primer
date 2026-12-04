@@ -1,0 +1,78 @@
+{
+ "source": "record_board_2.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    2,
+    520,
+    64
+   ],
+   "text": "Pick squares to\nearn them, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    86,
+    422,
+    146
+   ],
+   "text": "How to play the Record Board",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    422,
+    146
+   ]
+  },
+  {
+   "box": [
+    300,
+    174,
+    562,
+    252
+   ],
+   "text": "Tap a square on\nthe Record Board!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 26
+  },
+  {
+   "box": [
+    316,
+    256,
+    578,
+    306
+   ],
+   "text": "Check the materials!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 28,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    22,
+    616,
+    590,
+    720
+   ],
+   "text": "Earn skills and more to unlock\nmore and more of the board!",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 32
+  }
+ ]
+}

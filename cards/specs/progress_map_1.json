@@ -1,0 +1,86 @@
+{
+ "source": "progress_map_1.png",
+ "boxes": [
+  {
+   "box": [
+    72,
+    30,
+    238,
+    62
+   ],
+   "text": "Dr. Mog's",
+   "style": "header"
+  },
+  {
+   "box": [
+    36,
+    62,
+    342,
+    112
+   ],
+   "text": "Strategy Tips",
+   "style": "title"
+  },
+  {
+   "box": [
+    364,
+    30,
+    510,
+    106
+   ],
+   "erase": "text",
+   "keys": [
+    "ink"
+   ],
+   "textbox": [
+    386,
+    46,
+    494,
+    96
+   ],
+   "size": 16,
+   "text": "See dungeons on\na MAP, kupo!",
+   "style": "bubble"
+  },
+  {
+   "box": [
+    32,
+    126,
+    354,
+    190
+   ],
+   "text": "Gate Hall / MAP view!!",
+   "style": "band",
+   "erase": "text"
+  },
+  {
+   "box": [
+    86,
+    292,
+    360,
+    352
+   ],
+   "text": "Switch button",
+   "style": "yellow",
+   "erase": "text",
+   "dark": 50,
+   "size": 36
+  },
+  {
+   "box": [
+    24,
+    666,
+    530,
+    778
+   ],
+   "text": "Switch to the MAP view to see\nthe order paintings unlock!!",
+   "style": "red",
+   "fill": [
+    240,
+    110,
+    220
+   ],
+   "size": 32
+  }
+ ]
+}

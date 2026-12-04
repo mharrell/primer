@@ -1,0 +1,97 @@
+{
+ "source": "record_board_1.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    2,
+    520,
+    64
+   ],
+   "text": "Make heroes even\nstronger, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    86,
+    346,
+    146
+   ],
+   "text": "What's the Record Board?",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    346,
+    146
+   ]
+  },
+  {
+   "box": [
+    20,
+    154,
+    440,
+    198
+   ],
+   "text": "Meet the conditions in Record Dive...",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 22
+  },
+  {
+   "box": [
+    284,
+    198,
+    584,
+    302
+   ],
+   "text": "...and the Record\nBoard unlocks!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 32,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    40,
+    566,
+    280,
+    652
+   ],
+   "text": "With Fragments and\nother materials",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 24,
+   "textbox": [
+    60,
+    566,
+    278,
+    652
+   ]
+  },
+  {
+   "box": [
+    22,
+    660,
+    584,
+    710
+   ],
+   "text": "earn hero abilities and skills!",
+   "style": "yellow",
+   "erase": false,
+   "clear": true,
+   "size": 28
+  }
+ ]
+}

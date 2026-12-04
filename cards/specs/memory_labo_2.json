@@ -1,0 +1,89 @@
+{
+ "source": "memory_labo_2.png",
+ "boxes": [
+  {
+   "box": [
+    344,
+    4,
+    506,
+    62
+   ],
+   "text": "Trade Anima Lenses\nfor relics, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    86,
+    422,
+    146
+   ],
+   "text": "Collect Anima Lenses!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    96,
+    422,
+    146
+   ]
+  },
+  {
+   "box": [
+    42,
+    160,
+    438,
+    234
+   ],
+   "text": "Clear Event Dungeons\nand more...",
+   "style": "band",
+   "erase": false,
+   "clear": true,
+   "size": 26
+  },
+  {
+   "box": [
+    90,
+    360,
+    584,
+    452
+   ],
+   "text": "Get \"Anima Lenses\" as\nfirst-clear rewards!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 30,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50
+  },
+  {
+   "box": [
+    36,
+    594,
+    590,
+    700
+   ],
+   "text": "See how many you have\nat the \"Memory Lab\"!",
+   "style": "yellow",
+   "erase": "text",
+   "size": 30,
+   "keys": [
+    "white",
+    "yellow",
+    "dark"
+   ],
+   "dark": 50,
+   "textbox": [
+    40,
+    598,
+    578,
+    696
+   ]
+  }
+ ]
+}
