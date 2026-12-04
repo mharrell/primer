@@ -34,6 +34,30 @@
 "Use {1} to continue?\nAll of the following bonus effects are granted."
 ],
 [
+"^(.+?)たちは何もせずに立ち去った…\\n\\nラビリンスポイントを\\ (\\d+)pt\\ 獲得した$",
+"{1} and the others left without doing anything...\\n\\nEarned {2}pt Labyrinth points"
+],
+[
+"^しかし何も見つからなかった……\\n\\nラビリンスポイントを\\ (\\d+)pt\\ 獲得した$",
+"But nothing was found...\\n\\nEarned {1}pt Labyrinth points"
+],
+[
+"^勇ましい英雄の彫像を見つけた！\\n\\n英雄たちに「(.+?)」の効果が付与された$",
+"Found a statue of a valiant hero!\\n\\nThe heroes gained \"{1}\""
+],
+[
+"^回廊の奥で宝箱を見つけた\\n\\n(.+?)×(\\d+)を獲得した！$",
+"Found a chest deep in the corridor\\n\\nObtained {1}×{2}!"
+],
+[
+"^回廊の床に何かが落ちている…\\n\\n(.+?)×1を獲得した！$",
+"Something is lying on the corridor floor...\\n\\nObtained {1}×1!"
+],
+[
+"^突然(.+?)の目の前に転送の絵画が現れ、引きずりこまれた…$",
+"A Portal Painting suddenly appeared before {1} and pulled them in..."
+],
+[
 "^(.+?)のレコードボードのスキルが追加で解放されました！$",
 "More of {1}'s Record Board skills were unlocked!"
 ],
@@ -44,6 +68,10 @@
 [
 "^(.+?)の(.+?)(.+?)が更新された！$",
 "{1}'s {2}{3} was updated!"
+],
+[
+"^(.+?)たちは、探索の絵画の中を進んでみた…$",
+"{1} and the others went into the Exploration Painting..."
 ],
 [
 "^(.+?)（ドレスレコード）を獲得した！！$",
