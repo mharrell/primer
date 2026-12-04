@@ -28,15 +28,13 @@ sees it. Nothing the app sends back to the server is changed.
 
 ## 1. Install Primer
 
-The repository is private. If you were invited, accept the GitHub invitation first, then:
-
 ```powershell
 git clone https://github.com/mharrell/primer.git
 cd primer
 ```
 
-The first clone opens a browser window to sign in to GitHub; Git remembers it after that. (If
-you were sent a zip instead, unzip it and open the folder; you won't get update notices.)
+No GitHub account is needed. (If you downloaded a zip instead, unzip it and open the folder; you
+won't get update notices.)
 
 In **PowerShell**, in the Primer folder:
 

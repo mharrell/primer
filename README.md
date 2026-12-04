@@ -14,8 +14,9 @@ little more English.
 
 ## Status
 
-Version 0.1.3, a private preview for invited testers ([CHANGELOG.md](CHANGELOG.md)). About three quarters of the game text the server sends comes out in
-English, using the Global app's names wherever they exist. Remaining gaps are listed in
+An early preview ([CHANGELOG.md](CHANGELOG.md); the version is in [VERSION](VERSION)). Nearly all
+of the game text the server sends comes out in English, using the Global app's names wherever they
+exist, and battle text is shown in English without changing battle data. Remaining gaps are listed in
 [docs/SETUP.md](docs/SETUP.md#whats-translated).
 
 ## What's in here
