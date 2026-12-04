@@ -25,6 +25,8 @@ import html as html_mod
 import json
 import os
 import re
+import subprocess
+import threading
 
 from mitmproxy import ctx, http
 
@@ -141,6 +143,7 @@ class Primer:
     def load(self, loader):
         # defaults: this repository's volumes/ and the cards built locally by cards/build_cards.py
         loader.add_option("primer_volumes", str, os.path.join(REPO, "volumes"), "directory of translation volumes")
+        loader.add_option("primer_update_check", bool, True, "on start, check the Primer git repository for newer translations (notify only)")
         loader.add_option("primer_debug", str, "", "comma-separated English labels whose page layout is reported to primer_debug.jsonl")
         loader.add_option("primer_images", str, os.path.join(REPO, "local", "images"),
                           "directory of English replacement images (func_tutorial/<key>/pic_<n>.png)")
@@ -175,6 +178,30 @@ class Primer:
                 flow.response = http.Response.make(200, open(p, "rb").read(), {"Content-Type": "image/png", "Cache-Control": "max-age=3600"})
             else:
                 flow.response = http.Response.make(404)
+
+    def running(self):
+        if ctx.options.primer_update_check and os.path.isdir(os.path.join(REPO, ".git")):
+            threading.Thread(target=self.check_updates, daemon=True).start()
+
+    def check_updates(self):
+        """Tell the user when the Primer repository has newer volumes or code. Never pulls by itself:
+        an update can change the proxy code, so the user decides when to take it."""
+        def git(*args):
+            return subprocess.run(["git", "-C", REPO, *args], capture_output=True, text=True, timeout=60)
+        try:
+            if git("fetch", "--quiet").returncode:
+                return  # offline, or no access: say nothing
+            r = git("rev-list", "--count", "HEAD..@{u}")
+            n = int(r.stdout.strip() or 0) if r.returncode == 0 else 0
+            if n:
+                files = git("diff", "--stat", "--compact-summary", "HEAD..@{u}", "--", "volumes", "cards").stdout.strip().splitlines()
+                what = files[-1].strip() if files else ""
+                ctx.log.warn(f"[primer] {n} update{'s' if n != 1 else ''} available{' (' + what + ')' if what else ''}: "
+                             f"run 'git pull' in {REPO}, then restart mitmdump (and rerun cards/build_cards.py if cards changed)")
+            else:
+                ctx.log.info("[primer] translations are up to date")
+        except Exception:  # no git, offline, or mitmproxy shutting down mid-check: it's only a courtesy
+            pass
 
     def configure(self, updated):
         if "primer_volumes" in updated:

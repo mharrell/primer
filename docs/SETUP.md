@@ -86,6 +86,21 @@ The certificate install doesn't survive an emulator restart. Before launching th
 powershell -ExecutionPolicy Bypass -File tools\setup_emulator.ps1 -Port 16384
 ```
 
+## Updating
+
+New translations arrive as commits to the Primer repository. If you installed Primer with
+`git clone`, the proxy checks for them each time `mitmdump` starts and prints a line such as
+`[primer] 3 updates available ... run 'git pull'`. It never updates by itself. To update:
+
+```powershell
+git pull
+```
+
+then restart `mitmdump`, and rerun `.venv\Scripts\python cards\build_cards.py` if the message
+mentions cards. (If you unzipped Primer instead of cloning, there's no automatic check: grab
+a fresh copy.) To turn the check off, add `--set primer_update_check=false` to the `mitmdump`
+command.
+
 ## Going back to normal
 
 The emulator only has internet while `mitmdump` is running. To use it without Primer:

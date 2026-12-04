@@ -104,6 +104,7 @@ def erase(img, alpha, boxes):
                 "green": (reg[..., 1] > 170) & (reg[..., 2] < 150) & (reg[..., 0] < 170),
                 "orange": (reg[..., 2] > 200) & (reg[..., 1] > 90) & (reg[..., 1] < 200) & (reg[..., 0] < 110),
                 "ink": (reg[..., 0] > reg[..., 2] + 30) & (mx < 210),  # dark-blue lettering in speech bubbles
+                "pink": (reg[..., 2] > 200) & (reg[..., 0] > 140) & (reg[..., 1] < 160),
             }
             m = (np.any([pick[k] for k in b.get("keys", ["white", "yellow", "dark"])], axis=0) * 255).astype(np.uint8)
             mask[y0:y1, x0:x1] = np.maximum(mask[y0:y1, x0:x1], cv2.dilate(m, np.ones((5, 5), np.uint8)))
