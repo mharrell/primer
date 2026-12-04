@@ -31,7 +31,7 @@ Requests are never modified, so the server receives exactly what an unmodified c
 
 ## Volumes and what they contain
 
-Volumes are currently keyed by the Japanese text they replace, which means they contain game text. The repository is public since 2026-12-04 with them as they are; re-keying them by stable ids (interface string ids such as `sortmodal_main_atk`, entity ids for names) so a volume holds only our English (RULES 4) is an open item.
+Volumes are currently keyed by the Japanese text they replace, which means they contain game text. The repository is public since 2026-12-04 with them as they are; the plan to re-key them so a volume holds only our English (RULES 4) is in [REKEY.md](REKEY.md).
 
 ## Open questions
 
