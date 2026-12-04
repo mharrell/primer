@@ -1,0 +1,64 @@
+{
+ "path": "event_intro/extreme/100810.png",
+ "source": "abyss_10.png",
+ "boxes": [
+  {
+   "box": [
+    96,
+    4,
+    498,
+    64
+   ],
+   "erase": "text",
+   "text": "Dervish Memory",
+   "style": "header",
+   "size": 30,
+   "align": "left",
+   "textbox": [
+    98,
+    6,
+    494,
+    58
+   ],
+   "keys": [
+    "white",
+    "blue",
+    "dark"
+   ],
+   "dark": 110
+  },
+  {
+   "box": [
+    96,
+    68,
+    498,
+    165
+   ],
+   "erase": "text",
+   "text": "A rare material, the key to creating\nthe 6-star Celerity ability \"Dervish\".",
+   "style": "band",
+   "size": 20,
+   "align": "left",
+   "textbox": [
+    98,
+    72,
+    494,
+    146
+   ],
+   "keys": [
+    "white",
+    "dark"
+   ],
+   "dark": 110
+  },
+  {
+   "box": [
+    100,
+    140,
+    420,
+    163
+   ],
+   "erase": true
+  }
+ ]
+}

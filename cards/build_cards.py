@@ -46,7 +46,20 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 SPECS = os.path.join(HERE, "specs")
 LOCAL = os.path.join(REPO, "local")
-URL = "https://dff.sp.mbga.jp/dff/static/lang/image/func_tutorial/{key}/pic_{n}.png"
+BASE = "https://dff.sp.mbga.jp/dff/static/lang/image/"
+
+
+def image_path(name):
+    """Where a spec's image lives under /dff/static/lang/image/: the spec's own "path" (any game image,
+    e.g. event_intro/extreme/item_05.png), or a tutorial card func_tutorial/<key>/pic_<n>.png by name."""
+    try:
+        p = json.load(open(os.path.join(SPECS, name + ".json"), encoding="utf-8")).get("path")
+    except OSError:
+        p = None
+    if p:
+        return p
+    key, n = name.rsplit("_", 1)
+    return f"func_tutorial/{key}/pic_{n}.png"
 
 
 def find_font(*paths):
@@ -161,10 +174,8 @@ def render(name, src_dir, out_dir):
 
 def install(name, out_dir, serve_dir):
     """Copy a render to where the proxy serves it, as a small palette PNG like the originals."""
-    key, n = name.rsplit("_", 1)
-    d = os.path.join(serve_dir, "func_tutorial", key)
-    os.makedirs(d, exist_ok=True)
-    out = os.path.join(d, f"pic_{n}.png")
+    out = os.path.join(serve_dir, *image_path(name).split("/"))
+    os.makedirs(os.path.dirname(out), exist_ok=True)
     Image.open(os.path.join(out_dir, name + ".png")).convert("RGBA").quantize(256, method=Image.Quantize.FASTOCTREE).save(out, optimize=True)
     return out
 
@@ -174,8 +185,7 @@ def fetch(name, src_dir):
     dest = os.path.join(src_dir, name + ".png")
     if os.path.exists(dest):
         return False
-    key, n = name.rsplit("_", 1)
-    req = urllib.request.Request(URL.format(key=key, n=n), headers={"User-Agent": "Mozilla/5.0 (Linux; Android 12)"})
+    req = urllib.request.Request(BASE + image_path(name), headers={"User-Agent": "Mozilla/5.0 (Linux; Android 12)"})
     data = urllib.request.urlopen(req, timeout=20).read()
     if not data.startswith(b"\x89PNG"):
         raise ValueError(f"{name}: not a PNG")

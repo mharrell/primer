@@ -85,14 +85,15 @@ TEXT_SWAP = (
     "var mo=new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];"
     "if(m.type==='characterData'){tr(m.target);continue;}if(m.type==='attributes'){im(m.target);continue;}"
     "for(var j=0;j<m.addedNodes.length;j++){var a=m.addedNodes[j];if(a.nodeType===3)tr(a);else if(a.nodeType===1){walk(a);ims(a);}}}});"
-    # tutorial illustrations: point them at the proxy's English copy when one exists
-    "var IS={};(__IMGS__).forEach(function(p){IS[p]=1;});var IR=/func_tutorial(?:\\/|%2F)([a-z0-9_]+)(?:\\/|%2F)pic_(\\d+)\\.png/i,seen={};"
-    "function eng(u){var m=IR.exec(u||'');if(!m)return null;var p='func_tutorial/'+m[1].toLowerCase()+'/pic_'+m[2]+'.png';"
+    # game images with English copies (tutorial cards, event pictures): any /dff/static/lang/image/<path>.png,
+    # plain or %2F-encoded, is pointed at the proxy's English copy when one exists
+    "var IS={};(__IMGS__).forEach(function(p){IS[p]=1;});var IR=/lang(?:\\/|%2F)image(?:\\/|%2F)((?:[A-Za-z0-9_.-]+(?:\\/|%2F))*[A-Za-z0-9_.-]+\\.png)/i,seen={};"
+    "function eng(u){var m=IR.exec(u||'');if(!m)return null;var p=m[1].replace(/%2F/gi,'/');"
     "if(D.length&&!seen[u]){seen[u]=1;try{var x=new XMLHttpRequest();x.open('POST','/__primer_debug');x.send(JSON.stringify({image:u,english:!!IS[p]}));}catch(_){}}"
     "return IS[p]?'/__primer_img/'+p:null;}"
     "function im(e){if(!e||e.nodeType!==1||!e.getAttribute)return;var s=e.getAttribute('src'),r;if(s&&s.indexOf('/__primer_img/')<0&&(r=eng(s)))e.setAttribute('src',r);"
     "var st=e.getAttribute('style');if(st&&IR.test(st)&&st.indexOf('/__primer_img/')<0){var u=/url\\(['\\\"]?([^'\\\")]+)/.exec(st);if(u&&(r=eng(u[1])))e.style.backgroundImage='url('+r+')';}}"
-    "function ims(r){im(r);if(r.querySelectorAll){var l=r.querySelectorAll('img,[style*=\"func_tutorial\"]');for(var i=0;i<l.length;i++)im(l[i]);}}"
+    "function ims(r){im(r);if(r.querySelectorAll){var l=r.querySelectorAll('img,[style*=\"image\"]');for(var i=0;i<l.length;i++)im(l[i]);}}"
     "function go(){walk(document.documentElement);ims(document.documentElement);mo.observe(document.documentElement,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['src','style']});}"
     "if(document.documentElement)go();else document.addEventListener('DOMContentLoaded',go);})();</script>"
 )
