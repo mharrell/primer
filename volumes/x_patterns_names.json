@@ -247,7 +247,7 @@
 ],
 [
 "^(.+?)戦で戦闘不能にならない$",
-"Defeat {1} without anyone being KO'd"
+"Defeat {1} with no KOs"
 ],
 [
 "^(.+?)に弱点の(.+?属性)攻撃$",
