@@ -1,0 +1,100 @@
+{
+ "source": "magia_crystal_first_enter_3.png",
+ "boxes": [
+  {
+   "box": [
+    336,
+    2,
+    520,
+    64
+   ],
+   "text": "Put points into what\nyou want to boost, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    24,
+    86,
+    386,
+    146
+   ],
+   "text": "Try enhancing!",
+   "style": "band",
+   "erase": "text",
+   "keys": [
+    "white",
+    "yellow",
+    "dark",
+    "blue"
+   ],
+   "textbox": [
+    24,
+    96,
+    386,
+    146
+   ]
+  },
+  {
+   "box": [
+    134,
+    158,
+    466,
+    198
+   ],
+   "text": "Magia Points left to spend",
+   "style": "body",
+   "erase": "flat",
+   "size": 20
+  },
+  {
+   "box": [
+    72,
+    272,
+    234,
+    334
+   ],
+   "text": "Scroll sideways\nto choose!",
+   "style": "body",
+   "erase": "flat",
+   "size": 20
+  },
+  {
+   "box": [
+    372,
+    272,
+    566,
+    334
+   ],
+   "text": "You can reset\nafter enhancing!",
+   "style": "body",
+   "erase": "flat",
+   "size": 20
+  },
+  {
+   "box": [
+    428,
+    544,
+    554,
+    604
+   ],
+   "text": "Tap here\nfor the list!",
+   "style": "body",
+   "erase": "flat",
+   "size": 18
+  },
+  {
+   "box": [
+    28,
+    608,
+    266,
+    680
+   ],
+   "text": "Put points into what you\nwant to boost, then confirm!",
+   "style": "body",
+   "erase": "flat",
+   "size": 17
+  }
+ ]
+}

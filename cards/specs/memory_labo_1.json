@@ -1,0 +1,72 @@
+{
+ "source": "memory_labo_1.png",
+ "boxes": [
+  {
+   "box": [
+    340,
+    2,
+    516,
+    64
+   ],
+   "text": "Get relics and grow\nstronger, kupo!",
+   "style": "float",
+   "erase": false,
+   "clear": true
+  },
+  {
+   "box": [
+    20,
+    84,
+    496,
+    142
+   ],
+   "text": "Get relics at the Memory Lab!",
+   "style": "band",
+   "erase": "text",
+   "textbox": [
+    20,
+    94,
+    496,
+    142
+   ]
+  },
+  {
+   "box": [
+    36,
+    150,
+    482,
+    224
+   ],
+   "text": "From Exchange on the Home screen,\ntap \"Memory Lab\"!",
+   "style": "yellow",
+   "erase": "text",
+   "keys": [
+    "yellow",
+    "white",
+    "red",
+    "dark"
+   ],
+   "dark": 50,
+   "size": 24
+  },
+  {
+   "box": [
+    4,
+    598,
+    592,
+    714
+   ],
+   "text": "Trade Anima Lenses from events and more\nfor relics with soul breaks or Legend\nMateria, or for items!",
+   "style": "band",
+   "erase": "text",
+   "keys": [
+    "white",
+    "yellow",
+    "dark",
+    "red"
+   ],
+   "dark": 50,
+   "size": 22
+  }
+ ]
+}
