@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.0 (2026-12-04)
+
+- **One-click setup.** `Install.bat` (once: Python environment, certificate, tutorial cards),
+  `Start Primer.bat` (every time: finds the MuMu instance, sets it up, runs the proxy),
+  `Update.bat` and `Turn off proxy.bat`. The emulator's adb port is found automatically.
+- Setup guide rewritten around them; README quick start.
+- Magicite dungeons (pages, boss tips, rewards), Dr. Mog's magicite story, Power-up Dungeon
+  intros (Cloud's Battle Lessons!, Kite's Exchange, orb/fragment dungeons, Krakka Farm).
+- Picture labels in menus that open later (the party Enhance menu) get their English.
+
 ## 0.1.6 (2026-12-04)
 
 - **The repository is public**, under the MIT License (Primer's own code and translations only).

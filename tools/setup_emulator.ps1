@@ -1,8 +1,8 @@
 <#
 Point a MuMu Player (Android) instance at Primer.
 
-  .\tools\setup_emulator.ps1                    # first MuMu instance (adb port 16384)
-  .\tools\setup_emulator.ps1 -Port 16416        # second instance
+  .\tools\setup_emulator.ps1                    # finds the running MuMu instance with the game
+  .\tools\setup_emulator.ps1 -Port 16416        # or name the instance's adb port
   .\tools\setup_emulator.ps1 -Off               # stop using the proxy (normal internet again)
 
 What it does:
@@ -16,7 +16,7 @@ The certificate install does NOT survive an emulator restart: run this again aft
 MuMu restart, then launch the game. Run mitmproxy at least once first, so the CA exists.
 #>
 param(
-  [int]$Port = 16384,
+  [int]$Port = 0,
   [string]$Adb = "",
   [string]$Cert = "$env:USERPROFILE\.mitmproxy\mitmproxy-ca-cert.pem",
   [string]$Proxy = "10.0.2.2:8080",
@@ -29,6 +29,30 @@ if (-not $Adb) {
   $Adb = ($candidates | Where-Object { Test-Path $_ } | Select-Object -First 1)
   if (-not $Adb) { $Adb = (Get-Command adb -ErrorAction SilentlyContinue).Source }
   if (-not $Adb) { throw "adb not found: pass -Adb <path to adb.exe>" }
+}
+if (-not $Port) {
+  # find the instance: MuMu's usual adb ports (16384, 16416, ... and the older 555x/7555); prefer one
+  # with the game installed
+  $found = @()
+  foreach ($p in @(16384, 16416, 16448, 16480, 5555, 5557, 5559, 7555)) {
+    $r = (& $Adb connect "127.0.0.1:$p" 2>&1 | Out-String)
+    if ($r -match "connected") {
+      $pk = (& $Adb -s "127.0.0.1:$p" shell pm list packages $Package 2>&1 | Out-String)
+      $aid = (& $Adb -s "127.0.0.1:$p" shell settings get secure android_id 2>&1 | Out-String).Trim()
+      $found += [pscustomobject]@{ Port = $p; Game = ($pk -match [regex]::Escape($Package)); Id = $aid }
+    }
+  }
+  # one instance can answer on several ports; several instances with the game: ask which one
+  $withGame = @($found | Where-Object Game | Group-Object Id)
+  if ($withGame.Count -gt 1) {
+    $ports = ($withGame | ForEach-Object { $_.Group[0].Port }) -join ", "
+    throw "several MuMu instances have the game (adb ports $ports): run again with -Port <one of them>"
+  }
+  $pick = ($found | Where-Object Game | Select-Object -First 1)
+  if (-not $pick) { $pick = ($found | Select-Object -First 1) }
+  if (-not $pick) { throw "no running MuMu instance found - start the emulator first (or pass -Port <adb port>)" }
+  $Port = $pick.Port
+  Write-Host "emulator found on adb port $Port$(if (-not $pick.Game) { ' (the game is not installed there yet)' })"
 }
 $dev = "127.0.0.1:$Port"
 & $Adb connect $dev | Out-Null

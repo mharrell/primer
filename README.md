@@ -14,7 +14,16 @@ Dr. Mog's illustrated tutorial cards) with English. Nothing the app sends back i
 Translations ship as **volumes**, after FF X's Al Bhed Primers: each volume teaches the game a
 little more English.
 
-**Setup: [docs/SETUP.md](docs/SETUP.md).** Use a throwaway account: see the warning there.
+## Quick start
+
+You need Windows, [MuMu Player](https://www.mumuplayer.com/) with root turned on and the Japanese
+FFRK app installed, and [Python 3.11+](https://www.python.org/downloads/) ("Add python.exe to PATH").
+
+1. `git clone https://github.com/mharrell/primer.git` (or **Code > Download ZIP** and unzip)
+2. Double-click **`Install.bat`** (once)
+3. Start MuMu, then double-click **`Start Primer.bat`** and launch the game (every time)
+
+Full guide and troubleshooting: **[docs/SETUP.md](docs/SETUP.md)**.
 
 ## Status
 
@@ -36,7 +45,7 @@ project, not affiliated with SQUARE ENIX or DeNA.
 | `proxy/primer.py` | the mitmproxy add-on |
 | `volumes/` | the translations (JSON), loaded by the add-on |
 | `cards/` | specs and builder for the English tutorial cards (game art is downloaded and redrawn locally, never stored here) |
-| `tools/` | emulator setup (certificate + proxy) |
+| `*.bat`, `tools/` | install, start, update and emulator setup scripts |
 | `docs/` | setup guide, plan, feasibility notes |
 
 ## Ground rules
