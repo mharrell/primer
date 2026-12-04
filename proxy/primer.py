@@ -57,7 +57,9 @@ BATTLE_HOOK = (
     "a.processAnimation=function(s){try{fix(s);}catch(_){}return p.apply(this,arguments);};a.__pr=1;}ok=true;}"
     "var f=k.nativefn;if(f&&typeof f.call==='function'&&!f.__pr){try{var o=f.call;f.call=function(n,x){if(n==='processAnimation'){try{arguments[1]=fix(x);}catch(_){}}"
     "return o.apply(this,arguments);};f.__pr=1;}catch(_){}}return ok;}"
-    "if(!hook()){var n=0,iv=setInterval(function(){if(hook()||++n>800)clearInterval(iv);},25);}"
+    # the game can set up (or replace) kickmotor.animation after this runs, dropping the wrapper: hook
+    # early, then keep checking for the whole battle and re-wrap whenever it's gone
+    "hook();var n=0,iv=setInterval(function(){hook();if(++n>80){clearInterval(iv);setInterval(hook,500);}},25);"
     # panels the battle page draws as HTML (soul break / ability details, menus): same dict and lookups,
     # applied to visible text nodes only
     "function tn(x){var s=x.nodeValue;if(!s||!J.test(s))return;var k=s.trim(),e=en(k);if(e!==null&&e!==k)x.nodeValue=s.replace(k,e);}"
