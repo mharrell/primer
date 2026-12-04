@@ -303,6 +303,8 @@ class Primer:
     # Each value is replaced by the "ui" volume (Japanese text -> English), else by a phrase.
     TEXT_MASTER = re.compile(r'(<script[^>]*id="text-master"[^>]*>)(.*?)(</script>)', re.S)
 
+    SHELL_NAME = re.compile(r'("(?:name|title|series_formal_name)":")((?:[^"\\]|\\.)*)"')
+
     def shell(self, flow, path):
         html = flow.response.get_text() or ""
         m = self.TEXT_MASTER.search(html)
@@ -326,6 +328,20 @@ class Primer:
                     body = json.dumps(table, ensure_ascii=True, separators=(",", ":")).replace("</", "<\\/")
                     html = html[: m.start(2)] + body + html[m.end(2):]
                     ctx.log.info(f"[primer] {path}: {n} interface strings")
+        # The shell also embeds game data as \u-escaped JSON (worlds, events): event dungeon lists use
+        # those world names, so translate the display names in it the same way as in API responses
+        def _name(mm):
+            try:
+                s = json.loads('"' + mm.group(2) + '"')
+            except ValueError:
+                return mm.group(0)
+            if not self.JP.search(s) or s.strip() == self.player_name():  # never the account's own name
+                return mm.group(0)
+            en = self.piece(s.strip())
+            if not en or self.JP.search(en):
+                return mm.group(0)
+            return mm.group(1) + json.dumps(self.named(en), ensure_ascii=True)[1:-1].replace("/", "\\/") + '"'
+        html, k = self.SHELL_NAME.subn(_name, html)
         # Template text (dialogs, tabs, buttons) is drawn by the game's templates bundle, which the
         # app's native downloader fetches outside the proxy (docs/FEASIBILITY.md). Instead, a small
         # script in the shell page swaps known Japanese text nodes for English as they appear.
