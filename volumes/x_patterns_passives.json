@@ -106,6 +106,14 @@
 "Attack becomes a group {1} magic attack (power: {2})"
 ],
 [
+"^ヒストリアクリスタル【(.+?)】$",
+"Historia Crystal ({1})"
+],
+[
+"^(.+?) を獲得した！！$",
+"Obtained {1}!!"
+],
+[
 "^【絢白】オーディン\\((.+?)属性解放状態\\)$",
 "[Brilliant] Odin ({1} unleashed)"
 ],
