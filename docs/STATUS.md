@@ -6,15 +6,15 @@ Generated 2026-12-04 from the traffic captured while playing. "Not seen yet" mea
 |---|---|---:|---:|
 | Battles (names, objectives, rewards, messages) | yes | 1,338 | 100% |
 | Labyrinth | yes | 1,347 | 100% |
-| Magicite dungeons | yes | 1,955 | 88% |
-| Record Dungeons | yes | 9 | 0% |
+| Magicite dungeons | yes | 1,955 | 100% |
+| Record Dungeons | yes | 9 | 100% |
 | Cardia: Dreambreaker / Nightmare / Dreamless / Dragon King | **not seen yet** | 0 | - |
 | Abyss | yes | 0 | - |
 | Power-up dungeons, Kite's Exchange, Krakka Farm | yes | 3,401 | 99% |
 | Events (selector, challenge, special, rotation) | yes | 236 | 99% |
-| Event intro pages | yes | 454 | 88% |
+| Event intro pages | yes | 454 | 100% |
 | Realm dungeons (story map) | yes | 3,236 | 100% |
-| Story scenes | yes | 251 | 98% |
+| Story scenes | yes | 251 | 100% |
 | Dr. Mog's feature tutorials | yes | 146 | 100% |
 | Relic Draw | yes | 3,741 | 99% |
 | Missions | yes | 13,745 | 99% |
