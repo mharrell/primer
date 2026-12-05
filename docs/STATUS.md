@@ -4,11 +4,11 @@ Generated 2026-12-05 from the traffic captured while playing. "Not seen yet" mea
 
 | Area | Seen | Japanese strings | In English |
 |---|---|---:|---:|
-| Battles (names, objectives, rewards, messages) | yes | 1,569 | 100% |
+| Battles (names, objectives, rewards, messages) | yes | 1,338 | 100% |
 | Labyrinth | yes | 1,347 | 100% |
 | Magicite dungeons | yes | 1,955 | 100% |
 | Record Dungeons | yes | 9 | 100% |
-| Cardia: Dreambreaker / Nightmare / Dreamless / Dragon King | **not seen yet** | 0 | - |
+| Cardia: Dreambreaker / Nightmare / Dreamless / Dragon King | yes | 292 | 100% |
 | Abyss | yes | 0 | - |
 | Power-up dungeons, Kite's Exchange, Krakka Farm | yes | 3,401 | 99% |
 | Events (selector, challenge, special, rotation) | yes | 236 | 99% |
