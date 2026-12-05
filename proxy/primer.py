@@ -150,6 +150,8 @@ TEXT_SWAP = (
     "var IS={};(__IMGS__).forEach(function(p){IS[p]=1;});var IR=/lang(?:\\/|%2F)image(?:\\/|%2F)((?:[A-Za-z0-9_.-]+(?:\\/|%2F))*[A-Za-z0-9_.-]+\\.png)/i,seen={};"
     "function eng(u){var m=IR.exec(u||'');if(!m)return null;var p=m[1].replace(/%2F/gi,'/');"
     "if(D.length&&!seen[u]){seen[u]=1;try{var x=new XMLHttpRequest();x.open('POST','/__primer_debug');x.send(JSON.stringify({image:u,english:!!IS[p]}));}catch(_){}}"
+    # hero name pictures are drawn by the proxy on request; unknown heroes bounce back to the original (?o=)
+    "if(!IS[p]&&/^buddy\\/\\d+\\/name\\.png$/.test(p))return '/__primer_img/'+p+'?o='+encodeURIComponent(u);"
     "return IS[p]?'/__primer_img/'+p:null;}"
     "function im(e){if(!e||e.nodeType!==1||!e.getAttribute)return;var s=e.getAttribute('src'),r;if(s&&s.indexOf('/__primer_img/')<0&&(r=eng(s)))e.setAttribute('src',r);"
     "var st=e.getAttribute('style');if(st&&IR.test(st)&&st.indexOf('/__primer_img/')<0){var u=/url\\(['\\\"]?([^'\\\")]+)/.exec(st);if(u&&(r=eng(u[1])))e.style.backgroundImage='url('+r+')';}}"
@@ -258,6 +260,16 @@ class Primer:
             p = os.path.realpath(os.path.join(d, rel)) if d else ""
             if d and p.startswith(os.path.realpath(d) + os.sep) and p.endswith(".png") and os.path.isfile(p):
                 flow.response = http.Response.make(200, open(p, "rb").read(), {"Content-Type": "image/png", "Cache-Control": "max-age=3600"})
+                return
+            m = self.NAME_IMG.match(rel)
+            png = self.name_picture(m.group(1)) if m else None
+            if png:
+                flow.response = http.Response.make(200, png, {"Content-Type": "image/png", "Cache-Control": "max-age=3600"})
+                return
+            # no English version: send the page back to the original picture (the app's own cache or the game host)
+            orig = flow.request.query.get("o") or ""
+            if re.match(r"^(https?://(127\.0\.0\.1:\d+/cache\?|dff\.sp\.mbga\.jp/dff/static/)|/dff/static/)", orig):
+                flow.response = http.Response.make(302, b"", {"Location": orig, "Cache-Control": "no-store"})
             else:
                 flow.response = http.Response.make(404)
 
@@ -368,10 +380,86 @@ class Primer:
                     n += 1
         # exact phrases anywhere: any string value that is exactly a known Japanese name
         n += self.phrases(j)
+        self.learn_names(j)
         if n:
             flow.response.set_text(json.dumps(j, ensure_ascii=False, separators=(",", ":")))
             self.stats[path] = self.stats.get(path, 0) + n
             ctx.log.info(f"[primer] {path}: {n} strings")
+
+    # Hero name pictures (buddy/<id>/name.png, 124x24, drawn under hero icons): the proxy remembers each
+    # hero's English name from the data it has just translated and draws an English picture on request.
+    NAME_IMG = re.compile(r"buddy/(\d+)/name\.png$")
+
+    def _names_file(self):
+        return os.path.join(os.path.expanduser(ctx.options.confdir), "primer_hero_names.json")
+
+    def hero_names(self) -> dict:
+        if not hasattr(self, "_hero_names"):
+            try:
+                self._hero_names = json.load(open(self._names_file(), encoding="utf-8"))
+            except (OSError, ValueError):
+                self._hero_names = {}
+        return self._hero_names
+
+    def learn_names(self, root):
+        names, new = self.hero_names(), 0
+        stack = [root]
+        while stack:
+            o = stack.pop()
+            if isinstance(o, dict):
+                m = self.NAME_IMG.search(str(o.get("name_image_path") or ""))
+                nm = o.get("name")
+                # never the player character (named after the account): it keeps the game's own picture
+                if (m and isinstance(nm, str) and nm and not self.JP.search(nm) and PLAYER not in nm
+                        and nm.strip() != self.player_name() and m.group(1) != "10000200" and names.get(m.group(1)) != nm):
+                    names[m.group(1)] = nm
+                    new += 1
+                stack.extend(v for v in o.values() if isinstance(v, (dict, list)))
+            elif isinstance(o, list):
+                stack.extend(o)
+        if new:
+            try:
+                with open(self._names_file(), "w", encoding="utf-8") as f:
+                    json.dump(names, f, ensure_ascii=False)
+            except OSError:
+                pass
+
+    def name_picture(self, hero_id: str):
+        """PNG bytes of an English hero-name picture, or None (unknown hero, or Pillow unavailable)."""
+        name = self.hero_names().get(hero_id)
+        if not name:
+            return None
+        cache = self.__dict__.setdefault("_name_png", {})
+        if name in cache:
+            return cache[name]
+        try:
+            from PIL import Image, ImageDraw, ImageFont
+            import io
+        except ImportError:
+            return None
+        W, H = 124, 24
+        font = None
+        for size in range(18, 8, -1):
+            for fn in ("arialbd.ttf", "Arial Bold.ttf", "DejaVuSans-Bold.ttf", "LiberationSans-Bold.ttf"):
+                try:
+                    font = ImageFont.truetype(fn, size)
+                    break
+                except OSError:
+                    font = None
+            if font is None:
+                font = ImageFont.load_default()
+                break
+            if font.getbbox(name)[2] <= W - 6:
+                break
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        l, t, r, b = d.textbbox((0, 0), name, font=font, stroke_width=2)
+        d.text(((W - (r - l)) / 2 - l, (H - (b - t)) / 2 - t), name, font=font, fill=(255, 246, 222, 255),
+               stroke_width=2, stroke_fill=(46, 40, 40, 255))
+        buf = io.BytesIO()
+        im.save(buf, "PNG")
+        cache[name] = buf.getvalue()
+        return cache[name]
 
     # The shell page carries the interface string table: <script id="text-master">{id: text}</script>.
     # Each value is replaced by the "ui" volume (Japanese text -> English), else by a phrase.
