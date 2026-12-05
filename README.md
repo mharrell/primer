@@ -23,7 +23,8 @@ FFRK app installed, and [Python 3.11+](https://www.python.org/downloads/) ("Add 
 2. Double-click **`Install.bat`** (once)
 3. Start MuMu, then double-click **`Start Primer.bat`** and launch the game (every time)
 
-Full guide and troubleshooting: **[docs/SETUP.md](docs/SETUP.md)**.
+Full guide and troubleshooting: **[docs/SETUP.md](docs/SETUP.md)**. What's translated, area by area:
+**[docs/STATUS.md](docs/STATUS.md)**.
 
 ## Status
 
