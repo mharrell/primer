@@ -95,6 +95,18 @@ LABEL_CSS = "".join(
     f".img-rep.p-text-label-{i}::before{{content:\"{name}\";font-size:11px;font-weight:bold;line-height:17px;"
     f"color:{col};white-space:nowrap;text-shadow:0 0 2px #fff,0 0 2px #fff,0 0 1px #000}}"
     for i, (name, col) in enumerate(PARTY_LABELS, 1))
+# Other text-only pictures that carry no hidden text (so the page script has nothing to swap): drawn over
+# by CSS in the places they appear. (selector, English, colour)
+PICTURE_LABELS = [
+    (".p-text-have.c-anima-lens-panel-title", "Owned", "#fff6de"),
+    (".p-text-have.s-coin-panel-title", "Owned", "#fff6de"),
+    (".c-memory-lab-prize-cell__required-text.p-text-price", "Cost", "#fff6de"),
+]
+LABEL_CSS += "".join(
+    f"{sel}{{background-image:none!important;text-indent:0!important;overflow:visible!important}}"
+    f"{sel}::before{{content:\"{txt}\";display:block;font-size:10px;font-weight:bold;line-height:1.2;color:{col};"
+    f"white-space:nowrap;text-shadow:0 0 2px #000,0 0 2px #000}}"
+    for sel, txt, col in PICTURE_LABELS)
 TEXT_SWAP = (
     # Image labels (.img-rep) hide their DOM text behind a Japanese sprite; once translated,
     # tag the element so the sprite is dropped and the English text shows instead.
