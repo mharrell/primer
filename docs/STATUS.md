@@ -4,26 +4,26 @@ Generated 2026-12-06 from the traffic captured while playing. "Not seen yet" mea
 
 | Area | Seen | Japanese strings | In English |
 |---|---|---:|---:|
-| Battles (names, objectives, rewards, messages) | yes | 1,410 | 98% |
-| Labyrinth | yes | 1,393 | 97% |
+| Battles (names, objectives, rewards, messages) | yes | 1,410 | 100% |
+| Labyrinth | yes | 1,393 | 100% |
 | Magicite dungeons | yes | 1,968 | 100% |
 | Record Dungeons | yes | 9 | 100% |
 | Cardia: Dreambreaker / Nightmare / Dreamless / Dragon King | yes | 292 | 100% |
 | Abyss | yes | 0 | - |
 | Power-up dungeons, Kite's Exchange, Krakka Farm | yes | 3,401 | 99% |
 | Events (selector, challenge, special, rotation) | yes | 2,059 | 99% |
-| Event intro pages | yes | 473 | 100% |
-| Realm dungeons (story map) | yes | 3,987 | 99% |
+| Event intro pages | yes | 482 | 100% |
+| Realm dungeons (story map) | yes | 4,014 | 99% |
 | Story scenes | yes | 328 | 76% |
 | Dr. Mog's feature tutorials | yes | 150 | 97% |
-| Relic Draw | yes | 3,741 | 100% |
-| Missions | yes | 13,752 | 99% |
-| News, Notices, help | yes | 1,866 | 99% |
-| Heroes, party, enhancement | yes | 17,507 | 99% |
+| Relic Draw | yes | 3,838 | 100% |
+| Missions | yes | 13,783 | 99% |
+| News, Notices, help | yes | 1,887 | 99% |
+| Heroes, party, enhancement | yes | 17,880 | 99% |
 | Relics, inventory, materials | yes | 43 | 100% |
 | Soul breaks and abilities | yes | 2,454 | 100% |
 | Record Board, spheres, Historia Crystals | yes | 3,064 | 100% |
-| Menus and interface strings | yes | 297 | 98% |
+| Menus and interface strings | yes | 303 | 99% |
 
 ## Event page templates
 

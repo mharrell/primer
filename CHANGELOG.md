@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.2.1 (2026-12-06)
+
+- **Hero name pictures in English**: hero lists (Memory Lab, party) show names as pictures; Primer
+  now draws English ones from each hero's translated name (display only).
+- **Cardia**: Dreambreaker and Nightmare dungeons, Odin and Dark Odin, Historia Link, difficulty tiers.
+- **Event pages**: every event's page templates in English (Chaos, Gigas, Crystal Dungeons and more),
+  plus about 1,000 event intros and interface texts.
+- **Soul breaks**: whole families covered for every hero (Breaking Flash/Art, Arcane Boost, job Limit
+  Chains), main-account heroes' texts, "<hero> only".
+- **Relic Draw stamp cards**, anniversary pages and notices, translated line by line.
+- Memory Lab "Owned"/"Cost" labels, party set "Load" button, shorter sort-filter labels,
+  "Historia Crystal (I)" in battle.
+- `docs/STATUS.md`: what's translated, area by area.
+
 ## 0.2.0 (2026-12-04)
 
 - **One-click setup.** `Install.bat` (once: Python environment, certificate, tutorial cards),
