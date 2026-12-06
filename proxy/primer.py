@@ -503,6 +503,26 @@ class Primer:
                 ctx.log.info("[primer] battle page: text hook added")
 
     COUNT = re.compile(r"^(.*?)\s*([×✕x])\s*([0-9,]+)$")
+    HTML_SPLIT = re.compile(r"(<[^>]+>|\n)")
+
+    def html_lines(self, v: str):
+        """English for a multi-line HTML message (<br>-separated notes, reward lists) when EVERY Japanese
+        line translates (phrases, ui, templates, patterns); otherwise None and the text is left alone."""
+        if "<" not in v or not self.JP.search(v):
+            return None
+        out = []
+        for seg in self.HTML_SPLIT.split(v):
+            if not seg or seg.startswith("<") or seg == "\n" or not self.JP.search(seg):
+                out.append(seg)
+                continue
+            core = seg.strip()
+            lead, trail = seg[:len(seg) - len(seg.lstrip())], seg[len(seg.rstrip()):]
+            en = ((self.tables.get("phrase") or {}).get(core) or (self.tables.get("ui") or {}).get(core)
+                  or (self.tables.get("template") or {}).get(core) or self.piece(core))
+            if not en or self.JP.search(en):
+                return None
+            out.append(lead + en + trail)
+        return "".join(out)
 
     def battle_lookup(self, s: str):
         """English for one string drawn in battle (or None): exact tables, then patterns; "<item> × 10"
@@ -560,7 +580,7 @@ class Primer:
                 n = 0
                 for k, v in table.items():
                     if isinstance(v, str):
-                        en = by_id.get(k) or ui.get(v) or ph.get(v.strip())
+                        en = by_id.get(k) or ui.get(v) or ph.get(v.strip()) or self.html_lines(v)
                         if en:
                             table[k] = self.named(en)
                             n += 1

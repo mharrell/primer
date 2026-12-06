@@ -1,0 +1,133 @@
+{
+"kind": "pattern",
+"entries": [
+[
+"^【(\\d+)個】([\\d,]+)ギル$",
+"[{1}] {2} Gil"
+],
+[
+"^【(\\d+)個】(.+?) +全種 +各?(\\d+)個$",
+"[{1}] {2}, every kind ×{3} each"
+],
+[
+"^【(\\d+)個】(.+?) (\\d+)(?:個|枚)$",
+"[{1}] {2} ×{3}"
+],
+[
+"^【(\\d+)個】(.+)$",
+"[{1}] {2}"
+],
+[
+"^[　 ]*・(.+?) ?全種 各(\\d+)個$",
+"・{1}, every kind ×{2} each"
+],
+[
+"^[　 ]*・(.+?) 各(\\d+)個$",
+"・{1} ×{2} each"
+],
+[
+"^※(\\d)枚目のスタンプシートの報酬を獲得し終わるとスタンプシートは終了となります。$",
+"* The stamp card ends once you've earned the rewards on sheet {1}."
+],
+[
+"^※(\\d)枚目のスタンプシートの報酬を獲得し終わると(\\d)枚目のスタンプシートの最初に戻ります。$",
+"* After earning the rewards on sheet {1}, you return to the start of sheet {2}."
+],
+[
+"^※(\\d)枚目の報酬を全て獲得すると(\\d)枚目に戻ります$",
+"* After earning all rewards on sheet {1}, you return to sheet {2}"
+],
+[
+"^※報酬を全て獲得すると(\\d)つ目に戻ります$",
+"* After earning all rewards, you return to the {1}st"
+],
+[
+"^※このスタンプは(\\d)周限定です$",
+"* This stamp card can be completed {1} times only"
+],
+[
+"^※+(?:各)?(選べるピックアップ装備|交換権で交換可能な装備|各交換権で交換可能な装備|選べる(?:.+?)装備|選べるドレスレコード交換権で交換可能な|選べる『.+?』付き装備交換権で交換可能な装備)(?:の)?ラインナップにつきましては、装備召喚画面の(.+?)を(?:それぞれ)?ご確認ください。$",
+"* For the lineup of {1}, see {2} on the Relic Draw screen."
+],
+[
+"^「(.+?)」、?「(.+?)」、?「(.+?)」、?「(.+?)」$",
+"\"{1}\", \"{2}\", \"{3}\" and \"{4}\""
+],
+[
+"^「(.+?)」、?「(.+?)」、?「(.+?)」$",
+"\"{1}\", \"{2}\" and \"{3}\""
+],
+[
+"^「(.+?)」、?「(.+?)」$",
+"\"{1}\" and \"{2}\""
+],
+[
+"^選べるピックアップ装備リスト([A-D]?)$",
+"Selectable featured relic list {1}"
+],
+[
+"^(.+?) 選べる装備リスト$",
+"{1} selectable relic list"
+],
+[
+"^選べる(.+?)★(\\d)ピックアップ装備リスト$",
+"Selectable {1} {2}-star featured relic list"
+],
+[
+"^選べる(.+?)★(\\d)装備リスト$",
+"Selectable {1} {2}-star relic list"
+],
+[
+"^選べる(.+?)装備リスト([A-D]?)$",
+"Selectable {1} relic list {2}"
+],
+[
+"^(.+?)付き[!！]選べる装備リスト$",
+"Selectable relics with {1}"
+],
+[
+"^第(\\d+)弾にピックアップされている(新規)?装備$",
+"relics featured in Part {1}"
+],
+[
+"^選べる『(.+?)』 ?付き装備交換権$",
+"Voucher: relic with {1} of your choice"
+],
+[
+"^選べる『(.+?)』交換権$",
+"Voucher: {1} of your choice"
+],
+[
+"^選べる「(.+?)」交換権$",
+"Voucher: {1} of your choice"
+],
+[
+"^(\\d+)th ANNIVERSARYフェス第(\\d+)弾$",
+"{1}th Anniversary Fest Part {2}"
+],
+[
+"^(爆|烈|極)?フェス第(\\d+)弾$",
+"{1}Fest Part {2}"
+],
+[
+"^(.+?)の(大|極大)$",
+"{2} {1}"
+],
+[
+"^%s 投票しました！$",
+"Voted for %s!"
+],
+[
+"^選べる「第(\\d+)弾にピックアップされている新規装備」交換権$",
+"Voucher: new relic featured in Part {1} of your choice"
+],
+[
+"^選べる「第(\\d+)弾にピックアップされている装備」交換権$",
+"Voucher: relic featured in Part {1} of your choice"
+],
+[
+"^「(.+?)第1～5弾」(.+)$",
+"{1} Parts 1-5: {2}"
+]
+]
+}
