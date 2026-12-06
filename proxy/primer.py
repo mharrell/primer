@@ -101,6 +101,9 @@ PICTURE_LABELS = [
     (".p-text-have.c-anima-lens-panel-title", "Owned", "#fff6de"),
     (".p-text-have.s-coin-panel-title", "Owned", "#fff6de"),
     (".c-memory-lab-prize-cell__required-text.p-text-price", "Cost", "#fff6de"),
+    # Change abilities: the Attack / Defend command labels (bigger than the page script's small-label limit)
+    (".s-text-ability-attack.img-rep", "Attack", "#ffffff"),
+    (".s-text-ability-defense.img-rep", "Defend", "#ffffff"),
 ]
 LABEL_CSS += "".join(
     f"{sel}{{background-image:none!important;text-indent:0!important;overflow:visible!important}}"
