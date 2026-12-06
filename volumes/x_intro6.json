@@ -1,0 +1,18 @@
+{
+"kind": "phrase",
+"built_by": "chunk",
+"order": "intro6_order.json",
+"entries": {
+"・「暗黒使い」ジョブのパーティを編成することで有利に戦えるダンジョンです。": "・A dungeon where a party of \"Dark Knight\" job heroes fights at an advantage.",
+"「共鳴」について": "About \"Resonance\"",
+"フレンド召喚の代わりに": "Instead of a friend summon,",
+"''Dr.モグ''の力、「天命・絆のヒストリア」「原書・快癒のグリモア」のいずれか": "\"Dr. Mog's\" power -- either \"Destiny: Historia of Bonds\" or \"Original Tome: Healing Grimoire\" --",
+"を借りて使用することができます。": " can be borrowed.",
+"各ダンジョンに挑戦する際、パーティの「暗黒使い」ジョブメンバーは「天命の共鳴」状態となり、バトル中にオーラを発し、ステータスがアップします。": "In each dungeon, party members of the \"Dark Knight\" job enter \"Destiny Resonance\": they give off an aura in battle and their stats rise.",
+"「天命の闘技場」ではバトル開始時にDr.モグの力が発動します。": "In the \"Destiny Arena\", Dr. Mog's power triggers at the start of battle.",
+"※「暗黒使い」ジョブの英雄の詳細についてはヘルプ「ジョブについて」をご覧ください。": "* For details on \"Dark Knight\" job heroes, see Help > \"About Jobs\".",
+"※この効果は戦闘不能になり復活した場合でも継続されます。": "* This effect continues even after a KO and revival.",
+"クリスタルの天命の力に共鳴して、闘技場の描かれた絵画に異変が発生した。": "Resonating with the crystals' power of destiny, something strange happened to the painting of the arena.",
+"調査に向かうデシたちに、新たな戦いの試練が始まる。": "As {player} and the others set out to investigate, a new trial of battle begins."
+}
+}
