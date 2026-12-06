@@ -134,6 +134,14 @@
 "Voted for %s!"
 ],
 [
+"^-第(\\d+)章-$",
+"-Chapter {1}-"
+],
+[
+"^第(\\d+)章$",
+"Chapter {1}"
+],
+[
 "^選べる「第(\\d+)弾にピックアップされている新規装備」交換権$",
 "Voucher: new relic featured in Part {1} of your choice"
 ],
