@@ -1,29 +1,29 @@
 # Translation status
 
-Generated 2026-12-05 from the traffic captured while playing. "Not seen yet" means nobody has played that part through Primer, so its text hasn't been translated: it can't be until it has been seen. Percentages count distinct Japanese strings that come out fully in English.
+Generated 2026-12-06 from the traffic captured while playing. "Not seen yet" means nobody has played that part through Primer, so its text hasn't been translated: it can't be until it has been seen. Percentages count distinct Japanese strings that come out fully in English.
 
 | Area | Seen | Japanese strings | In English |
 |---|---|---:|---:|
-| Battles (names, objectives, rewards, messages) | yes | 1,338 | 100% |
-| Labyrinth | yes | 1,347 | 100% |
-| Magicite dungeons | yes | 1,955 | 100% |
+| Battles (names, objectives, rewards, messages) | yes | 1,410 | 98% |
+| Labyrinth | yes | 1,393 | 97% |
+| Magicite dungeons | yes | 1,968 | 100% |
 | Record Dungeons | yes | 9 | 100% |
 | Cardia: Dreambreaker / Nightmare / Dreamless / Dragon King | yes | 292 | 100% |
 | Abyss | yes | 0 | - |
 | Power-up dungeons, Kite's Exchange, Krakka Farm | yes | 3,401 | 99% |
-| Events (selector, challenge, special, rotation) | yes | 236 | 99% |
+| Events (selector, challenge, special, rotation) | yes | 2,059 | 99% |
 | Event intro pages | yes | 473 | 100% |
-| Realm dungeons (story map) | yes | 3,934 | 100% |
-| Story scenes | yes | 252 | 100% |
-| Dr. Mog's feature tutorials | yes | 146 | 100% |
+| Realm dungeons (story map) | yes | 3,987 | 99% |
+| Story scenes | yes | 328 | 76% |
+| Dr. Mog's feature tutorials | yes | 150 | 97% |
 | Relic Draw | yes | 3,741 | 100% |
-| Missions | yes | 13,745 | 99% |
-| News, Notices, help | yes | 1,864 | 99% |
-| Heroes, party, enhancement | yes | 17,470 | 100% |
+| Missions | yes | 13,752 | 99% |
+| News, Notices, help | yes | 1,866 | 99% |
+| Heroes, party, enhancement | yes | 17,507 | 99% |
 | Relics, inventory, materials | yes | 43 | 100% |
 | Soul breaks and abilities | yes | 2,454 | 100% |
 | Record Board, spheres, Historia Crystals | yes | 3,064 | 100% |
-| Menus and interface strings | yes | 295 | 99% |
+| Menus and interface strings | yes | 297 | 98% |
 
 ## Event page templates
 
