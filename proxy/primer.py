@@ -134,7 +134,9 @@ TEXT_SWAP = (
     # dates the templates format themselves: 2026年12月03日(木) 20:00 -> 12/3/2026 (Thu) 20:00
     "var DT=/^(\\d{4})\\u5e74(\\d{1,2})\\u6708(\\d{1,2})\\u65e5\\s*(?:[(\\uff08]([\\u6708\\u706b\\u6c34\\u6728\\u91d1\\u571f\\u65e5])[)\\uff09])?\\s*(\\d{1,2}:\\d{2})?$/,"
     "W={'\\u6708':'Mon','\\u706b':'Tue','\\u6c34':'Wed','\\u6728':'Thu','\\u91d1':'Fri','\\u571f':'Sat','\\u65e5':'Sun'};"
-    "function dt(k){var d=DT.exec(k);return d?(+d[2])+'/'+(+d[3])+'/'+d[1]+(d[4]?' ('+W[d[4]]+')':'')+(d[5]?' '+d[5]:''):undefined;}"
+    "function dt(k){var d=DT.exec(k);if(d)return (+d[2])+'/'+(+d[3])+'/'+d[1]+(d[4]?' ('+W[d[4]]+')':'')+(d[5]?' '+d[5]:'');"
+    # "<hero>専用": the page glues an (already English) hero name onto 専用 ("only")
+    "var o=/^([^\\u3040-\\u30ff\\u3400-\\u9fff]+)\\u5c02\\u7528$/.exec(k);return o?o[1]+' only':undefined;}"
     # English is wider than Japanese: if a translated label overflows its element or one of the
     # two boxes around it (fixed-size buttons), shrink its font step by step, down to 60%
     "function over(e){return e&&e.clientWidth&&(e.scrollWidth>e.clientWidth+1||e.scrollHeight>e.clientHeight+2);}"

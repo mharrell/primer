@@ -1,0 +1,149 @@
+{
+"kind": "pattern",
+"entries": [
+[
+"^破術・\\{n\\}(.+)$",
+"Breaking Art:{n}{1}"
+],
+[
+"^破術・(.+)$",
+"Breaking Art: {1}"
+],
+[
+"^破閃・\\{n\\}(.+)$",
+"Breaking Flash:{n}{1}"
+],
+[
+"^破閃・(.+)$",
+"Breaking Flash: {1}"
+],
+[
+"^烈破・\\{n\\}(.+)$",
+"Seismic Strike:{n}{1}"
+],
+[
+"^烈破・(.+)$",
+"Seismic Strike: {1}"
+],
+[
+"^破撃・\\{n\\}(.+)$",
+"Breaking Blow:{n}{1}"
+],
+[
+"^破撃・(.+)$",
+"Breaking Blow: {1}"
+],
+[
+"^連閃・\\{n\\}(.+)$",
+"Flourish of Steel:{n}{1}"
+],
+[
+"^連閃・(.+)$",
+"Flourish of Steel: {1}"
+],
+[
+"^星撃・\\{n\\}(.+)$",
+"Star Strike:{n}{1}"
+],
+[
+"^星撃・(.+)$",
+"Star Strike: {1}"
+],
+[
+"^光撃・\\{n\\}(.+)$",
+"Light Strike:{n}{1}"
+],
+[
+"^光撃・(.+)$",
+"Light Strike: {1}"
+],
+[
+"^心撃・\\{n\\}(.+)$",
+"Heart Strike:{n}{1}"
+],
+[
+"^心撃・(.+)$",
+"Heart Strike: {1}"
+],
+[
+"^戦撃・\\{n\\}(.+)$",
+"Battle Strike:{n}{1}"
+],
+[
+"^戦撃・(.+)$",
+"Battle Strike: {1}"
+],
+[
+"^極撃・\\{n\\}(.+)$",
+"Zenith Strike:{n}{1}"
+],
+[
+"^極撃・(.+)$",
+"Zenith Strike: {1}"
+],
+[
+"^連閃撃・\\{n\\}(.+)$",
+"Rapid Flash Strike:{n}{1}"
+],
+[
+"^連閃撃・(.+)$",
+"Rapid Flash Strike: {1}"
+],
+[
+"^\\[1回目\\]破閃・(.+?)を発動\\[2回目以降\\]破術・(.+?)を発動$",
+"[1st] triggers Breaking Flash: {1} [2nd on] triggers Breaking Art: {2}"
+],
+[
+"^必殺技ゲージ消費&待機時間なしで敵単体にダメージ限界突破可能な全&無属性物理攻撃\\+一定時間、自身に(.+?)属性まとい【超重式】\\+一定時間、(.+?)属性アビリティを使用する度に追撃\\[破撃・(.+?)\\]\\(最大(\\d+)回\\)\\+ATBゲージの蓄積時間を1回なしにする$",
+"Uses the soul break gauge, no cast time: single-target All/Non-elemental physical attack that can break the damage cap + {1} Imbue [Super Stacking] for a time + for a time, follow-up [Breaking Blow: {3}] each time it uses a {2} ability (max {4}) + no ATB charge once"
+],
+[
+"^必殺技ゲージ消費&待機時間なしで敵単体にダメージ限界突破可能な全&無属性魔法攻撃\\+一定時間、自身に(.+?)属性まとい【超重式】\\+一定時間、(.+?)属性アビリティを使用する度に追撃\\[破撃・(.+?)\\]\\(最大(\\d+)回\\)\\+ATBゲージの蓄積時間を1回なしにする$",
+"Uses the soul break gauge, no cast time: single-target All/Non-elemental magic attack that can break the damage cap + {1} Imbue [Super Stacking] for a time + for a time, follow-up [Breaking Blow: {3}] each time it uses a {2} ability (max {4}) + no ATB charge once"
+],
+[
+"^\\[1回目\\](.+)\\[2回目\\](.+)$",
+"[1st] {1} [2nd] {2}"
+],
+[
+"^必殺技ゲージ消費&待機時間なしで自身に【真奥義強化・(.+?)】\\+一定時間、自身に(.+?)属性まとい【重式】\\+一定時間、限界突破Lv1アップ$",
+"Uses the soul break gauge, no cast time: [Arcane Boost: {1}] on itself + {2} Imbue [Stacking] for a time + Damage limit Lv+1 for a time"
+],
+[
+"^必殺技ゲージ消費&待機時間なしで自身に【真奥義強化・(.+?)】\\+一定時間、限界突破Lv1アップ\\+【(.+?)】$",
+"Uses the soul break gauge, no cast time: [Arcane Boost: {1}] on itself + Damage limit Lv+1 for a time + [{2}]"
+],
+[
+"^敵単体に20回連続の(.+?)&無属性物理攻撃\\+ダメージ限界突破可能な(.+?)&無属性物理攻撃\\+真奥義強化・(.+?)解除$",
+"20 single-target {1}/Non-elemental physical attacks + a {2}/Non-elemental physical attack that can break the damage cap + ends Arcane Boost: {3}"
+],
+[
+"^敵単体に20回連続の(.+?)&無属性魔法攻撃\\+ダメージ限界突破可能な(.+?)&無属性魔法攻撃\\+真奥義強化・(.+?)解除$",
+"20 single-target {1}/Non-elemental magic attacks + a {2}/Non-elemental magic attack that can break the damage cap + ends Arcane Boost: {3}"
+],
+[
+"^真奥義強化・(.+?)中に与えたダメージ量に応じて、\\[(.+?)\\]の威力と限界突破Lvアップ\\(最大：(\\d)段階\\)$",
+"During Arcane Boost: {1}, [{2}]'s power and damage limit Lv rise with damage dealt (max: {3} levels)"
+],
+[
+"^真奥義強化・(.+?)中の(.+?)属性アビリティの発動回数に応じて、\\[(.+?)\\]の威力と限界突破Lvアップ\\(最大：(\\d)段階\\)$",
+"During Arcane Boost: {1}, [{3}]'s power and damage limit Lv rise with {2} abilities used (max: {4} levels)"
+],
+[
+"^味方の(.+?)のリミットチェイン対象の攻撃のダメージアップ【(大|中|小)】$",
+"Damage up for attacks counted by allied {1}s' Limit Chain [{2}]"
+],
+[
+"^(.+?)のリミットチェイン対象の攻撃$",
+"Attacks counted by the {1} Limit Chain"
+],
+[
+"^待機時間なしで(.+?)のリミットチェイン\\(最大チェイン数：(\\d+)\\)を発動して味方の(.+?)のリミットチェイン対象の攻撃のダメージアップ\\(効果：大\\)\\+味方全体の攻撃力を一定時間アップ\\(効果：大\\)\\+ヘイスト$",
+"No cast time: triggers the {1} Limit Chain (max chain {2}), raising damage of attacks counted by allied {3}s' Limit Chain (large) + raises party ATK for a time (large) + Haste"
+],
+[
+"^敵単体に(\\d+)回連続の(.+?)&無属性物理攻撃\\+一定時間、自身の(.+?)属性攻撃力Lvを1段階アップ$",
+"{1} single-target {2}/Non-elemental physical attacks + raises its {3} attack Lv by 1 for a time"
+]
+]
+}
