@@ -23,7 +23,7 @@ param(
   [string]$Package = "jp.mbga.a12019103.lite",
   [switch]$Off
 )
-$ErrorActionPreference = "Stop"
+$ErrorActionPreference = "Continue"
 if (-not $Adb) {
   $candidates = @("C:\Program Files\Netease\MuMuPlayer\nx_main\adb.exe", "C:\Program Files\Netease\MuMuPlayer-12.0\shell\adb.exe")
   $Adb = ($candidates | Where-Object { Test-Path $_ } | Select-Object -First 1)
