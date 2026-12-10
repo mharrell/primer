@@ -25,7 +25,9 @@ Requests are never modified, so the server receives exactly what an unmodified c
 0. **Feasibility check**: done ([FEASIBILITY.md](FEASIBILITY.md)). Response rewriting works; the app's native file cache is outside the proxy, so interface text is changed in the page script instead.
 1. **API text**: done (names, descriptions, effects, missions, news, banners).
 2. **Interface strings and layout text**: mostly done, through the page script.
-3. **Images**: Dr. Mog's tutorial cards done, built locally from specs (RULES 1). Other pictures not started.
+3. **Images**: Dr. Mog's tutorial cards done, built locally from specs (RULES 1). Party labels, Memory Lab Owned/Cost and Attack/Defend done as CSS overlays. Backlog:
+   - **Home screen labels** (お知らせ News, プレゼント Gifts, ミッション Missions, 他の部屋へ Other Rooms, メニュー Menu, the bottom bar's ホーム / パーティ / 強化・持ち物 / 装備召喚 / もどる). Picture labels like the party labels: find their sprites in a fresh device cache (`sprite_labels.py`), then draw English over them with CSS. Seen untranslated 2026-12-09.
+   - Event banners and dungeon titles drawn as pictures (not started).
 4. **Story and event text**, with the glossary: next.
 5. **Packaging**: 0.1.0 is a git repository plus a setup guide and an emulator script, for invited testers. A one-click desktop tool and any wider distribution are separate decisions.
 
