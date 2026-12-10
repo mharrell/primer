@@ -72,6 +72,24 @@ Double-click **`Update.bat`** (needs a Git clone), then close the Primer window 
 Primer prints a line such as `[primer] 3 updates available ... run 'git pull'` when it starts and
 there's something new; it never updates by itself.
 
+## Sending back new text
+
+Some text is only ever shown once (story scenes, first clears, tutorials), and Primer can only
+translate what someone has seen. So while it runs, Primer keeps a note on your PC of any Japanese
+it couldn't translate yet (`local/seen/text.jsonl`). To send it in:
+
+1. Run **`Update.bat`** first, so text that's already been translated is left out.
+2. Double-click **`Share new text.bat`**. It shows how many new strings there are and opens two things:
+   a folder with a file named `primer-text-<date>.txt`, and a new issue on Primer's GitHub page.
+3. Drag the file into the issue's text box and press **Submit new issue**. (No GitHub account?
+   Send the file to the maintainer any other way you like.)
+
+The file holds only game text and the screen it came from, one line per string: no account ids,
+tokens, your account name (replaced with `{player}`) or other players' names and messages. It's
+plain text, so you can open it and check before sending. GitHub issues are public. Each run only
+includes what you haven't shared before (`Share new text.bat --all` for everything). To stop
+Primer keeping the note at all, start it with `--set primer_seen=` (empty).
+
 ## Optional extras
 
 - **Effect summaries with numbers.** Primer translates ability, soul break and relic descriptions

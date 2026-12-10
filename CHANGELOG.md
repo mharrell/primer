@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- **Text that's still Japanese is noted for translation.** Some text only shows once (story scenes,
+  first clears, tutorials). Primer now notes anything it couldn't translate in `local/seen/` on your PC,
+  leaving out other players' names and messages and replacing your account name with `{player}`.
+  **`Share new text.bat`** packages what's new for sending back (see docs/SETUP.md). To turn it off:
+  `--set primer_seen=`.
+
 ## 0.2.1 (2026-12-06)
 
 - **Hero name pictures in English**: hero lists (Memory Lab, party) show names as pictures; Primer

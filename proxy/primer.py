@@ -183,6 +183,17 @@ TEXT_SWAP = (
 PLAYER = "{player}"  # in volumes: the player character, named after the account (デシ in the Japanese text)
 PLAYER_DEFAULT = "Tyro"  # until the account name has been seen
 
+# Text still in Japanese after translation is noted locally (local/seen/text.jsonl) so it can be
+# translated later: some of it (story scenes, first clears, tutorials) is only ever shown once.
+# Other players and the account itself must never end up in it: subtrees under these keys are skipped,
+# and the account's own name becomes {player}. tools/share_text.py checks again before anything is shared.
+# (checked against the captured traffic: fellows, supporters and profiles carry other players' nicknames
+# and messages; party_memory_collection/party_name holds names the player typed)
+PRIVATE_KEYS = re.compile(r"(?i)friend|fellow|follow|support|guild|profile|nick|(?<!list_)comment|invit|chat|mail|"
+                          r"party_set|party_name|party_memory|deck|room|team|ranking|user_name|account|device|token|"
+                          r"session|email")
+SEEN_MAX = 4000  # longest string noted (Help pages run long; whole data dumps don't)
+
 
 class Primer:
     def __init__(self):
@@ -241,6 +252,117 @@ class Primer:
                           "battle data itself is never changed")
         loader.add_option("primer_images", str, os.path.join(REPO, "local", "images"),
                           "directory of English replacement images (func_tutorial/<key>/pic_<n>.png)")
+        loader.add_option("primer_seen", str, os.path.join(REPO, "local", "seen"),
+                          "directory where text still in Japanese is noted (text.jsonl), for tools/share_text.py; "
+                          "empty to turn off")
+
+    # --- text still in Japanese, noted for later translation (see PRIVATE_KEYS) ---
+
+    def _seen_file(self) -> str | None:
+        d = ctx.options.primer_seen
+        return os.path.join(d, "text.jsonl") if d else None
+
+    def seen_keys(self) -> set:
+        if not hasattr(self, "_seen"):
+            self._seen = set()
+            f = self._seen_file()
+            try:
+                for line in open(f, encoding="utf-8") if f and os.path.exists(f) else []:
+                    try:
+                        r = json.loads(line)
+                        self._seen.add((r["ep"], r["ja"]))
+                    except (ValueError, KeyError, TypeError):
+                        pass
+            except OSError:
+                pass
+        return self._seen
+
+    def account_names(self) -> list[str]:
+        names = {self.player_name()} if self.player else set()
+        try:
+            f = os.path.join(os.path.expanduser(ctx.options.confdir), "primer_players_seen.txt")
+            if os.path.exists(f):
+                names.update(n.strip() for n in open(f, encoding="utf-8").read().splitlines() if n.strip())
+        except (OSError, AttributeError):
+            pass
+        return sorted((n for n in names if n and n != PLAYER_DEFAULT), key=len, reverse=True)
+
+    def note_untranslated(self, ep: str, items):
+        """Append (key path, string) pairs that are still Japanese to local/seen/text.jsonl, once each."""
+        f = self._seen_file()
+        if not f:
+            return
+        ep = re.sub(r"\d{3,}", "N", ep)
+        seen, names, out = self.seen_keys(), self.account_names(), []
+        today = __import__("datetime").date.today().isoformat()
+        for key, s in items:
+            s = s.strip()
+            if not s or len(s) > SEEN_MAX or not self.JP.search(s):
+                continue
+            for n in names:
+                s = s.replace(n, PLAYER)
+            if s == PLAYER or (ep, s) in seen:
+                continue
+            seen.add((ep, s))
+            out.append(json.dumps({"ep": ep, "key": key, "ja": s, "v": VERSION, "seen": today}, ensure_ascii=False))
+        if out:
+            try:
+                os.makedirs(os.path.dirname(f), exist_ok=True)
+                with open(f, "a", encoding="utf-8") as fh:
+                    fh.write("\n".join(out) + "\n")
+                ctx.log.info(f"[primer] noted {len(out)} untranslated string{'s' if len(out) != 1 else ''} ({ep})")
+            except OSError as e:
+                ctx.log.warn(f"[primer] untranslated text not noted: {e}")
+
+    # Japanese left in a translated string: kana or kanji outside markup (a "・" bullet alone doesn't count)
+    LEFT = re.compile(r"[぀-ヺー-ヿ㐀-鿿]")
+
+    def still_japanese(self, s: str) -> bool:
+        return bool(self.LEFT.search(re.sub(r"<[^>]+>", "", s)))
+
+    def japanese_spots(self, root):
+        """Where the Japanese strings are, taken before translating: (key path, container, key, original),
+        skipping private subtrees and links. Translating replaces values in place, so each spot can be
+        read again afterwards (untranslated)."""
+        skip = self.__dict__.setdefault("_skip_key", {})  # key -> private or a link (keys repeat a lot)
+        jp = self.JP.search
+        out, stack = [], [("", root)]
+        while stack:
+            path, o = stack.pop()
+            if isinstance(o, dict):
+                for k, v in o.items():
+                    if not isinstance(v, (str, dict, list)):
+                        continue
+                    s = skip.get(k)
+                    if s is None:
+                        s = skip[k] = bool(PRIVATE_KEYS.search(k) or k.endswith("_url") or k == "url")
+                    if s or (k == "name" and path == "user"):
+                        continue
+                    if isinstance(v, str):
+                        if jp(v):
+                            out.append((re.sub(r"\d{3,}", "N", path + "/" + k if path else k), o, k, v))
+                    else:
+                        stack.append((path + "/" + k if path else k, v))
+            else:
+                for i, v in enumerate(o):
+                    if isinstance(v, str):
+                        if jp(v):
+                            out.append((re.sub(r"\d{3,}", "N", path), o, i, v))
+                    elif isinstance(v, (dict, list)):
+                        stack.append((path, v))
+        return out
+
+    def untranslated(self, spots):
+        """(key path, original) for each spot whose value is still Japanese after translating."""
+        out = []
+        for p, o, k, s in spots:
+            try:
+                t = o[k]
+            except (KeyError, IndexError, TypeError):
+                continue
+            if isinstance(t, str) and self.still_japanese(t):
+                out.append((p, s))
+        return out
 
     def image_index(self) -> list[str]:
         """Relative paths of the English replacement images available, e.g. func_tutorial/job/pic_1.png."""
@@ -388,6 +510,10 @@ class Primer:
         except (ValueError, TypeError):
             return
         self.see_player(j)
+        try:
+            spots = self.japanese_spots(j) if ctx.options.primer_seen else None
+        except Exception:
+            spots = None
         n = 0
         # dungeon names by id (the dungeon list)
         if path == "/dff/world/dungeons":
@@ -400,6 +526,11 @@ class Primer:
         # exact phrases anywhere: any string value that is exactly a known Japanese name
         n += self.phrases(j)
         self.learn_names(j)
+        try:
+            if spots:
+                self.note_untranslated(path, self.untranslated(spots))
+        except Exception as e:  # noting is a side job: never let it break a response
+            ctx.log.warn(f"[primer] untranslated text not noted: {e}")
         if n:
             flow.response.set_text(json.dumps(j, ensure_ascii=False, separators=(",", ":")))
             self.stats[path] = self.stats.get(path, 0) + n
@@ -515,6 +646,10 @@ class Primer:
             # the scripts turn the data's {n} line-break marker into a real newline before drawing
             self.battle_dict.update({a.replace("{n}", "\n"): b.replace("{n}", "\n") for a, b in list(self.battle_dict.items()) if "{n}" in a})
             ctx.log.info(f"[primer] battle text: {len(self.battle_dict)} of {len(before)} strings ready (data untouched)")
+            try:  # what stayed Japanese, from the private copy (key paths kept, private subtrees skipped)
+                self.note_untranslated(path, [(k, s) for k, _, _, s in self.japanese_spots(copy) if s not in self.battle_dict])
+            except Exception as e:
+                ctx.log.warn(f"[primer] untranslated text not noted: {e}")
         elif path.startswith("/dff/battle/") and "html" in ctype:
             html = flow.response.get_text() or ""
             if "<head>" in html:
@@ -597,12 +732,18 @@ class Primer:
                 by_id = self.tables.get("ui_id") or {}
                 ph = self.tables.get("phrase") or {}
                 n = 0
+                original = dict(table)
                 for k, v in table.items():
                     if isinstance(v, str):
                         en = by_id.get(k) or ui.get(v) or ph.get(v.strip()) or self.html_lines(v)
                         if en:
                             table[k] = self.named(en)
                             n += 1
+                try:
+                    self.note_untranslated("shell:text-master", [(k, original[k]) for k, v in table.items()
+                                                                 if isinstance(v, str) and self.still_japanese(v)])
+                except Exception as e:
+                    ctx.log.warn(f"[primer] untranslated text not noted: {e}")
                 if n:
                     body = json.dumps(table, ensure_ascii=True, separators=(",", ":")).replace("</", "<\\/")
                     html = html[: m.start(2)] + body + html[m.end(2):]
