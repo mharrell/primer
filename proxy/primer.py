@@ -52,8 +52,23 @@ BATTLE_HOOK = (
     "function en(t){if(typeof t!=='string'||!J.test(t))return null;var d=dict(),e=d[t];if(e===undefined)e=d[t.trim()];"
     "if(typeof e==='string')return e;return ask(t);}"
     "function fixc(c){if(c&&c.exec==='setText'){var e=en(c.text);if(e!==null)c.text=e;else if(typeof c.text==='string'&&J.test(c.text))note(c.text);}}"
-    "function fix(a){if(!a)return a;if(typeof a==='string'){if(a.indexOf('setText')<0)return a;try{var o=JSON.parse(a);fix(o);return JSON.stringify(o);}catch(_){return a;}}"
-    "if(Array.isArray(a)){for(var i=0;i<a.length;i++){if(typeof a[i]==='string')a[i]=fix(a[i]);else if(Array.isArray(a[i]))fix(a[i]);else fixc(a[i]);}}else fixc(a);return a;}"
+    # fixed labels of the result screens live in the layout files (S__ nodes), which load from the device
+    # cache and are never set by the scripts: when the result layer is created, and when a character's EXP
+    # or crystal row is copied from its template (createNode exp_chara_nul -> dup_exp_N), queue setText commands for
+    # them. Display only, after the win was sent (the result shows the server's answer).
+    "var RL={title_txt:'Battle Results',S__exp_get_key_txt:'EXP',S__exp_get_key_txt_01:'EXP',S__exp_num_key_txt:'EXP',"
+    "S__gil_key_txt:'Gil',S__reward_battle_title_txt:'Rewards',S__text_reward_anima_lens_title:'Anima Lens Rewards',"
+    "S__text_reward_clear_title:'Clear Rewards',S__text_reward_master_title:'Mastery Rewards',S__text_reward_first_title:'First-Clear Rewards',"
+    "S__text_next_btn:'Next',special_score_txt:'Special Score',S__countdown_txt:'Clear Time'},"
+    "RA={S__magia_lv_title_txt:'Magia Lv',S__magia_unused_point_title_txt:'Magia Points',S__exp_lv_next_title_txt:'Next Lv',"
+    "S__magia_exp_to_next_lv_txt:'Next Lv'},RT={S__talisman_exp_lv_next_title_txt:'Next Lv'},P=[];"
+    "function st(c){if(!c)return;var m=null,t=null;if(c.exec==='createLayer'&&c.layer==='layer_battle_result')m=RL;"
+    "else if(c.exec==='createNode'&&c.layer==='layer_battle_result_assets'&&(c.node==='exp_chara_nul'||c.node==='talisman_exp_chara_nul')){m=c.node==='exp_chara_nul'?RA:RT;t=c.name;}"
+    "if(!m)return;for(var k in m){var x={exec:'setText',layer:c.layer,node:k,text:m[k]};if(t)x.topNode=t;P.push(x);}}"
+    "function fix(a){if(!a)return a;if(typeof a==='string'){if(a.indexOf('setText')<0&&a.indexOf('createLayer')<0&&a.indexOf('exp_chara_nul')<0)return a;"
+    "try{var o=JSON.parse(a);fix(o);return JSON.stringify(o);}catch(_){return a;}}"
+    "if(Array.isArray(a)){var n0=a.length;for(var i=0;i<n0;i++){if(typeof a[i]==='string')a[i]=fix(a[i]);else if(Array.isArray(a[i]))fix(a[i]);else{fixc(a[i]);st(a[i]);}}"
+    "while(P.length)a.push(P.shift());}else{fixc(a);st(a);}return a;}"
     # the battle scripts call kickmotor.animation.processAnimation(stream) (a JS wrapper over the native
     # bridge); wrap that, and the bridge call itself in case a script goes straight to it
     "function hook(){var k=window.kickmotor,ok=false;if(!k)return false;"
