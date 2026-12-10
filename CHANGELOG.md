@@ -7,6 +7,11 @@
   leaving out other players' names and messages and replacing your account name with `{player}`.
   **`Share new text.bat`** packages what's new for sending back (see docs/SETUP.md). To turn it off:
   `--set primer_seen=`.
+- **Story scenes**: the FFVII Midgar opening (Avalanche's first meeting), the Gigas Colosseum
+  arrival, the forces of Chaos opening and Namingway's Painting of Chaos (Labyrinth) scene.
+- **Unowned heroes' pages**: every soul break, legend materia and ability line in English.
+- Effect lines name their follow-ups and modes instead of "triggers a follow-up"; "Memory Light
+  Shard" used everywhere.
 
 ## 0.2.1 (2026-12-06)
 
