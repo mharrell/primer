@@ -12,6 +12,10 @@
 - **Unowned heroes' pages**: every soul break, legend materia and ability line in English.
 - Effect lines name their follow-ups and modes instead of "triggers a follow-up"; "Memory Light
   Shard" used everywhere.
+- **Gigas Colosseum** rules and help, **Dreamless** dungeon pages and Bahamut's scene, the **Lich
+  Paradox** Chaos fight (Curse Replicas, rank missions, custom rules), the Lich and Nightmare
+  scenes, training grounds and Destiny Arena battles, more heroes' soul breaks and items.
+- 絶夢 is "Dreamless" everywhere (幻夢 stays "Dreambreaker").
 
 ## 0.2.1 (2026-12-06)
 
