@@ -1,0 +1,29 @@
+{
+"kind": "phrase",
+"built_by": "chunk",
+"order": "dec09_order.json",
+"entries": {
+"ドグ": "Sandy",
+"マグ": "Cindy",
+"ラグ": "Mindy",
+"クレイジーホース": "Crazy Horse",
+"ティラノサウルス": "Tyrannosaur",
+"お守りのナイフ【XIII】": "Survival Knife (XIII)",
+"咆哮": "Roar",
+"【凶】引っかき": "[Fierce] Scratch",
+"しっぽ攻撃": "Tail Attack",
+"【凶】しっぽ攻撃": "[Fierce] Tail Attack",
+"【凶】シュメルツェンド": "[Fierce] Razzia",
+"シュメルツェンド": "Razzia",
+"リトルナーレ": "Passado",
+"ホワイトハイウィンド": "White Highwind",
+"【凶】アングルティール": "[Fierce] Camisade",
+"デルタアタック": "Delta Attack",
+"アングルティール": "Camisade",
+"プチマイティガード": "Mini Mighty Guard",
+"吸収": "Absorb",
+"【滅】怒り": "[Ultimate] Rage",
+"【滅】咆哮": "[Ultimate] Roar",
+"【滅】デッドリースマッシュ": "[Ultimate] Deadly Smash"
+}
+}
